@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">ಪ್ರಶ್ನೆಯನ್ನು ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="language_picker_page">ಭಾಷಾ ಪಿಕರ್ ಪುಟ</string>
+    <string name="search_region">ಪ್ರದೇಶಗಳನ್ನು ಹುಡುಕಿ</string>
+    <string name="search_region_page">ಹುಡುಕಾಟ ಪ್ರದೇಶದ ಪುಟ</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">ಪ್ರಮಾಣಿತ ಬ್ಯಾಟರಿ ಸೇವರ್</string>
+    <string name="basic_battery_saver_summary">ವಿಷುವಲ್ ಎಫೆಕ್ಟ್‌ಗಳು ಹಾಗೂ ಹಿನ್ನೆಲೆ ಚಟುವಟಿಕೆಯನ್ನು ಸೀಮಿತಗೊಳಿಸುತ್ತದೆ. ಡಾರ್ಕ್ ಥೀಮ್ ಈಗಾಗಲೇ ಆನ್ ಆಗಿರದಿದ್ದರೆ ಅದನ್ನು ಆನ್ ಮಾಡುತ್ತದೆ.</string>
+    <string name="extreme_battery_saver_title">ಎಕ್ಸ್‌ಟ್ರೀಮ್ ಬ್ಯಾಟರಿ ಸೇವರ್</string>
+    <string name="extreme_battery_saver_summary">ಮೇಲೆ ಪಟ್ಟಿ ಮಾಡಲಾದ ಎಲ್ಲಾ ಬದಲಾವಣೆಗಳನ್ನು ಒಳಗೊಂಡಿದೆ. ಅನಗತ್ಯ ಆ್ಯಪ್‌ಗಳು ಹಾಗೂ ಅವುಗಳ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಸಹ ವಿರಾಮಗೊಳಿಸುತ್ತದೆ.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ರಿಮೈಂಡರ್‌ಗಳು</string>
+    <string name="battery_schedule_summary">ಬ್ಯಾಟರಿ ಸೇವರ್ ಆನ್ ಆಗುವಿಕೆ ನಿರ್ವಹಿಸಿ</string>
+    <string name="battery_saver_schedule_category">ವೇಳಾಪಟ್ಟಿ</string>
+    <string name="battery_saver_schedule_switch_title">ಬ್ಯಾಟರಿ ಮಟ್ಟದ ಆಧಾರದ ಮೇಲೆ ಆನ್ ಮಾಡಿ</string>
+    <string name="battery_saver_schedule_switch_summary">ಬ್ಯಾಟರಿಯ ಚಾರ್ಜ್ ನೀವು ಸೆಟ್ ಮಾಡಿರುವ ಮಟ್ಟಕ್ಕಿಂತ ಕಡಿಮೆಯಾದಾಗ ಬ್ಯಾಟರಿ ಸೇವರ್ ಆನ್ ಆಗುತ್ತದೆ</string>
+    <string name="battery_saver_reminder_category">ರಿಮೈಂಡರ್‌ಗಳು</string>
+    <string name="battery_saver_reminder_switch_title">ಬ್ಯಾಟರಿ ಸೇವರ್ ರಿಮೈಂಡರ್‌ಗಳು</string>
+    <string name="battery_saver_reminder_switch_summary">ಬ್ಯಾಟರಿ ಕಡಿಮೆಯಿದ್ದಾಗ ರಿಮೈಂಡರ್‌ಗಳನ್ನು ಪಡೆಯಿರಿ</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">ಅಡಾಪ್ಟಿವ್ ಬ್ಯಾಟರಿಯನ್ನು ಬಳಸಿ</string>
+    <string name="smart_battery_summary_on">ಆನ್‌ ಆಗಿದೆ</string>
+    <string name="smart_battery_summary_off">ಆಫ್‌ ಆಗಿದೆ</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">ಸಾಫ್ಟ್‌ವೇರ್ ಅಪ್‌ಡೇಟ್‌ಗಳು</string>
+    <string name="software_update_banner_checking">ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="software_update_banner_up_to_date">ನಿಮ್ಮ ಸಾಧನವು ಅಪ್‌ ಟು ಡೇಟ್‌ ಆಗಿದೆ</string>
+    <string name="software_update_banner_update_available">ಅಪ್‌ಡೇಟ್‌ಗಳು ಲಭ್ಯವಿವೆ</string>
+    <string name="software_update_can_be_updated_header">ನಿಮ್ಮ Pixel ಅನ್ನು ಇನ್ನಷ್ಟು ಉತ್ತಮಗೊಳಿಸಿ</string>
+    <string name="software_update_up_to_date_header">ನಿಮ್ಮ Pixel ಅಪ್ ಟು ಡೇಟ್ ಆಗಿದೆ</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s ಕ್ಕೆ ಅಪ್‌ಡೇಟ್‌ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="software_update_pending_update_summary">ಅಪ್‌ಡೇಟ್ ಪೆಂಡಿಂಗ್ ಇದೆ</string>
+    <string name="play_application_update_entry_title">ಆ್ಯಪ್ ಅಪ್‌ಡೇಟ್‌ಗಳು</string>
+    <string name="play_application_detail_indication_summary">ಅಪ್‌ಡೇಟ್‌ಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸಿ</string>
+    <string name="system_update_entry_title">ಸಿಸ್ಟಂ ಅಪ್‌ಡೇಟ್</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">ಆ್ಯನಿಮೇಶನ್ ಅನ್ನು ವಿರಾಮಗೊಳಿಸಿ</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">ಬಿಲ್ಟ್-ಇನ್</string>
+    <string name="vpn_preference_group_title">ಇತರೆ</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">ರಿಪೇರ್ ಮೋಡ್</string>
+    <string name="repair_mode_summary">ಸಾಧನ ರಿಪೇರಿಗಾಗಿ ಸುರಕ್ಷಿತ ಪರಿಸರವಾಗಿದೆ</string>
+    <string name="repair_mode_active_summary">ರಿಪೇರ್ ಮೋಡ್‌ನಲ್ಲಿದೆ</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">ತ್ವರಿತ ಆ್ಯಕ್ಸೆಸ್</string>
+    <string name="simple_mode_description">ಪಠ್ಯ ಮತ್ತು ಐಕಾನ್ ಗಾತ್ರವನ್ನು ಹೆಚ್ಚಿಸಿ, ಲೇಔಟ್ ಅನ್ನು ಸರಳೀಕರಿಸಿ ಮತ್ತು ನ್ಯಾವಿಗೇಶನ್ ಬಟನ್‌ಗಳನ್ನು ಸೇರಿಸಿ. LINK_BEGINಸಿಂಪಲ್ ವ್ಯೂ ಕುರಿತು ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿLINK_END.</string>
+    <string name="simple_mode_off_summary">ಆಫ್ / ಸ್ಕ್ರೀನ್ ವಿನ್ಯಾಸವನ್ನು ಸರಳಗೊಳಿಸಿ ಮತ್ತು ಪಠ್ಯವನ್ನು ಓದಲು ಸುಲಭಗೊಳಿಸಿ</string>
+    <string name="simple_mode_on_summary">ಆನ್ / ಸ್ಕ್ರೀನ್ ವಿನ್ಯಾಸವನ್ನು ಸರಳಗೊಳಿಸಿ ಮತ್ತು ಪಠ್ಯವನ್ನು ಓದಲು ಸುಲಭಗೊಳಿಸಿ</string>
+    <string name="simple_mode_summary">ಪಠ್ಯದ ಸ್ಪಷ್ಟತೆಯನ್ನು ಸುಧಾರಿಸುತ್ತದೆ ಮತ್ತು ಸ್ಕ್ರೀನ್ ಲೇಔಟ್ ಹಾಗೂ ನ್ಯಾವಿಗೇಷನ್ ಅನ್ನು ಸರಳಗೊಳಿಸುತ್ತದೆ</string>
+    <string name="simple_mode_suw_description">ಸುವ್ಯವಸ್ಥಿತ ಡಿಸೈನ್ ಮತ್ತು ಸರಳ ಆನ್‌ಬೋರ್ಡಿಂಗ್‌ಗಾಗಿ, Pixel ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಗತ್ಯ ಆ್ಯಪ್‌ಗಳು ಮತ್ತು ವಿಜೆಟ್‌ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು, ಸ್ಕ್ರೀನ್ ಲೇಔಟ್ ಅನ್ನು ಆಪ್ಟಿಮೈಸ್ ಮಾಡಬಹುದು, ಫಾಂಟ್ ಅನ್ನು ಹೊಂದಿಸಬಹುದು ಮತ್ತು ಇನ್ನೂ ಹೆಚ್ಚಿನದನ್ನು ಮಾಡಬಹುದು</string>
+    <string name="simple_mode_suw_done_button">ಮುಗಿದಿದೆ</string>
+    <string name="simple_mode_switch_title">ಸಿಂಪಲ್ ವ್ಯೂ ಬಳಸಿ</string>
+    <string name="simple_mode_title">ಸಿಂಪಲ್ ವ್ಯೂ</string>
+    <string name="simple_view_dialog_negative_button">ರದ್ದುಮಾಡಿ</string>
+    <string name="simple_view_dialog_positive_button">ಮುಂದುವರಿಸಿ</string>
+    <string name="simple_view_feature_disabled_dialog_message">ಸಿಂಪಲ್ ವ್ಯೂ ಅನ್ನು ಆಫ್ ಮಾಡಿದಾಗ ನಿಮ್ಮ ಸಾಧನವು ತನ್ನ ಮೂಲ ಫಾಂಟ್, ಡಿಸ್‌ಪ್ಲೇ ಮತ್ತು ಲೇಔಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಮರಳುತ್ತದೆ. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">ಈ ಪ್ರತ್ಯೇಕ ಫಾಂಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬದಲಾಯಿಸುವುದು ಹೇಗೆಂದು ತಿಳಿಯಿರಿ.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">ನಿಮ್ಮ ಸಾಧನವು ಹಿಂದಿನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಮರಳುತ್ತದೆ</string>
+    <string name="simple_view_feature_enabled_dialog_message">ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಫಾಂಟ್, ಸಿಂಪಲ್ ವ್ಯೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗಿಂತ ದೊಡ್ಡದಾಗಿದೆ. ಸಿಂಪಲ್ ವ್ಯೂ ಅನ್ನು ಬಳಸಿದರೆ, ಫಾಂಟ್‌ನ ಗಾತ್ರ ಸಣ್ಣದಾಗುತ್ತದೆ.</string>
+    <string name="simple_view_feature_enabled_dialog_title">ಫಾಂಟ್‌ನ ಗಾತ್ರ ಸಣ್ಣದಾಗುತ್ತದೆ</string>
+</resources>

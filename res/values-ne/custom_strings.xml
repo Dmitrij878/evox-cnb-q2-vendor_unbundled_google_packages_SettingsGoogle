@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">क्वेरी हटाउनुहोस्</string>
+    <string name="language_picker_page">\"ल्याङ्वेज पिकर\" पेज</string>
+    <string name="search_region">क्षेत्रहरू खोज्नुहोस्</string>
+    <string name="search_region_page">\"क्षेत्र खोज्नुहोस्\" पेज</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">डिफल्ट ब्याट्री सेभर</string>
+    <string name="basic_battery_saver_summary">ब्याकग्राउन्डमा हुने गतिविधि र भिजुअल इफेक्टहरू सीमित गर्छ। अँध्यारो थिम अन गरिएको छैन भने उक्त थिम अन गर्छ।</string>
+    <string name="extreme_battery_saver_title">एक्स्ट्रिम ब्याट्री सेभर</string>
+    <string name="extreme_battery_saver_summary">माथि सूचीकृत सबै परिवर्तनहरू समावेश गर्छ। साथै, अत्यावश्यक नरहेका एप र तिनका नोटिफिकेसनहरू पज गर्छ।</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">रुटिन र रिमाइन्डरहरू</string>
+    <string name="battery_schedule_summary">कस्तो अवस्थामा ब्याट्री सेभर अन गर्ने भन्ने कुरा व्यवस्थापन गर्नुहोस्</string>
+    <string name="battery_saver_schedule_category">समयतालिका</string>
+    <string name="battery_saver_schedule_switch_title">ब्याट्रीको स्तरका आधारमा ब्याट्री सेभर अन गर्नुहोस्</string>
+    <string name="battery_saver_schedule_switch_summary">ब्याट्री घटेर तपाईंले तय गर्नुभएको स्तरमा पुगेपछि ब्याट्री सेभर स्वतः अन हुन्छ</string>
+    <string name="battery_saver_reminder_category">रिमाइन्डरहरू</string>
+    <string name="battery_saver_reminder_switch_title">ब्याट्री सेभरसम्बन्धी रिमाइन्डरहरू</string>
+    <string name="battery_saver_reminder_switch_summary">ब्याट्री कम हुँदा रिमाइन्डरहरू प्राप्त गर्नुहोस्</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">एड्याप्टिभ ब्याट्री प्रयोग गर्नुहोस्</string>
+    <string name="smart_battery_summary_on">अन छ</string>
+    <string name="smart_battery_summary_off">अफ छ</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">सफ्टवेयर अपडेट</string>
+    <string name="software_update_banner_checking">अपडेटहरू उपलब्ध भए नभएको कुरा जाँच गरिँदै छ…</string>
+    <string name="software_update_banner_up_to_date">तपाईंको डिभाइस अप टू डेट छ</string>
+    <string name="software_update_banner_update_available">अपडेटहरू उपलब्ध छन्</string>
+    <string name="software_update_can_be_updated_header">आफ्नो Pixel अझ राम्रो बनाउनुहोस्</string>
+    <string name="software_update_up_to_date_header">तपाईंको Pixel अप टू डेट छ</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s मा अपडेट गरिएको</string>
+    <string name="software_update_pending_update_summary">अपडेट गर्न बाँकी छ</string>
+    <string name="play_application_update_entry_title">एपका अपडेटहरू</string>
+    <string name="play_application_detail_indication_summary">अपडेटहरू उपलब्ध छन् वा छैनन् जाँच्नुहोस्</string>
+    <string name="system_update_entry_title">सिस्टम अपडेट</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">एनिमेसन पज गर्नुहोस्</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">अन्तर्निर्मित</string>
+    <string name="vpn_preference_group_title">अन्य</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">रिपेयर मोड</string>
+    <string name="repair_mode_summary">तपाईंको डिभाइस मर्मत गर्दा प्रयोग गरिने सुरक्षित स्पेस</string>
+    <string name="repair_mode_active_summary">रिपेयर मोडमा</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">क्विक एक्सेस</string>
+    <string name="simple_mode_description">टेक्स्ट र आइकनको आकार बढाउनुहोस्, लेआउट सरल बनाउनुहोस् र नेभिगेसन बटनहरू हाल्नुहोस्। LINK_BEGINसिम्पल भ्यूका बारेमा थप जान्नुहोस्।LINK_END</string>
+    <string name="simple_mode_off_summary">अफ छ / स्क्रिनको लेआउट सरल बनाउनुहोस् र टेक्स्ट सजिलैसँग पढ्न सकिने बनाउनुहोस्</string>
+    <string name="simple_mode_on_summary">अन छ / स्क्रिनको लेआउट सरल बनाउनुहोस् र टेक्स्ट सजिलैसँग पढ्न सकिने बनाउनुहोस्</string>
+    <string name="simple_mode_summary">टेक्स्ट अझ सजिलोसँग पढ्न मिल्ने बनाउनुहोस् र स्क्रिनको लेआउट तथा नेभिगेसन गर्ने सुविधा अझ सरल बनाउनुहोस्</string>
+    <string name="simple_mode_suw_description">डिजाइन र अनबोर्डिङ प्रक्रिया सरल बनाउन Pixel ले अत्यावश्यक एप र विजेट स्वतः डाउनलोड गर्ने, स्क्रिनको लेआउट अप्टिमाइज गर्ने, फन्ट मिलाउनेलगायतका कार्यहरू गर्न सक्छ</string>
+    <string name="simple_mode_suw_done_button">सम्पन्न भयो</string>
+    <string name="simple_mode_switch_title">सिम्पल भ्यू प्रयोग गर्नुहोस्</string>
+    <string name="simple_mode_title">सिम्पल भ्यू</string>
+    <string name="simple_view_dialog_negative_button">रद्द गर्नुहोस्</string>
+    <string name="simple_view_dialog_positive_button">अघि बढ्नुहोस्</string>
+    <string name="simple_view_feature_disabled_dialog_message">तपाईंले सिम्पल भ्यू अफ गर्नुभयो भने तपाईंको डिभाइसमा फन्ट, डिस्प्ले र लेआउटसम्बन्धी मूल सेटिङ लागू हुने छन्। <a href="https://support.google.com/pixelphone?p=pixel_simple_view">प्रत्येक फन्टसम्बन्धी यी सेटिङ परिवर्तन गर्ने तरिका सिक्नुहोस्।</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">तपाईंको डिभाइसमा योभन्दा पहिलेकै सेटिङ लागू हुने छ</string>
+    <string name="simple_view_feature_enabled_dialog_message">तपाईंले हाल सेट गर्नुभएको फन्ट \"सिम्पल भ्यू\" का सेटिङमा सेट गरिएको फन्टभन्दा अझ ठुलो छ। तपाईंले \"सिम्पल भ्यू\" अन गर्नुभयो भने फन्टको आकार कम हुने छ।</string>
+    <string name="simple_view_feature_enabled_dialog_title">फन्टको आकार कम हुने छ</string>
+</resources>

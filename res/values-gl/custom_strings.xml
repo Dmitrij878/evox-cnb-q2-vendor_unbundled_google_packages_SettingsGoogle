@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Borrar a consulta</string>
+    <string name="language_picker_page">Páxina de selector de idioma</string>
+    <string name="search_region">Busca rexións</string>
+    <string name="search_region_page">Páxina de busca de rexión</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Aforro de batería estándar</string>
+    <string name="basic_battery_saver_summary">Reduce os efectos visuais e a actividade en segundo plano. Activa o tema escuro se non está activado.</string>
+    <string name="extreme_battery_saver_title">Aforro de batería extremo</string>
+    <string name="extreme_battery_saver_summary">Inclúense todos os cambios indicados anteriormente. Tamén pon en pausa as aplicacións non esenciais e as súas notificacións.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Planificación e recordatorios</string>
+    <string name="battery_schedule_summary">Xestiona cando se activa Aforro de batería</string>
+    <string name="battery_saver_schedule_category">Planificación</string>
+    <string name="battery_saver_schedule_switch_title">Activar en función do nivel de batería</string>
+    <string name="battery_saver_schedule_switch_summary">A función Aforro de batería actívase cando a carga chega ao nivel que definiches</string>
+    <string name="battery_saver_reminder_category">Recordatorios</string>
+    <string name="battery_saver_reminder_switch_title">Recordatorios de Aforro de batería</string>
+    <string name="battery_saver_reminder_switch_summary">Recibe recordatorios cando quede pouca batería</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Usar batería intelixente</string>
+    <string name="smart_battery_summary_on">Opción activada</string>
+    <string name="smart_battery_summary_off">Opción desactivada</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Actualizacións de software</string>
+    <string name="software_update_banner_checking">Buscando actualizacións…</string>
+    <string name="software_update_banner_up_to_date">O dispositivo está actualizado</string>
+    <string name="software_update_banner_update_available">Actualizacións dispoñibles</string>
+    <string name="software_update_can_be_updated_header">Mellora o teu Pixel aínda máis</string>
+    <string name="software_update_up_to_date_header">O teu Pixel está actualizado</string>
+    <string name="software_update_up_to_specific_date_summary">Actualizouse o %1$s</string>
+    <string name="software_update_pending_update_summary">Actualización pendente</string>
+    <string name="play_application_update_entry_title">Actualizacións de aplicacións</string>
+    <string name="play_application_detail_indication_summary">Busca actualizacións</string>
+    <string name="system_update_entry_title">Actualización do sistema</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">pon en pausa a animación</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Integrada</string>
+    <string name="vpn_preference_group_title">Outra</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Modo de reparación</string>
+    <string name="repair_mode_summary">Contorno seguro para a reparación do dispositivo</string>
+    <string name="repair_mode_active_summary">En modo de reparación</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Acceso rápido</string>
+    <string name="simple_mode_description">Aumenta o tamaño do texto e das iconas, simplifica o deseño e engade botóns de navegación. LINK_BEGINMáis información sobre a Vista sinxela.LINK_END</string>
+    <string name="simple_mode_off_summary">Opción desactivada / Simplifica o deseño da pantalla e facilita a lectura do texto</string>
+    <string name="simple_mode_on_summary">Opción activada / Simplifica o deseño da pantalla e facilita a lectura do texto</string>
+    <string name="simple_mode_summary">Mellora a lexibilidade do texto e simplifica o deseño da pantalla e a navegación</string>
+    <string name="simple_mode_suw_description">Pixel pode descargar automaticamente widgets e aplicacións esenciais, optimizar o deseño da pantalla e axustar o tipo de letra, entre outras cousas, para conseguir un aspecto máis limpo e un proceso de incorporación sinxelo</string>
+    <string name="simple_mode_suw_done_button">Feito</string>
+    <string name="simple_mode_switch_title">Usar Vista sinxela</string>
+    <string name="simple_mode_title">Vista sinxela</string>
+    <string name="simple_view_dialog_negative_button">Cancelar</string>
+    <string name="simple_view_dialog_positive_button">Continuar</string>
+    <string name="simple_view_feature_disabled_dialog_message">Ao desactivar a Vista sinxela, o dispositivo recuperará a configuración orixinal do tipo de letra, a pantalla e o deseño. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Máis información sobre como cambiar as opcións individuais do tipo de letra.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">O dispositivo recuperará a configuración anterior</string>
+    <string name="simple_view_feature_enabled_dialog_message">O tipo de letra actual é máis grande que o da configuración de Vista sinxela. Reduciráselle o tamaño se usas Vista sinxela.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Reducirase o tamaño do tipo de letra</string>
+</resources>

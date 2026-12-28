@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Slett søket</string>
+    <string name="language_picker_page">Språkvelgerside</string>
+    <string name="search_region">Søk etter regioner</string>
+    <string name="search_region_page">Søkeregionside</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Standard batterisparing</string>
+    <string name="basic_battery_saver_summary">Reduserer visuelle effekter og bakgrunnsaktivitet. Slår på mørkt tema hvis det ikke er på allerede.</string>
+    <string name="extreme_battery_saver_title">Ekstrem batterisparing</string>
+    <string name="extreme_battery_saver_summary">Inkluderer alle endringene ovenfor. Setter også apper som ikke er nødvendige, og tilhørende varsler, på pause.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Tidsplan og påminnelser</string>
+    <string name="battery_schedule_summary">Administrer når batterisparing slås på</string>
+    <string name="battery_saver_schedule_category">Tidsplan</string>
+    <string name="battery_saver_schedule_switch_title">Slå på basert på batterinivået</string>
+    <string name="battery_saver_schedule_switch_summary">Batterisparing slås på når batteriet faller til et nivå du har valgt</string>
+    <string name="battery_saver_reminder_category">Påminnelser</string>
+    <string name="battery_saver_reminder_switch_title">Påminnelser for batterisparing</string>
+    <string name="battery_saver_reminder_switch_summary">Få påminnelser når enheten har lite batteri</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Bruk tilpasset batteri</string>
+    <string name="smart_battery_summary_on">På</string>
+    <string name="smart_battery_summary_off">Av</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Programvareoppdateringer</string>
+    <string name="software_update_banner_checking">Ser etter oppdateringer …</string>
+    <string name="software_update_banner_up_to_date">Enheten er oppdatert</string>
+    <string name="software_update_banner_update_available">Tilgjengelige oppdateringer</string>
+    <string name="software_update_can_be_updated_header">Få enda mer ut av Pixel-telefonen</string>
+    <string name="software_update_up_to_date_header">Pixel-telefonen er oppdatert</string>
+    <string name="software_update_up_to_specific_date_summary">Oppdatert %1$s</string>
+    <string name="software_update_pending_update_summary">Ventende oppdatering</string>
+    <string name="play_application_update_entry_title">Appoppdateringer</string>
+    <string name="play_application_detail_indication_summary">Se etter oppdateringer</string>
+    <string name="system_update_entry_title">Systemoppdatering</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">sett animasjonen på pause</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Innebygd</string>
+    <string name="vpn_preference_group_title">Andre</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Reparasjonsmodus</string>
+    <string name="repair_mode_summary">Trygt miljø for enhetsreparasjon</string>
+    <string name="repair_mode_active_summary">I reparasjonsmodus</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Rask tilgang</string>
+    <string name="simple_mode_description">Øk tekst- og ikonstørrelsen, gjør layouten enklere, og legg til navigeringsknapper. LINK_BEGINFinn ut mer om Enkel visning.LINK_END</string>
+    <string name="simple_mode_off_summary">Av / Forenkle skjermlayouten og gjør teksten lettere å lese</string>
+    <string name="simple_mode_on_summary">På / Forenkle skjermlayouten og gjør teksten enklere å lese</string>
+    <string name="simple_mode_summary">Gjør tekst mer lesbar og forenkle skjermlayout og navigering</string>
+    <string name="simple_mode_suw_description">For et renere design og enkel innføring kan Pixel automatisk laste ned nødvendige apper og moduler, optimalisere skjermoppsett, justere skrifttype med mer</string>
+    <string name="simple_mode_suw_done_button">Ferdig</string>
+    <string name="simple_mode_switch_title">Bruk enkel visning</string>
+    <string name="simple_mode_title">Enkel visning</string>
+    <string name="simple_view_dialog_negative_button">Avbryt</string>
+    <string name="simple_view_dialog_positive_button">Fortsett</string>
+    <string name="simple_view_feature_disabled_dialog_message">Når du slår av Enkel visning, bytter enheten tilbake til de opprinnelige innstillingene for skrifttype, skjerm og layout. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Finn ut hvordan du endrer innstillinger for skrifttyper enkeltvis.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Enheten bytter tilbake til de forrige innstillingene</string>
+    <string name="simple_view_feature_enabled_dialog_message">Den aktive skrifttypen er større enn Enkel visning-innstillingene. Hvis du tar i bruk Enkel visning, blir skriftstørrelsen mindre.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Skriftstørrelsen blir mindre</string>
+</resources>

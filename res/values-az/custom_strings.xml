@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Sorğunu təmizləyin</string>
+    <string name="language_picker_page">Dil seçici səhifə</string>
+    <string name="search_region">Bölgələri axtarın</string>
+    <string name="search_region_page">Region axtarış səhifəsi</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Standart Enerjiyə Qənaət</string>
+    <string name="basic_battery_saver_summary">Vizual effekt və arxa fon fəaliyyətinə limit qoyur. Artıq aktiv deyilsə, tünd temanı aktivləşdirir.</string>
+    <string name="extreme_battery_saver_title">Yüksək Enerji Qənaəti</string>
+    <string name="extreme_battery_saver_summary">Yuxarıdakı bütün dəyişikliklər daxildir. Əsas olmayan tətbiqlərə və onların bildirişlərinə də pauza verir.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Cədvəl və xatırladıcılar</string>
+    <string name="battery_schedule_summary">Enerjiyə Qənaətin nə zaman aktiv olmasını idarə edin</string>
+    <string name="battery_saver_schedule_category">Cədvəl</string>
+    <string name="battery_saver_schedule_switch_title">Batareya səviyyəsinə əsasən aktiv edin</string>
+    <string name="battery_saver_schedule_switch_summary">Batareya ayarladığınız səviyyəyə düşdükdə Enerjiyə Qənaət aktiv olur</string>
+    <string name="battery_saver_reminder_category">Xatırladıcılar</string>
+    <string name="battery_saver_reminder_switch_title">Enerjiyə Qənaət xatırlatmaları</string>
+    <string name="battery_saver_reminder_switch_summary">Enerji az olduqda xatırlatmalar alın</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Adaptiv Batareyadan istifadə edin</string>
+    <string name="smart_battery_summary_on">Aktiv</string>
+    <string name="smart_battery_summary_off">Deaktiv</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Proqram təminatı güncəllənməsi</string>
+    <string name="software_update_banner_checking">Güncəlləmə yoxlanılır…</string>
+    <string name="software_update_banner_up_to_date">Cihazınız güncəldir</string>
+    <string name="software_update_banner_update_available">Güncəlləmələr əlçatandır</string>
+    <string name="software_update_can_be_updated_header">Pixel-nizi daha da yaxşı edin</string>
+    <string name="software_update_up_to_date_header">Pixel güncəldir</string>
+    <string name="software_update_up_to_specific_date_summary">Güncəlləndi: %1$s</string>
+    <string name="software_update_pending_update_summary">Güncəllənməyi gözləyir</string>
+    <string name="play_application_update_entry_title">Tətbiq güncəllənmələri</string>
+    <string name="play_application_detail_indication_summary">Güncəllənmələri yoxlayın</string>
+    <string name="system_update_entry_title">Sistem güncəllənməsi</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">animasiyanı durdurun</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Daxilə quraşdırılmış</string>
+    <string name="vpn_preference_group_title">Digərləri</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Təmir rejimi</string>
+    <string name="repair_mode_summary">Cihaz təmiri üçün təhlükəsiz mühit</string>
+    <string name="repair_mode_active_summary">Təmir rejimində</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Sürətli Giriş</string>
+    <string name="simple_mode_description">Mətn və ikona ölçüsünü böyüdün, düzəni sadələşdirin və naviqasiya düymələri əlavə edin. LINK_BEGINSadə baxış haqqında ətraflı məlumat.LINK_END</string>
+    <string name="simple_mode_off_summary">Deaktiv/Ekran düzənini sadələşdirin və mətnin oxunmasını asanlaşdırın</string>
+    <string name="simple_mode_on_summary">Aktiv/Ekran düzənini sadələşdirin və mətnin oxunmasını asanlaşdırın</string>
+    <string name="simple_mode_summary">Mətn oxunuşunu təkmilləşdirin, ekran düzəni və naviqasiyanı sadələşdirin</string>
+    <string name="simple_mode_suw_description">Təmiz dizayn və sadə quraşdırma üçün Pixel əsas tətbiq və vidcetləri avtomatik endirə, ekran düzənini optimallaşdıra, şrifti tənzimləyə və s. edə bilər</string>
+    <string name="simple_mode_suw_done_button">Hazırdır</string>
+    <string name="simple_mode_switch_title">Sadə Baxışdan istifadə edin</string>
+    <string name="simple_mode_title">Sadə Baxış</string>
+    <string name="simple_view_dialog_negative_button">Ləğv edin</string>
+    <string name="simple_view_dialog_positive_button">Davam edin</string>
+    <string name="simple_view_feature_disabled_dialog_message">Sadə baxışı söndürdükdə cihaz orijinal şrift, displey və düzən ayarlarına qayıdacaq. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Bu fərdi şrift ayarlarını dəyişmək haqqında məlumat əldə edin.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Cihaz əvvəlki ayarlara qayıdacaq</string>
+    <string name="simple_view_feature_enabled_dialog_message">Cari şrift Sadə Baxış ayarlarından böyükdür. Sadə Baxışdan istifadə etdikdə şrift ölçüsü kiçildiləcək.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Şrift ölçüsü kiçildiləcək</string>
+</resources>

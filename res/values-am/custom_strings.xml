@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">መጠይቅ አጽዳ</string>
+    <string name="language_picker_page">የቋንቋ መራጭ ገፅ</string>
+    <string name="search_region">ክልሎችን ይፈልጉ</string>
+    <string name="search_region_page">የፍለጋ ክልል ገፅ</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">መደበኛ የባትሪ ኃይል ቆጣቢ</string>
+    <string name="basic_battery_saver_summary">የሚታዩ ነገሮች ተጽዕኖዎች እና የዳራ እንቅስቃሴን ይገድባል። ጠቆር ያለ ገጽታ ቀድሞውኑ ካልበራ ያበራዋል።</string>
+    <string name="extreme_battery_saver_title">ከፍተኛ ባትሪ ቆጣቢ</string>
+    <string name="extreme_battery_saver_summary">ከላይ የተዘረዘሩትን ሁሉንም ለውጦች ያካትታል። እንዲሁም መሠረታዊ ያልሆኑ መተግበሪያዎችን እና ማሳወቂያዎቻቸውን ባሉበት ያቆማል።</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">መርሐግብር እና አስታዋሾች</string>
+    <string name="battery_schedule_summary">የባትሪ ኃይል ቆጣቢ ሲበራ ያስተዳድሩ</string>
+    <string name="battery_saver_schedule_category">መርሐግብር</string>
+    <string name="battery_saver_schedule_switch_title">በባትሪ ደረጃ ላይ በመመስረት አብራ</string>
+    <string name="battery_saver_schedule_switch_summary">ባትሪው ወደ እርስዎ ያዋቀሩት ደረጃ ላይ ሲወርድ የባትሪ ኃይል ቆጣቢ ይበራል</string>
+    <string name="battery_saver_reminder_category">አስታዋሾች</string>
+    <string name="battery_saver_reminder_switch_title">የባትሪ ኃይል ቆጣቢ አስታዋሾች</string>
+    <string name="battery_saver_reminder_switch_summary">ባትሪ አነስተኛ ሲሆን አስታዋሾችን ያግኙ</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">ተለማማጅ ባትሪን ይጠቀሙ</string>
+    <string name="smart_battery_summary_on">በርቷል</string>
+    <string name="smart_battery_summary_off">ጠፍቷል</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">የሶፍትዌር ዝማኔዎች</string>
+    <string name="software_update_banner_checking">ዝማኔዎችን በመፈለግ ላይ…</string>
+    <string name="software_update_banner_up_to_date">የእርስዎ መሣሪያ የተዘመነ ነው</string>
+    <string name="software_update_banner_update_available">ዝማኔዎች አሉ</string>
+    <string name="software_update_can_be_updated_header">የእርስዎን Pixel ይበልጥ የተሻለ ያድርጉ</string>
+    <string name="software_update_up_to_date_header">የእርስዎ Pixel ወቅታዊ ነው</string>
+    <string name="software_update_up_to_specific_date_summary">ወደ %1$s ተዘምኗል</string>
+    <string name="software_update_pending_update_summary">በመጠባበቅ ላይ ያለ ዝማኔ</string>
+    <string name="play_application_update_entry_title">የመተግበሪያ ዝማኔዎች</string>
+    <string name="play_application_detail_indication_summary">ዝማኔዎች ካሉ ይፈትሹ</string>
+    <string name="system_update_entry_title">የሥርዓት ዝማኔ</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">እነማውን ባለበት ያቁሙ</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">አብሮገነብ</string>
+    <string name="vpn_preference_group_title">ሌሎች</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">የጥገና ሁነታ</string>
+    <string name="repair_mode_summary">ለመሣሪያ ጥገና ደህንነቱ የተጠበቀ አካባቢ</string>
+    <string name="repair_mode_active_summary">በመጠገን ሁነታ ውስጥ</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">ፈጣን መዳረሻ</string>
+    <string name="simple_mode_description">የጽሑፍ እና የአዶ መጠን ጨምር፣ አቀማመጥን አቃልል እና የአሰሳ አዝራሮችን አክል። LINK_BEGINስለ ቀላል ዕይታ የበለጠ ይወቁ።LINK_END</string>
+    <string name="simple_mode_off_summary">ጠፍቷል / የማያ ገፅ አቀማመጥን አቅልል እና ጽሑፍን ለማንበብ ቀላል አድርግ</string>
+    <string name="simple_mode_on_summary">በርቷል / የማያ ገፅ አቀማመጥን አቅልል እና ጽሑፍን ለማንበብ ቀላል አድርግ</string>
+    <string name="simple_mode_summary">የጽሁፍ ተነባቢነትን ያሻሽሉ እና የማያ ገፅ አቀማመጥን እና አሰሳን ያቅልሉ</string>
+    <string name="simple_mode_suw_description">የበለጠ ንጹህ ለሆነ ንድፍ እና ቀላል ማሳፈር፣ Pixel በራስ ሰር መሠረታዊ መተግበሪያዎች እና ምግብሮችን ማውረድ፣ የማያ ገፅ አቀማመጥ ማትባት፣ ቅርጸ-ቁምፊ ማስተካከል እና ሌሎችንም ማድረግ ይችላል</string>
+    <string name="simple_mode_suw_done_button">ተከናውኗል</string>
+    <string name="simple_mode_switch_title">ቀላል ዕይታን ይጠቀሙ</string>
+    <string name="simple_mode_title">ቀላል ዕይታ</string>
+    <string name="simple_view_dialog_negative_button">ይቅር</string>
+    <string name="simple_view_dialog_positive_button">ቀጥል</string>
+    <string name="simple_view_feature_disabled_dialog_message">ቀላል ዕይታን በማጥፋት መሣሪያዎ ወደ መጀመሪያው ቅርጸ-ቁምፊ፣ ማሳያ እና አቀማመጥ ቅንብሮች ይመለሳል። <a href="https://support.google.com/pixelphone?p=pixel_simple_view">እንዴት እነዚህን ተናጠል የቅርጸ-ቁምፊ ቅንብሮች መለወጥ እንደሚቻል ይወቁ።</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">መሣሪያዎ ወደ ቀዳሚዎቹ ቅንብሮች ይመለሳል</string>
+    <string name="simple_view_feature_enabled_dialog_message">የአሁኑ ቅርጸ-ቁምፊዎ ከቀላል ዕይታ ቅንብሮች የበለጠ ነው። ቀላል ዕይታን መጠቀም የቅርጸ-ቁምፊዎን መጠን ይቀንሳል።</string>
+    <string name="simple_view_feature_enabled_dialog_title">የቅርጸ-ቁምፊ መጠን ይቀንሳል</string>
+</resources>

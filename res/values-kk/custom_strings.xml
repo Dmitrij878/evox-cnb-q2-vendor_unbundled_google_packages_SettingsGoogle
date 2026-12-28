@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Сұрақты өшіру</string>
+    <string name="language_picker_page">Тіл таңдағыш беті</string>
+    <string name="search_region">Аймақтарды іздеу</string>
+    <string name="search_region_page">Аймақты іздеу беті</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Стандартты батарея үнемдеу режимі</string>
+    <string name="basic_battery_saver_summary">Визуалдық әсерлер мен фондық әрекет жұмысын шектейді. Қараңғы режим әлі қосылмаған болса, оны қосып қояды.</string>
+    <string name="extreme_battery_saver_title">Батареяны барынша үнемдеу режимі</string>
+    <string name="extreme_battery_saver_summary">Жоғарыда берілген барлық өзгерісті қамтиды. Сондай-ақ маңызды емес қолданбалар мен олардың хабарландыруларын кідіртіп қояды.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Кесте мен еске салғыштар</string>
+    <string name="battery_schedule_summary">Батареяны үнемдеу режимі қосылатын уақытты реттеу</string>
+    <string name="battery_saver_schedule_category">Кесте</string>
+    <string name="battery_saver_schedule_switch_title">Батарея деңгейіне қарай қосу</string>
+    <string name="battery_saver_schedule_switch_summary">Батарея сіз орнатқан деңгейге дейін азайғанда, батареяны үнемдеу режимі қосылады.</string>
+    <string name="battery_saver_reminder_category">Еске салғыштар</string>
+    <string name="battery_saver_reminder_switch_title">Батареяны үнемдеу режимінің еске салғыштары</string>
+    <string name="battery_saver_reminder_switch_summary">Батарея заряды төмен болғанда, еске салғыштар алу</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Батарея шығынын бейімдеу</string>
+    <string name="smart_battery_summary_on">Қосулы</string>
+    <string name="smart_battery_summary_off">Өшірулі</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Бағдарламалық құрал жаңартулары</string>
+    <string name="software_update_banner_checking">Жаңа нұсқалар тексеріліп жатыр…</string>
+    <string name="software_update_banner_up_to_date">Құрылғыңыз жаңартылды.</string>
+    <string name="software_update_banner_update_available">Жаңа нұсқалары бар.</string>
+    <string name="software_update_can_be_updated_header">Pixel-ді одан сайын жақсартыңыз</string>
+    <string name="software_update_up_to_date_header">Pixel смартфоныңыз жаңартылған</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s күніне дейін жаңартылды.</string>
+    <string name="software_update_pending_update_summary">Жаңарту процесі орындалып жатыр</string>
+    <string name="play_application_update_entry_title">Қолданбаның жаңа нұсқалары</string>
+    <string name="play_application_detail_indication_summary">Жаңартулардың бар-жоғын тексеру</string>
+    <string name="system_update_entry_title">Жүйені жаңарту</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">анимацияны кідірту</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Орнатылған</string>
+    <string name="vpn_preference_group_title">Басқалары</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Жөндеу режимі</string>
+    <string name="repair_mode_summary">Құрылғыны жөндеуге арналған қауіпсіз орта</string>
+    <string name="repair_mode_active_summary">Жөндеу режимінде</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Жылдам кіру</string>
+    <string name="simple_mode_description">Мәтін мен белгіше өлшемін үлкейтіңіз, форматты жеңілдетіңіз және навигация түймелерін қосыңыз. LINK_BEGINҚарапайым режим туралы толық ақпарат алыңыз.LINK_END</string>
+    <string name="simple_mode_off_summary">Өшірулі / Экран дизайнын жеңілдету және мәтін оңай оқылатындай қылу</string>
+    <string name="simple_mode_on_summary">Қосулы / Экран дизайнын жеңілдету және мәтін оңай оқылатындай қылу</string>
+    <string name="simple_mode_summary">Мәтіннің оқылуын, экран дизайнын, навигацияны жеңілдету</string>
+    <string name="simple_mode_suw_description">Дизайны анық, сондай-ақ алғаш қолданған адамға қарапайым әрі түсінікті болуы үшін, Pixel маңызды қолданбалар мен виджеттерді автоматты түрде жүктеп алып, экран форматын оңтайландыруы, қаріпті реттеуі және т.б. әрекеттерді орындауы мүмкін.</string>
+    <string name="simple_mode_suw_done_button">Дайын</string>
+    <string name="simple_mode_switch_title">Қарапайым режимді пайдалану</string>
+    <string name="simple_mode_title">Қарапайым режим</string>
+    <string name="simple_view_dialog_negative_button">Бас тарту</string>
+    <string name="simple_view_dialog_positive_button">Жалғастыру</string>
+    <string name="simple_view_feature_disabled_dialog_message">Қарапайым режимді өшірсеңіз, құрылғыңыз бастапқы қаріп, дисплей мен формат параметрлеріне оралады. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Осы жеке қаріп параметрлерін өзгерту жолын біліңіз.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Құрылғыңыз бұрынғы параметрлеріне оралады</string>
+    <string name="simple_view_feature_enabled_dialog_message">Қолданыстағы қаріп қарапайым режим параметрлеріндегі қаріптен үлкенірек. Қарапайым режимді қолдану кезінде қаріп өлшемі кішірейеді.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Қаріп өлшемі кішірейеді</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Tyhjennä kysely</string>
+    <string name="language_picker_page">Kielivalitsimen sivu</string>
+    <string name="search_region">Hae alueita</string>
+    <string name="search_region_page">Hakualueen sivu</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Akun vakiosäästö</string>
+    <string name="basic_battery_saver_summary">Rajoittaa visuaalisia tehosteita ja taustatoimintaa. Laittaa tumman teeman päälle, jos se ei vielä ole.</string>
+    <string name="extreme_battery_saver_title">Akun tehosäästö</string>
+    <string name="extreme_battery_saver_summary">Sisältää yllä mainitut muutokset. Keskeyttää myös toissijaiset sovellukset ja niiden ilmoitukset.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Aikataulu ja muistutukset</string>
+    <string name="battery_schedule_summary">Valitse, milloin virransäästö menee päälle</string>
+    <string name="battery_saver_schedule_category">Aikataulu</string>
+    <string name="battery_saver_schedule_switch_title">Laita päälle akun varaustason mukaan</string>
+    <string name="battery_saver_schedule_switch_summary">Virransäästö käynnistyy, kun akun virta laskee asettamasi tason alle</string>
+    <string name="battery_saver_reminder_category">Muistutukset</string>
+    <string name="battery_saver_reminder_switch_title">Virransäästömuistutukset</string>
+    <string name="battery_saver_reminder_switch_summary">Tilaa ilmoitukset akun alhaisesta varaustasosta</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Käytä mukautuvaa virtaa</string>
+    <string name="smart_battery_summary_on">Päällä</string>
+    <string name="smart_battery_summary_off">Pois päältä</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Ohjelmistopäivitykset</string>
+    <string name="software_update_banner_checking">Etsitään päivityksiä…</string>
+    <string name="software_update_banner_up_to_date">Laite on ajan tasalla</string>
+    <string name="software_update_banner_update_available">Päivityksiä saatavilla</string>
+    <string name="software_update_can_be_updated_header">Tee Pixelistä entistä parempi</string>
+    <string name="software_update_up_to_date_header">Pixelisi on ajan tasalla</string>
+    <string name="software_update_up_to_specific_date_summary">Päivitetty %1$s</string>
+    <string name="software_update_pending_update_summary">Päivitys odottaa</string>
+    <string name="play_application_update_entry_title">Sovelluspäivitykset</string>
+    <string name="play_application_detail_indication_summary">Tarkista päivitykset</string>
+    <string name="system_update_entry_title">Järjestelmäpäivitys</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">keskeytä animaatio</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Sisäänrakennettu</string>
+    <string name="vpn_preference_group_title">Muut</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Korjaustila</string>
+    <string name="repair_mode_summary">Turvallinen ympäristö laitteen korjausta varten</string>
+    <string name="repair_mode_active_summary">Korjaustilassa</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Pikakäyttö</string>
+    <string name="simple_mode_description">Suurenna tekstin ja kuvakkeen kokoa, yksinkertaista asettelua ja lisää navigointipainikkeet. LINK_BEGINLue lisää yksinkertaisesta näkymästä.LINK_END</string>
+    <string name="simple_mode_off_summary">Pois päältä / Yksinkertaista näytön asettelua ja helpota tekstin lukemista</string>
+    <string name="simple_mode_on_summary">Päällä / Yksinkertaista näytön asettelua ja helpota tekstin lukemista</string>
+    <string name="simple_mode_summary">Paranna tekstin luettavuutta ja yksinkertaista näytöllä siirtymistä ja sen asettelua</string>
+    <string name="simple_mode_suw_description">Pixel voi esimerkiksi ladata tärkeät sovellukset ja widgetit, optimoida näytön asettelun ja säätää fonttia automaattisesti, jotta asettelu on selkeää ja käyttöönotto helppoa</string>
+    <string name="simple_mode_suw_done_button">Valmis</string>
+    <string name="simple_mode_switch_title">Käytä yksinkertaista näkymää</string>
+    <string name="simple_mode_title">Yksinkertainen näkymä</string>
+    <string name="simple_view_dialog_negative_button">Peru</string>
+    <string name="simple_view_dialog_positive_button">Jatka</string>
+    <string name="simple_view_feature_disabled_dialog_message">Jos laitat yksinkertaisen näkymän pois päältä, laite palaa käyttämään alkuperäisiä fontti-, näyttö- ja asetteluasetuksia. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Katso, miten voit muuttaa näitä yksittäisiä fonttiasetuksia.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Laite palaa käyttämään aiempia asetuksia</string>
+    <string name="simple_view_feature_enabled_dialog_message">Nykyinen fontti on suurempi kuin yksinkertaisen näkymän asetus. Yksinkertaisen näkymän käyttäminen pienentää fonttikokoa.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Fonttikokoa pienennetään</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">محو طلب البحث</string>
+    <string name="language_picker_page">صفحة أداة اختيار اللغة</string>
+    <string name="search_region">البحث عن المناطق</string>
+    <string name="search_region_page">صفحة البحث عن المنطقة</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">توفير البطارية العادي</string>
+    <string name="basic_battery_saver_summary">يحدّ هذا الخيار من المؤثرات البصرية والأنشطة في الخلفية ويُفعِّل \"المظهر الداكن\" في حال لم يكُن مفعَّلاً.</string>
+    <string name="extreme_battery_saver_title">توفير شحن البطارية العالي</string>
+    <string name="extreme_battery_saver_summary">يشمل جميع التغييرات المذكورة أعلاه. ويتم أيضًا إيقاف التطبيقات غير الأساسية وإشعاراتها مؤقتًا.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">الجدول الزمني والتذكيرات</string>
+    <string name="battery_schedule_summary">يمكنك إدارة الحالات التي يتم فيها تفعيل ميزة \"توفير شحن البطارية\"</string>
+    <string name="battery_saver_schedule_category">الجدولة</string>
+    <string name="battery_saver_schedule_switch_title">التفعيل بناءً على مستوى البطارية</string>
+    <string name="battery_saver_schedule_switch_summary">يتم تفعيل وضع \"توفير شحن البطارية\" عندما ينخفض شحن البطارية إلى المستوى الذي تحدّده</string>
+    <string name="battery_saver_reminder_category">التذكيرات</string>
+    <string name="battery_saver_reminder_switch_title">تذكيرات ميزة \"توفير شحن البطارية\"</string>
+    <string name="battery_saver_reminder_switch_summary">يمكنك تلقّي تذكيرات عند انخفاض شحن البطارية</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">استخدام ميزة \"البطارية التكيُّفية\"</string>
+    <string name="smart_battery_summary_on">مفعّلة</string>
+    <string name="smart_battery_summary_off">غير مفعَّلة</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">تحديثات البرامج</string>
+    <string name="software_update_banner_checking">جارٍ البحث عن تحديثات…</string>
+    <string name="software_update_banner_up_to_date">جهازك مُحدَّث</string>
+    <string name="software_update_banner_update_available">تتوفّر تحديثات</string>
+    <string name="software_update_can_be_updated_header">‏تحسين أداء جهاز Pixel</string>
+    <string name="software_update_up_to_date_header">‏هاتف Pixel مُحدّث</string>
+    <string name="software_update_up_to_specific_date_summary">‏تم تحديثه في ‎%1$s</string>
+    <string name="software_update_pending_update_summary">في انتظار التحديث</string>
+    <string name="play_application_update_entry_title">تحديثات التطبيقات</string>
+    <string name="play_application_detail_indication_summary">البحث عن تحديثات</string>
+    <string name="system_update_entry_title">تحديث النظام</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">إيقاف الصورة المتحركة مؤقتًا</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">الإعدادات المدمجة</string>
+    <string name="vpn_preference_group_title">الإعدادات الأخرى</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">وضع الإصلاح</string>
+    <string name="repair_mode_summary">بيئة آمنة لإصلاح الجهاز</string>
+    <string name="repair_mode_active_summary">في وضع الإصلاح</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">الوصول السريع</string>
+    <string name="simple_mode_description">يمكنك تكبير حجم النص والرموز، وتبسيط التصميم، وإضافة أزرار التنقّل. LINK_BEGINمزيد من المعلومات حول ميزة \"العرض المبسّط\"LINK_END</string>
+    <string name="simple_mode_off_summary">غير مفعَّل / تبسيط تنسيق الشاشة وتسهيل قراءة النص</string>
+    <string name="simple_mode_on_summary">مفعَّل / يعمل الوضع على تبسيط تنسيق الشاشة وتسهيل قراءة النص</string>
+    <string name="simple_mode_summary">تحسين وضوح النص وتبسيط تنسيق الشاشة وطريقة التنقّل</string>
+    <string name="simple_mode_suw_description">‏يمكن لجهاز Pixel تلقائيًا تنزيل التطبيقات العادية والمصغّرة الأساسية وتحسين مظهر الشاشة وتعديل الخط وغير ذلك بهدف تسهيل عملية الإعداد وتقديم تصميم أوضح.</string>
+    <string name="simple_mode_suw_done_button">تم</string>
+    <string name="simple_mode_switch_title">استخدام ميزة \"العرض المبسّط\"</string>
+    <string name="simple_mode_title">العرض المبسّط</string>
+    <string name="simple_view_dialog_negative_button">إلغاء</string>
+    <string name="simple_view_dialog_positive_button">متابعة</string>
+    <string name="simple_view_feature_disabled_dialog_message">عند إيقاف ميزة \"العرض المبسّط\"، سيتم ضبط جهازك على الإعدادات الأصلية للخط والعرض والتصميم. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">كيفية تغيير إعدادات الخط بشكل فردي</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">سيتم ضبط جهازك على الإعدادات السابقة</string>
+    <string name="simple_view_feature_enabled_dialog_message">حجم الخط الذي تستخدمه حاليًا أكبر من الحجم المستخدَم في إعدادات ميزة \"العرض المبسّط\". وسيؤدي استخدام الميزة إلى تقليل حجم الخط.</string>
+    <string name="simple_view_feature_enabled_dialog_title">سيتم تقليل حجم الخط</string>
+</resources>

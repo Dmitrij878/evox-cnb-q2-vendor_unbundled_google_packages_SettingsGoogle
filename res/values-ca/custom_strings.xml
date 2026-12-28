@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Esborra la consulta</string>
+    <string name="language_picker_page">Pàgina del selector d\'idioma</string>
+    <string name="search_region">Cerca regions</string>
+    <string name="search_region_page">Pàgina de la regió de cerca</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Estalvi de bateria estàndard</string>
+    <string name="basic_battery_saver_summary">Limita els efectes visuals i l\'activitat en segon pla. Activa el tema fosc si encara no està activat.</string>
+    <string name="extreme_battery_saver_title">Estalvi de bateria extrem</string>
+    <string name="extreme_battery_saver_summary">Inclou tots els canvis anteriors. També posa en pausa aplicacions no essencials i les seves notificacions.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Programació i recordatoris</string>
+    <string name="battery_schedule_summary">Gestiona quan vols que s\'activi la funció Estalvi de bateria</string>
+    <string name="battery_saver_schedule_category">Programació</string>
+    <string name="battery_saver_schedule_switch_title">Activa segons el nivell de bateria</string>
+    <string name="battery_saver_schedule_switch_summary">La funció Estalvi de bateria s\'activa quan el nivell és inferior al que defineixis</string>
+    <string name="battery_saver_reminder_category">Recordatoris</string>
+    <string name="battery_saver_reminder_switch_title">Recordatoris d\'Estalvi de bateria</string>
+    <string name="battery_saver_reminder_switch_summary">Obtén recordatoris quan quedi poca bateria</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Utilitza la bateria adaptativa</string>
+    <string name="smart_battery_summary_on">Activat</string>
+    <string name="smart_battery_summary_off">Desactivat</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Actualitzacions del programari</string>
+    <string name="software_update_banner_checking">S\'estan cercant actualitzacions…</string>
+    <string name="software_update_banner_up_to_date">El dispositiu està actualitzat</string>
+    <string name="software_update_banner_update_available">Actualitzacions disponibles</string>
+    <string name="software_update_can_be_updated_header">Millora encara més el Pixel</string>
+    <string name="software_update_up_to_date_header">El Pixel està actualitzat</string>
+    <string name="software_update_up_to_specific_date_summary">Actualitzat el dia %1$s</string>
+    <string name="software_update_pending_update_summary">Actualització pendent</string>
+    <string name="play_application_update_entry_title">Actualitzacions d\'aplicacions</string>
+    <string name="play_application_detail_indication_summary">Cerca actualitzacions</string>
+    <string name="system_update_entry_title">Actualització del sistema</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">posa en pausa l\'animació</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Integrada</string>
+    <string name="vpn_preference_group_title">Altres</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Mode de reparació</string>
+    <string name="repair_mode_summary">Entorn segur per a la reparació del dispositiu</string>
+    <string name="repair_mode_active_summary">En mode de reparació</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Accés ràpid</string>
+    <string name="simple_mode_description">Augmenta la mida del text i de les icones, simplifica el disseny i afegeix botons de navegació. LINK_BEGINObtén més informació Vista simplificadaLINK_END.</string>
+    <string name="simple_mode_off_summary">Desactivat / Simplifica el disseny de la pantalla i facilita la lectura del text</string>
+    <string name="simple_mode_on_summary">Activat / Simplifica el disseny de la pantalla i facilita la lectura del text</string>
+    <string name="simple_mode_summary">Millora la llegibilitat del text i simplifica la navegació i el disseny de la pantalla</string>
+    <string name="simple_mode_suw_description">Perquè el disseny sigui més net i perquè el procés d\'incorporació sigui més senzill, Pixel pot baixar automàticament widgets i aplicacions essencials, optimitzar el disseny de la pantalla i ajustar la font, entre d\'altres</string>
+    <string name="simple_mode_suw_done_button">Fet</string>
+    <string name="simple_mode_switch_title">Utilitza Vista simplificada</string>
+    <string name="simple_mode_title">Vista simplificada</string>
+    <string name="simple_view_dialog_negative_button">Cancel·la</string>
+    <string name="simple_view_dialog_positive_button">Continua</string>
+    <string name="simple_view_feature_disabled_dialog_message">Si desactives Vista simplificada, el dispositiu tornarà a la configuració original de font, pantalla i disseny. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Obtén informació sobre com pots canviar la configuració individual de la font</a>.</string>
+    <string name="simple_view_feature_disabled_dialog_title">El dispositiu tornarà a la configuració anterior</string>
+    <string name="simple_view_feature_enabled_dialog_message">El cos de font actual és superior al de la configuració de Vista simplificada. Vista simplificada reduirà el cos de font.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Es reduirà el cos de font</string>
+</resources>

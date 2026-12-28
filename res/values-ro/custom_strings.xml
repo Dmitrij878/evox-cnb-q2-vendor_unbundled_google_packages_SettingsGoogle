@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Șterge interogarea</string>
+    <string name="language_picker_page">Pagina selectorului de limbă</string>
+    <string name="search_region">Caută regiuni</string>
+    <string name="search_region_page">Pagina regiunilor de căutare</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Economisirea bateriei standard</string>
+    <string name="basic_battery_saver_summary">Limitează efectele vizuale și activitatea din fundal. Activează Tema întunecată dacă nu este deja activată.</string>
+    <string name="extreme_battery_saver_title">Economisirea extremă a bateriei</string>
+    <string name="extreme_battery_saver_summary">Include toate modificările menționate mai sus. Întrerupe și aplicațiile neesențiale și notificările aferente.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Program și mementouri</string>
+    <string name="battery_schedule_summary">Stabilește când va porni Economisirea bateriei</string>
+    <string name="battery_saver_schedule_category">Program</string>
+    <string name="battery_saver_schedule_switch_title">Activează în funcție de nivelul bateriei</string>
+    <string name="battery_saver_schedule_switch_summary">Economisirea bateriei se activează când bateria scade la nivelul pe care l-ai stabilit</string>
+    <string name="battery_saver_reminder_category">Mementouri</string>
+    <string name="battery_saver_reminder_switch_title">Mementouri Economisirea bateriei</string>
+    <string name="battery_saver_reminder_switch_summary">Primește mementouri când se descarcă bateria</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Folosește Baterie adaptabilă</string>
+    <string name="smart_battery_summary_on">Activat</string>
+    <string name="smart_battery_summary_off">Dezactivat</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Actualizări de software</string>
+    <string name="software_update_banner_checking">Se caută actualizări…</string>
+    <string name="software_update_banner_up_to_date">Dispozitivul este actualizat</string>
+    <string name="software_update_banner_update_available">Actualizări disponibile</string>
+    <string name="software_update_can_be_updated_header">Optimizează-ți dispozitivul Pixel</string>
+    <string name="software_update_up_to_date_header">Dispozitivul Pixel este actualizat</string>
+    <string name="software_update_up_to_specific_date_summary">Actualizat pe %1$s</string>
+    <string name="software_update_pending_update_summary">Actualizare în așteptare</string>
+    <string name="play_application_update_entry_title">Actualizările aplicațiilor</string>
+    <string name="play_application_detail_indication_summary">Caută actualizări</string>
+    <string name="system_update_entry_title">Actualizare de sistem</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">întrerupe animația</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Încorporat</string>
+    <string name="vpn_preference_group_title">Altele</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Modul de reparare</string>
+    <string name="repair_mode_summary">Securizează mediul pentru repararea dispozitivului</string>
+    <string name="repair_mode_active_summary">În modul de remediere</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Acces rapid</string>
+    <string name="simple_mode_description">Mărește dimensiunea textului și a pictogramelor, simplifică aspectul și adaugă butoane de navigare. LINK_BEGINAflă mai multeLINK_END despre Afișarea simplificată.</string>
+    <string name="simple_mode_off_summary">Dezactivat / Simplifică aspectul ecranului și fă textul mai ușor de citit</string>
+    <string name="simple_mode_on_summary">Activat / Simplifică aspectul ecranului și fă textul mai ușor de citit</string>
+    <string name="simple_mode_summary">Îmbunătățește lizibilitatea textului și simplifică navigarea și aspectul ecranului</string>
+    <string name="simple_mode_suw_description">Pentru un design mai curat și o integrare mai simplă, Pixel poate descărca automat aplicațiile și widgeturile esențiale, poate optimiza aspectul ecranelor, poate ajusta fontul și altele</string>
+    <string name="simple_mode_suw_done_button">Gata</string>
+    <string name="simple_mode_switch_title">Folosește Vizualizarea simplificată</string>
+    <string name="simple_mode_title">Afișare simplificată</string>
+    <string name="simple_view_dialog_negative_button">Anulează</string>
+    <string name="simple_view_dialog_positive_button">Continuă</string>
+    <string name="simple_view_feature_disabled_dialog_message">Dacă dezactivezi Afișarea simplificată, dispozitivul va reveni la setările inițiale pentru font, afișare și aspect. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Află cum să modifici aceste setări individuale pentru font.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Dispozitivul va reveni la setările anterioare</string>
+    <string name="simple_view_feature_enabled_dialog_message">Fontul actual este mai mare decât cel din setările Vizualizării simplificate. Dacă folosești Vizualizarea simplificată, dimensiunea fontului va fi redusă.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Dimensiunea fontului va fi redusă</string>
+</resources>

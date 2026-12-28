@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Garbitu kontsulta</string>
+    <string name="language_picker_page">Hizkuntza-hautatzailearen orria</string>
+    <string name="search_region">Bilatu lurraldeak</string>
+    <string name="search_region_page">Bilaketaren lurraldea zehazteko orria</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Bateria-aurreztaile estandarra</string>
+    <string name="basic_battery_saver_summary">Ikusizko efektuak eta atzeko planoko jarduerak mugatzen ditu. Halaber, gai iluna aktibatzen du, dagoeneko aktibatuta ez badago.</string>
+    <string name="extreme_battery_saver_title">Muturreko bateria-aurreztailea</string>
+    <string name="extreme_battery_saver_summary">Goiko aukeran aipatutakoa aplikatzen zaio. Gainera, ezinbestekoak ez diren aplikazioak eta haien jakinarazpenak pausatzen ditu.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Programazioa eta gogorarazpenak</string>
+    <string name="battery_schedule_summary">Kudeatu noiz aktibatzen den Bateria-aurreztailea</string>
+    <string name="battery_saver_schedule_category">Programazioa</string>
+    <string name="battery_saver_schedule_switch_title">Aktibatu bateria-mailan oinarrituta</string>
+    <string name="battery_saver_schedule_switch_summary">Bateria zuk ezarritako maila batera iristean, Bateria-aurreztailea aktibatu egiten da</string>
+    <string name="battery_saver_reminder_category">Gogorarazpenak</string>
+    <string name="battery_saver_reminder_switch_title">Bateria-aurreztailearen gogorarazpenak</string>
+    <string name="battery_saver_reminder_switch_summary">Jaso gogorarazpenak bateria gutxi gelditzen zaizunean</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Erabili Bateria egokitua</string>
+    <string name="smart_battery_summary_on">Aktibatuta</string>
+    <string name="smart_battery_summary_off">Desaktibatuta</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Software-eguneratzeak</string>
+    <string name="software_update_banner_checking">Eguneratzeak bilatzen…</string>
+    <string name="software_update_banner_up_to_date">Gailua eguneratuta dago</string>
+    <string name="software_update_banner_update_available">Eguneratzeak daude</string>
+    <string name="software_update_can_be_updated_header">Hobetu Pixel-a</string>
+    <string name="software_update_up_to_date_header">Pixel-a eguneratuta dago</string>
+    <string name="software_update_up_to_specific_date_summary">Eguneratze-data: %1$s</string>
+    <string name="software_update_pending_update_summary">Eguneratzearen zain</string>
+    <string name="play_application_update_entry_title">Aplikazio-eguneratzeak</string>
+    <string name="play_application_detail_indication_summary">Bilatu eguneratzeak</string>
+    <string name="system_update_entry_title">Sistemaren eguneratzea</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">pausatu animazioa</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Integratuak</string>
+    <string name="vpn_preference_group_title">Bestelakoak</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Konponketa modua</string>
+    <string name="repair_mode_summary">Gailua konpontzeko ingurune segurua</string>
+    <string name="repair_mode_active_summary">Konponketa moduan</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Sarbide bizkorra</string>
+    <string name="simple_mode_description">Handitu testuaren eta ikonoen tamaina, sinplifikatu diseinua eta gehitu nabigazio-botoiak. LINK_BEGINLortu informazio gehiago ikuspegi sinpleari buruz.LINK_END</string>
+    <string name="simple_mode_off_summary">Desaktibatuta: sinplifikatu pantailaren diseinua, testua errazago irakurri ahal izateko</string>
+    <string name="simple_mode_on_summary">Aktibatuta: sinplifikatu pantailaren diseinua, testua errazago irakurri ahal izateko</string>
+    <string name="simple_mode_summary">Hobetu testuaren irakurgarritasuna eta sinplifikatu pantailaren diseinua eta nabigazioa</string>
+    <string name="simple_mode_suw_description">Diseinu garbiagoa eta hasierako prestakuntza errazagoa eskaintzeko, Pixel-ek automatikoki deskarga ditzake ezinbesteko aplikazio eta widgetak, baita pantailaren diseinua optimizatu, letra doitu, eta beste gauza asko egin ere</string>
+    <string name="simple_mode_suw_done_button">Eginda</string>
+    <string name="simple_mode_switch_title">Erabili Ikuspegi sinplea</string>
+    <string name="simple_mode_title">Ikuspegi sinplea</string>
+    <string name="simple_view_dialog_negative_button">Utzi</string>
+    <string name="simple_view_dialog_positive_button">Egin aurrera</string>
+    <string name="simple_view_feature_disabled_dialog_message">Ikuspegi sinplea desaktibatzen baduzu, letraren, bistaratzearen eta diseinuaren jatorrizko ezarpenak leheneratuko dira gailuan. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Lortu letraren banako ezarpen horiek aldatzeko argibideak.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Aurreko ezarpenak leheneratuko dira gailuan</string>
+    <string name="simple_view_feature_enabled_dialog_message">Oraingo letra ikuspegi sinplearen ezarpenei dagokiena baino handiagoa da. Ikuspegi sinplea erabiltzen baduzu, letra-tamaina txikiagoa izango da.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Letra-tamaina txikitu egingo da</string>
+</resources>

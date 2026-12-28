@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">প্ৰশ্ন মচক</string>
+    <string name="language_picker_page">ভাষা বাছনিকৰ্তাৰ পৃষ্ঠা</string>
+    <string name="search_region">অঞ্চল সন্ধান কৰক</string>
+    <string name="search_region_page">অঞ্চল সন্ধান কৰাৰ পৃষ্ঠা</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">মানক বেটাৰী সঞ্চয়কাৰী</string>
+    <string name="basic_battery_saver_summary">ভিজুৱেল ইফেক্ট আৰু পৃষ্ঠভূমিৰ কাৰ্যকলাপ সীমিত কৰে। ইতিমধ্যে অন কৰি থোৱা নাথাকিলে গাঢ় ৰঙৰ থীম অন কৰে।</string>
+    <string name="extreme_battery_saver_title">চৰম বেটাৰী সঞ্চয়কাৰী</string>
+    <string name="extreme_battery_saver_summary">ওপৰত সূচীবদ্ধ কৰা আটাইবোৰ সালসলনি অন্তৰ্ভুক্ত কৰে। অত্যাৱশ্যকীয় নোহোৱা এপ্‌ আৰু সেইবোৰৰ জাননীও পজ কৰে।</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">সময়সূচী আৰু ৰিমাইণ্ডাৰ</string>
+    <string name="battery_schedule_summary">বেটাৰী সঞ্চয়কাৰী কেতিয়া অন হ’ব লাগে সেয়া পৰিচালনা কৰক</string>
+    <string name="battery_saver_schedule_category">সময়সূচী</string>
+    <string name="battery_saver_schedule_switch_title">বেটাৰীৰ চাৰ্জৰ ওপৰত ভিত্তি কৰি অন হয়</string>
+    <string name="battery_saver_schedule_switch_summary">বেটাৰীৰ চাৰ্জ কমি আপুনি ছেট কৰা সীমা চুলে বেটাৰী সঞ্চয়কাৰী অন হয়</string>
+    <string name="battery_saver_reminder_category">ৰিমাইণ্ডাৰ</string>
+    <string name="battery_saver_reminder_switch_title">বেটাৰী সঞ্চয়কাৰীৰ ৰিমাইণ্ডাৰ</string>
+    <string name="battery_saver_reminder_switch_summary">বেটাৰীৰ চাৰ্জ কমিলে ৰিমাইণ্ডাৰ পাওক</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">অভিযোজিত বেটাৰী ব্যৱহাৰ কৰক</string>
+    <string name="smart_battery_summary_on">অন আছে</string>
+    <string name="smart_battery_summary_off">অফ আছে</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">ছফ্টৱেৰ আপডে’টসমূহ</string>
+    <string name="software_update_banner_checking">আপডে’ট আছে নেকি পৰীক্ষা কৰি থকা হৈছে…</string>
+    <string name="software_update_banner_up_to_date">আপোনাৰ ডিভাইচটো আপ-টু-ডে’ট হৈ আছে</string>
+    <string name="software_update_banner_update_available">আপডে’ট উপলব্ধ</string>
+    <string name="software_update_can_be_updated_header">আপোনাৰ Pixel আৰু উন্নত কৰক</string>
+    <string name="software_update_up_to_date_header">আপোনাৰ Pixel আপ টু ডে’ট আছে</string>
+    <string name="software_update_up_to_specific_date_summary">%1$sত আপডে’ট কৰা হৈছে</string>
+    <string name="software_update_pending_update_summary">বাকী থকা আপডে’ট</string>
+    <string name="play_application_update_entry_title">এপৰ আপডে’টসমূহ</string>
+    <string name="play_application_detail_indication_summary">আপডে’ট আছে নেকি চাওক</string>
+    <string name="system_update_entry_title">ছিষ্টেম আপডে’ট</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">এনিমেশ্বন পজ কৰক</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">বিল্ট-ইন</string>
+    <string name="vpn_preference_group_title">অন্য</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">মেৰামতিৰ ম’ড</string>
+    <string name="repair_mode_summary">ডিভাইচৰ মেৰামতিৰ বাবে সুৰক্ষিত পৰিৱেশ</string>
+    <string name="repair_mode_active_summary">মেৰামতি ম’ডত</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">তাৎক্ষণিক এক্সেছ</string>
+    <string name="simple_mode_description">পাঠ আৰু চিহ্নৰ আকাৰ বৃদ্ধি কৰক, লে’আউট সৰল কৰক আৰু নেভিগেশ্বন বুটামসমূহ যোগ দিয়ক। LINK_BEGINসৰল ভিউৰ বিষয়ে অধিক জানকLINK_END</string>
+    <string name="simple_mode_off_summary">অফ আছে / স্ক্ৰীনৰ লে’আউট সৰল কৰক আৰু পাঠটো পঢ়িবলৈ সহজ কৰক</string>
+    <string name="simple_mode_on_summary">অন আছে / স্ক্ৰীনৰ লে’আউট সৰল কৰক আৰু পাঠটো পঢ়িবলৈ সহজ কৰক</string>
+    <string name="simple_mode_summary">পাঠৰ স্পষ্টতা উন্নত কৰক আৰু স্ক্ৰীনৰ লে’আউট আৰু নেভিগে’শ্বন সৰল কৰক</string>
+    <string name="simple_mode_suw_description">আগতকৈ পৰিষ্কাৰ এটা ডিজাইন আৰু সৰল অনব’ৰ্ডিঙৰ বাবে Pixelএ স্বয়ংক্ৰিয়ভাৱে অত্যাৱশ্যকীয় এপ্‌ আৰু ৱিজেট ডাউনল’ড কৰিব পাৰে, স্ক্ৰীনৰ লে’আউট অপ্টিমাইজ কৰিব পাৰে, ফণ্ট মিলাব পাৰে আৰু অন্য বহুতো কাৰ্য কৰিব পাৰে</string>
+    <string name="simple_mode_suw_done_button">হ’ল</string>
+    <string name="simple_mode_switch_title">সৰল ভিউ ব্যৱহাৰ কৰক</string>
+    <string name="simple_mode_title">সৰল ভিউ</string>
+    <string name="simple_view_dialog_negative_button">বাতিল কৰক</string>
+    <string name="simple_view_dialog_positive_button">আগবাঢ়ক</string>
+    <string name="simple_view_feature_disabled_dialog_message">সৰল ভিউ অফ কৰি, আপোনাৰ ডিভাইচটো নিজৰ প্ৰকৃত ফণ্ট, ডিছপ্লে’ আৰু লে’আউটৰ ছেটিংলৈ উভতি যাব। <a href="https://support.google.com/pixelphone?p=pixel_simple_view">এই ব্যক্তিগত ফণ্টৰ ছেটিংসমূহ কেনেকৈ সলনি কৰে জানক।</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">আপোনাৰ ডিভাইচটো পূৰ্বৱৰ্তী ছেটিঙলৈ উভতি যাব</string>
+    <string name="simple_view_feature_enabled_dialog_message">আপোনাৰ বৰ্তমানৰ ফণ্টটো সৰল ভিউৰ ছেটিঙতকৈ ডাঙৰ। সৰল ভিউ ব্যৱহাৰ কৰাটোৱে আপোনাৰ ফণ্টৰ আকাৰ কমাব।</string>
+    <string name="simple_view_feature_enabled_dialog_title">ফণ্টৰ আকাৰ কমিব</string>
+</resources>

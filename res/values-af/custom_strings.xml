@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Vee navraag uit</string>
+    <string name="language_picker_page">Taalkieserbladsy</string>
+    <string name="search_region">Deursoek streke</string>
+    <string name="search_region_page">Deursoek streekbladsy</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Standaardbatterybespaarder</string>
+    <string name="basic_battery_saver_summary">Beperk visuele effekte en agtergrondaktiwiteit. Skakel donkertema aan as dit nie klaar aan is nie.</string>
+    <string name="extreme_battery_saver_title">Superbatterybespaarder</string>
+    <string name="extreme_battery_saver_summary">Sluit alle veranderinge wat hier bo gelys word, in. Onderbreek ook nienoodsaaklike apps en hul kennisgewings.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Skedule en onthounotas</string>
+    <string name="battery_schedule_summary">Bestuur wanneer Batterybespaarder aanskakel</string>
+    <string name="battery_saver_schedule_category">Skedule</string>
+    <string name="battery_saver_schedule_switch_title">Skakel aan op grond van batteryvlak</string>
+    <string name="battery_saver_schedule_switch_summary">Batterybespaarder skakel aan wanneer battery die vlak wat jy gestel het, bereik</string>
+    <string name="battery_saver_reminder_category">Onthounotas</string>
+    <string name="battery_saver_reminder_switch_title">Batterybespaarderonthounotas</string>
+    <string name="battery_saver_reminder_switch_summary">Kry onthounotas wanneer battery laag is</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Gebruik Aanpasbare Battery</string>
+    <string name="smart_battery_summary_on">Aan</string>
+    <string name="smart_battery_summary_off">Af</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Sagteware­opdaterings</string>
+    <string name="software_update_banner_checking">Kyk tans vir opdaterings …</string>
+    <string name="software_update_banner_up_to_date">Jou toestel is op datum</string>
+    <string name="software_update_banner_update_available">Opdaterings beskikbaar</string>
+    <string name="software_update_can_be_updated_header">Maak jou Pixel selfs beter</string>
+    <string name="software_update_up_to_date_header">Jou Pixel is bygewerk</string>
+    <string name="software_update_up_to_specific_date_summary">Opgedateer op %1$s</string>
+    <string name="software_update_pending_update_summary">Wag tans vir opdatering</string>
+    <string name="play_application_update_entry_title">Appopdaterings</string>
+    <string name="play_application_detail_indication_summary">Kyk vir opdaterings</string>
+    <string name="system_update_entry_title">Stelselopdatering</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">onderbreek die animasie</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Ingebou</string>
+    <string name="vpn_preference_group_title">Ander</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Herstelmodus</string>
+    <string name="repair_mode_summary">Veilige omgewing vir toestelherstel</string>
+    <string name="repair_mode_active_summary">In herstelmodus</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Kitstoegang</string>
+    <string name="simple_mode_description">Vergroot teks- en ikoongrootte, vereenvoudig uitleg en voeg navigasieknoppies by. LINK_BEGINKry meer inligting oor Skoonaansig.LINK_END</string>
+    <string name="simple_mode_off_summary">Af / Vereenvoudig skermuitleg en maak teks makliker om te lees</string>
+    <string name="simple_mode_on_summary">Aan / Vereenvoudig skermuitleg en maak teks makliker om te lees</string>
+    <string name="simple_mode_summary">Verbeter teksleesbaarheid en vereenvoudig skermuitleg en navigasie</string>
+    <string name="simple_mode_suw_description">Pixel kan, vir ’n skoner ontwerp en eenvoudige opstelling, noodsaaklike apps en legstukke outomaties aflaai, skermuitleg optimeer, lettertipe aanpas, en meer</string>
+    <string name="simple_mode_suw_done_button">Klaar</string>
+    <string name="simple_mode_switch_title">Gebruik Skoonaansig</string>
+    <string name="simple_mode_title">Skoonaansig</string>
+    <string name="simple_view_dialog_negative_button">Kanselleer</string>
+    <string name="simple_view_dialog_positive_button">Gaan voort</string>
+    <string name="simple_view_feature_disabled_dialog_message">Deur Skoonaansig af te skakel, sal jou toestel na die oorspronklike lettertipe-, skerm- en uitleginstellings terugkeer. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Vind uit hoe om hierdie individuele lettertipe-instellings te verander.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Jou toestel sal na vorige instellings terugkeer</string>
+    <string name="simple_view_feature_enabled_dialog_message">Jou huidige lettertipe is groter as die Skoonaansig-instellings. As jy Skoonaansig gebruik, sal dit jou lettergrootte verminder.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Lettergrootte sal verminder</string>
+</resources>

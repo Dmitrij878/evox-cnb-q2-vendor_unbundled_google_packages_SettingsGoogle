@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Clear query</string>
+    <string name="language_picker_page">Language picker page</string>
+    <string name="search_region">Search regions</string>
+    <string name="search_region_page">Search region page</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Standard Battery Saver</string>
+    <string name="basic_battery_saver_summary">Limits visual effects and background activity. Turns on Dark theme, if not already on.</string>
+    <string name="extreme_battery_saver_title">Extreme Battery Saver</string>
+    <string name="extreme_battery_saver_summary">Includes all changes listed above. Also pauses non-essential apps and their notifications.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Schedule and reminders</string>
+    <string name="battery_schedule_summary">Manage when Battery Saver turns on</string>
+    <string name="battery_saver_schedule_category">Schedule</string>
+    <string name="battery_saver_schedule_switch_title">Turn on based on battery level</string>
+    <string name="battery_saver_schedule_switch_summary">Battery Saver turns on when battery falls to a level that you set</string>
+    <string name="battery_saver_reminder_category">Reminders</string>
+    <string name="battery_saver_reminder_switch_title">Battery Saver reminders</string>
+    <string name="battery_saver_reminder_switch_summary">Get reminders when battery is low</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Use Adaptive Battery</string>
+    <string name="smart_battery_summary_on">On</string>
+    <string name="smart_battery_summary_off">Off</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Software updates</string>
+    <string name="software_update_banner_checking">Checking for updates…</string>
+    <string name="software_update_banner_up_to_date">Your device is up to date</string>
+    <string name="software_update_banner_update_available">Updates available</string>
+    <string name="software_update_can_be_updated_header">Make your Pixel even better</string>
+    <string name="software_update_up_to_date_header">Your Pixel is up to date</string>
+    <string name="software_update_up_to_specific_date_summary">Updated to %1$s</string>
+    <string name="software_update_pending_update_summary">Pending update</string>
+    <string name="play_application_update_entry_title">App updates</string>
+    <string name="play_application_detail_indication_summary">Check for updates</string>
+    <string name="system_update_entry_title">System update</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">pause the animation</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Built-in</string>
+    <string name="vpn_preference_group_title">Others</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Repair mode</string>
+    <string name="repair_mode_summary">Secure environment for device repair</string>
+    <string name="repair_mode_active_summary">In repair mode</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Quick access</string>
+    <string name="simple_mode_description">Increase text and icon size, simplify layout and add navigation buttons. LINK_BEGINLearn more about Simple View.LINK_END</string>
+    <string name="simple_mode_off_summary">Off/Simplify screen layout and make text easier to read</string>
+    <string name="simple_mode_on_summary">On/Simplify screen layout and make text easier to read</string>
+    <string name="simple_mode_summary">Improve text legibility and simplify screen layout and navigation</string>
+    <string name="simple_mode_suw_description">For a cleaner design and simple onboarding, Pixel can automatically download essential apps and widgets, optimise screen layout, adjust font and more</string>
+    <string name="simple_mode_suw_done_button">Done</string>
+    <string name="simple_mode_switch_title">Use Simple View</string>
+    <string name="simple_mode_title">Simple View</string>
+    <string name="simple_view_dialog_negative_button">Cancel</string>
+    <string name="simple_view_dialog_positive_button">Proceed</string>
+    <string name="simple_view_feature_disabled_dialog_message">By turning off Simple View, your device will return to its original font, display and layout settings. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Learn how to change these individual font settings.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Your device will return to previous settings</string>
+    <string name="simple_view_feature_enabled_dialog_message">Your current font is larger than the Simple View settings. Using Simple View will reduce your font size.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Font size will be reduced</string>
+</resources>

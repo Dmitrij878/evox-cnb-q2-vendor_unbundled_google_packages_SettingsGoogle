@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">استفسار صاف کریں</string>
+    <string name="language_picker_page">زبان منتخب کنندہ کا صفحہ</string>
+    <string name="search_region">علاقے تلاش کریں</string>
+    <string name="search_region_page">علاقے کا صفحہ تلاش کریں</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">معیاری بیٹری سیور</string>
+    <string name="basic_battery_saver_summary">ویژوئل کے اثرات اور پس منظر کی سرگرمی کو محدود کرتی ہے۔ گہری تھیم کے پہلے سے آن نہ ہونے پر اسے آن کرتی ہے۔</string>
+    <string name="extreme_battery_saver_title">انتہائی بیٹری سیور</string>
+    <string name="extreme_battery_saver_summary">اوپر درج کردہ تمام تبدیلیاں شامل ہیں۔ غیر ضروری ایپس اور ان کی اطلاعات کو بھی موقوف کرتا ہے۔</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">شیڈول اور یاد دہانیاں</string>
+    <string name="battery_schedule_summary">بیٹری سیور کے آن ہونے پر نظم کریں</string>
+    <string name="battery_saver_schedule_category">شیڈول</string>
+    <string name="battery_saver_schedule_switch_title">بیٹری کی سطح کی بنیاد پر آن کریں</string>
+    <string name="battery_saver_schedule_switch_summary">جب بیٹری آپ کی سیٹ کی گئی سطح تک گر جاتی ہے تو بیٹری سیور آن ہو جاتا ہے</string>
+    <string name="battery_saver_reminder_category">یاد دہانیاں</string>
+    <string name="battery_saver_reminder_switch_title">بیٹری سیور کی یاد دہانیاں</string>
+    <string name="battery_saver_reminder_switch_summary">بیٹری کے کم ہونے پر یاد دہانیاں حاصل کریں</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">تغیر پذیر بیٹری کا استعمال کریں</string>
+    <string name="smart_battery_summary_on">آن</string>
+    <string name="smart_battery_summary_off">آف</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">سافٹ ویئر اپ ڈیٹس</string>
+    <string name="software_update_banner_checking">اپ ڈیٹس چیک کی جا رہی ہیں…</string>
+    <string name="software_update_banner_up_to_date">آپ کا آلہ اپ ٹو ڈیٹ ہے</string>
+    <string name="software_update_banner_update_available">اپ ڈیٹس دستیاب ہیں</string>
+    <string name="software_update_can_be_updated_header">‏اپنے Pixel کو مزید بہتر بنائیں</string>
+    <string name="software_update_up_to_date_header">‏آپ کا Pixel اپ ٹو ڈیٹ ہے</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s کو اپ ڈیٹ کر دیا گیا</string>
+    <string name="software_update_pending_update_summary">زیر التوا اپ ڈیٹ</string>
+    <string name="play_application_update_entry_title">ایپ کی اپ ڈیٹس</string>
+    <string name="play_application_detail_indication_summary">اپ ڈیٹس چیک کریں</string>
+    <string name="system_update_entry_title">سسٹم اپ ڈیٹ</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">اینیمیشن کو موقوف کریں</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">پہلے سے شامل</string>
+    <string name="vpn_preference_group_title">دیگر</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">مرمت کی وضع</string>
+    <string name="repair_mode_summary">آلے کی مرمت کے لیے محفوظ ماحول</string>
+    <string name="repair_mode_active_summary">مرمتی وضع میں</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">فوری رسائی</string>
+    <string name="simple_mode_description">ٹیکسٹ اور آئیکن کا سائز بڑھائیں، لے آؤٹ کو آسان بنائيں اور نیویگیشن بٹنز شامل کریں۔ LINK_BEGINآسان منظر کے بارے میں مزید جانیں۔LINK_END</string>
+    <string name="simple_mode_off_summary">آف کریں / اسکرین لے آؤٹ کو آسان بنائیں اور ٹیکسٹ کو پڑھنے میں آسان بنائیں</string>
+    <string name="simple_mode_on_summary">آن کریں / اسکرین لے آؤٹ کو آسان بنائیں اور ٹیکسٹ کو پڑھنے میں آسان بنائیں</string>
+    <string name="simple_mode_summary">ٹیکسٹ کی شفافیت کو بہتر بنائیں اور اسکرین لے آؤٹ اور نیویگیشن کو آسان بنائیں</string>
+    <string name="simple_mode_suw_description">‏صاف ستھرا ڈیزائن اور آسان آن بورڈنگ کے لیے، Pixel خودکار طور پر ضروری ایپس اور ویجیٹس ڈاؤن لوڈ کر سکتا ہے، اسکرین لے آؤٹ کو بہتر بنا سکتا ہے، فونٹ کو ایڈجسٹ کر سکتا ہے اور بہت کچھ کر سکتا ہے</string>
+    <string name="simple_mode_suw_done_button">ہو گیا</string>
+    <string name="simple_mode_switch_title">آسان منظر استعمال کریں</string>
+    <string name="simple_mode_title">آسان منظر</string>
+    <string name="simple_view_dialog_negative_button">منسوخ کریں</string>
+    <string name="simple_view_dialog_positive_button">آگے بڑھیں</string>
+    <string name="simple_view_feature_disabled_dialog_message">آسان منظر کو آف کرنے پر، آپ کا آلہ اپنے اصل فونٹ، ڈسپلے اور لے آؤٹ کی ترتیبات پر واپس لوٹ جائے گا۔ <a href="https://support.google.com/pixelphone?p=pixel_simple_view">فونٹ کی ان انفرادی ترتیبات کو بدلنے کا طریقہ جانیں۔</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">آپ کا آلہ پچھلی ترتیبات پر واپس لوٹ جائے گا</string>
+    <string name="simple_view_feature_enabled_dialog_message">آپ کا موجودہ فونٹ آسان منظر کی ترتیبات سے بڑا ہے۔ آسان منظر استعمال کرنے سے آپ کے فونٹ کا سائز کم ہو جائے گا۔</string>
+    <string name="simple_view_feature_enabled_dialog_title">فونٹ کا سائز کم ہو جائے گا</string>
+</resources>

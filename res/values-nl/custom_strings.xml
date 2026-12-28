@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Zoekopdracht wissen</string>
+    <string name="language_picker_page">Pagina met taalkiezer</string>
+    <string name="search_region">Regio\'s zoeken</string>
+    <string name="search_region_page">Pagina voor zoekregio</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Standaard batterijbesparing</string>
+    <string name="basic_battery_saver_summary">Beperkt visuele effecten en activiteit op de achtergrond. Zet het donkere thema aan als dit nog niet actief is.</string>
+    <string name="extreme_battery_saver_title">Extreme batterijbesparing</string>
+    <string name="extreme_battery_saver_summary">Bevat alle hierboven vermelde wijzigingen. Onderbreekt ook niet-essentiële apps en de meldingen daarvan.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Planning en herinneringen</string>
+    <string name="battery_schedule_summary">Beheer wanneer Batterijbesparing aangaat</string>
+    <string name="battery_saver_schedule_category">Planning</string>
+    <string name="battery_saver_schedule_switch_title">Aanzetten op basis van batterijniveau</string>
+    <string name="battery_saver_schedule_switch_summary">Batterijbesparing gaat aan als de batterij onder het niveau komt dat je instelt</string>
+    <string name="battery_saver_reminder_category">Herinneringen</string>
+    <string name="battery_saver_reminder_switch_title">Herinneringen voor Batterijbesparing</string>
+    <string name="battery_saver_reminder_switch_summary">Krijg herinneringen als de batterij bijna leeg is</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Aangepast batterijgebruik gebruiken</string>
+    <string name="smart_battery_summary_on">Aan</string>
+    <string name="smart_battery_summary_off">Uit</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Software-updates</string>
+    <string name="software_update_banner_checking">Checken op updates…</string>
+    <string name="software_update_banner_up_to_date">Je apparaat is up-to-date</string>
+    <string name="software_update_banner_update_available">Updates beschikbaar</string>
+    <string name="software_update_can_be_updated_header">Maak je Pixel nog beter</string>
+    <string name="software_update_up_to_date_header">Je Pixel is up-to-date</string>
+    <string name="software_update_up_to_specific_date_summary">Geüpdatet op %1$s</string>
+    <string name="software_update_pending_update_summary">Update in behandeling</string>
+    <string name="play_application_update_entry_title">App-updates</string>
+    <string name="play_application_detail_indication_summary">Zoek naar updates</string>
+    <string name="system_update_entry_title">Systeemupdate</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">de animatie onderbreken</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Ingebouwd</string>
+    <string name="vpn_preference_group_title">Overig</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Reparatiemodus</string>
+    <string name="repair_mode_summary">Beveiligde omgeving voor apparaatreparatie</string>
+    <string name="repair_mode_active_summary">In reparatiemodus</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Snelle toegang</string>
+    <string name="simple_mode_description">Maak tekst en iconen groter, vereenvoudig de lay-out en voeg navigatieknoppen toe. LINK_BEGINMeer informatie over Eenvoudige weergave.LINK_END</string>
+    <string name="simple_mode_off_summary">Uit/Vereenvoudig de schermindeling en maak tekst makkelijker leesbaar</string>
+    <string name="simple_mode_on_summary">Aan/Vereenvoudig de schermindeling en maak tekst makkelijker leesbaar</string>
+    <string name="simple_mode_summary">Verbeter de leesbaarheid van tekst en vereenvoudig de schermindeling en navigatie</string>
+    <string name="simple_mode_suw_description">Voor een overzichtelijke indeling waarin je je apps makkelijk kunt vinden, kan je Pixel automatisch essentiële apps en widgets downloaden, de schermindeling optimaliseren en het lettertype aanpassen</string>
+    <string name="simple_mode_suw_done_button">Klaar</string>
+    <string name="simple_mode_switch_title">Eenvoudige weergave gebruiken</string>
+    <string name="simple_mode_title">Eenvoudige weergave</string>
+    <string name="simple_view_dialog_negative_button">Annuleren</string>
+    <string name="simple_view_dialog_positive_button">Doorgaan</string>
+    <string name="simple_view_feature_disabled_dialog_message">Als je Eenvoudige weergave uitzet, keert je apparaat terug naar de oorspronkelijke instellingen voor lettertype, weergave en lay-out. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Meer informatie over hoe je deze individuele lettertype-instellingen wijzigt.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Je apparaat keert terug naar de vorige instellingen</string>
+    <string name="simple_view_feature_enabled_dialog_message">Je huidige lettertype is groter dan de instellingen voor Eenvoudige weergave. Als je Eenvoudige weergave gebruikt, wordt de lettergrootte kleiner.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Lettergrootte wordt verkleind</string>
+</resources>

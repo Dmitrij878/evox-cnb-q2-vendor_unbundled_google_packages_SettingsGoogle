@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Futa hoja</string>
+    <string name="language_picker_page">Ukurasa wa kiteua lugha</string>
+    <string name="search_region">Tafuta maeneo</string>
+    <string name="search_region_page">Ukurasa wa kutafuta eneo</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Kiokoa Betri cha Wastani</string>
+    <string name="basic_battery_saver_summary">Hupunguza madoido yanayoonekana, na shughuli za chinichini. Huwasha mandhari meusi, iwapo bado hayajawashwa.</string>
+    <string name="extreme_battery_saver_title">Kiokoa Betri kwa Kina</string>
+    <string name="extreme_battery_saver_summary">Inajumuisha mabadiliko yote yaliyoorodheshwa hapo juu. Pia husitisha programu zisizo muhimu na arifa zake.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Ratiba na vikumbusho</string>
+    <string name="battery_schedule_summary">Dhibiti Kiokoa Betri kinapowaka</string>
+    <string name="battery_saver_schedule_category">Ratiba</string>
+    <string name="battery_saver_schedule_switch_title">Washa kulingana na chaji ya betri</string>
+    <string name="battery_saver_schedule_switch_summary">Kiokoa Betri huwaka chaji ya betri inapofikia kiwango ulichoweka</string>
+    <string name="battery_saver_reminder_category">Vikumbusho</string>
+    <string name="battery_saver_reminder_switch_title">Vikumbusho vya Kiokoa Betri</string>
+    <string name="battery_saver_reminder_switch_summary">Pata vikumbusho wakati chaji ya betri imepungua</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Tumia Betri Inayojirekebisha</string>
+    <string name="smart_battery_summary_on">Imewashwa</string>
+    <string name="smart_battery_summary_off">Imezimwa</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Masasisho ya programu</string>
+    <string name="software_update_banner_checking">Inatafuta masasisho…</string>
+    <string name="software_update_banner_up_to_date">Kifaa chako kimesasishwa</string>
+    <string name="software_update_banner_update_available">Masasisho yanapatikana</string>
+    <string name="software_update_can_be_updated_header">Boresha Pixel yako hata zaidi</string>
+    <string name="software_update_up_to_date_header">Pixel yako imesasishwa</string>
+    <string name="software_update_up_to_specific_date_summary">Imesasishwa %1$s</string>
+    <string name="software_update_pending_update_summary">Inasubiri sasisho</string>
+    <string name="play_application_update_entry_title">Masasisho ya programu</string>
+    <string name="play_application_detail_indication_summary">Angalia masasisho</string>
+    <string name="system_update_entry_title">Sasisho la mfumo</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">sitisha uhuishaji</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Imejumuishwa</string>
+    <string name="vpn_preference_group_title">Zingine</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Hali ya kurekebisha</string>
+    <string name="repair_mode_summary">Mazingira salama ya kurekebisha kifaa</string>
+    <string name="repair_mode_active_summary">Katika hali ya kurekebisha</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Ufikiaji wa haraka</string>
+    <string name="simple_mode_description">Ongeza ukubwa wa maandishi na aikoni, rahisisha muundo na uweke vitufe vya usogezaji. LINK_BEGINPata maelezo zaidi kuhusu Mwonekano Rahisi.LINK_END</string>
+    <string name="simple_mode_off_summary">Imezimwa / Rahisisha mpangilio wa skrini na ufanye maandishi yawe rahisi kusoma</string>
+    <string name="simple_mode_on_summary">Imewashwa / Rahisisha mpangilio wa skrini na ufanye maandishi yawe rahisi kusoma</string>
+    <string name="simple_mode_summary">Boresha hali ya kusomeka kwa maandishi na ufanye muundo na utumiaji wa skrini uwe rahisi</string>
+    <string name="simple_mode_suw_description">Ili kuweka muundo safi na utaratibu rahisi wa kuanza kutumia, Pixel inaweza kupakua kiotomatiki programu na wijeti muhimu, kuboresha muundo wa skrini, kurekebisha fonti na mengineyo</string>
+    <string name="simple_mode_suw_done_button">Nimemaliza</string>
+    <string name="simple_mode_switch_title">Tumia Mwonekano Rahisi</string>
+    <string name="simple_mode_title">Mwonekano Rahisi</string>
+    <string name="simple_view_dialog_negative_button">Acha</string>
+    <string name="simple_view_dialog_positive_button">Endelea</string>
+    <string name="simple_view_feature_disabled_dialog_message">Ukizima kipengele cha Mwonekano Rahisi, kifaa chako kitarejesha mipangilio yake halisi ya fonti, skrini na muundo. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Pata maelezo kuhusu jinsi ya kubadilisha mipangilio hii mahususi ya fonti.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Kifaa chako kitarejesha mipangilio ya awali</string>
+    <string name="simple_view_feature_enabled_dialog_message">Fonti yako ya sasa ni kubwa kuliko ya mipangilio ya kipengele cha Mwonekano Rahisi. Hatua ya kutumia kipengele cha Mwonekano Rahisi, itapunguza ukubwa wa fonti yako.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Ukubwa wa fonti utapunguka</string>
+</resources>

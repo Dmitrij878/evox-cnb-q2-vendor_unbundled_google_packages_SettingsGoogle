@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">क्‍वेरी साफ करा</string>
+    <string name="language_picker_page">भाषा निवडण्यासाठीचे पेज</string>
+    <string name="search_region">प्रदेश शोधा</string>
+    <string name="search_region_page">प्रदेश निवडण्यासाठीचे पेज</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">साधारण बॅटरी सेव्हर</string>
+    <string name="basic_battery_saver_summary">व्हिजुअल इफेक्ट आणि बॅकग्राउंड अ‍ॅक्टिव्हिटी मर्यादित करते. आधीपासून सुरू नसल्यास, गडद थीम सुरू करते.</string>
+    <string name="extreme_battery_saver_title">एक्स्ट्रीम बॅटरी सेव्हर</string>
+    <string name="extreme_battery_saver_summary">वर सूचीबद्ध केलेल्या सर्व बदलांचा समावेश करते. अत्यावश्यक नसलेली अ‍ॅप्स आणि त्यांची नोटिफिकेशनदेखील थांबवते.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">शेड्यूल आणि रिमाइंडर</string>
+    <string name="battery_schedule_summary">बॅटरी सेव्हर सुरू झाल्यावर व्यवस्थापित करा</string>
+    <string name="battery_saver_schedule_category">शेड्यूल करणे</string>
+    <string name="battery_saver_schedule_switch_title">बॅटरीच्या पातळीवर आधारित सुरू करा</string>
+    <string name="battery_saver_schedule_switch_summary">तुम्ही सेट केलेल्या पातळीवर बॅटरी येते, तेव्हा बॅटरी सेव्हर सुरू होते</string>
+    <string name="battery_saver_reminder_category">रिमाइंडर</string>
+    <string name="battery_saver_reminder_switch_title">बॅटरी सेव्हर रिमाइंडर</string>
+    <string name="battery_saver_reminder_switch_summary">बॅटरी कमी असताना रिमाइंडर मिळवा</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">अ‍डॅप्टिव्ह बॅटरी वापरा</string>
+    <string name="smart_battery_summary_on">सुरू आहे</string>
+    <string name="smart_battery_summary_off">बंद आहे</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">सॉफ्टवेअर अपडेट</string>
+    <string name="software_update_banner_checking">अपडेट तपासत आहे…</string>
+    <string name="software_update_banner_up_to_date">तुमचे डिव्हाइस अप टू डेट आहे</string>
+    <string name="software_update_banner_update_available">अपडेट उपलब्ध आहेत</string>
+    <string name="software_update_can_be_updated_header">तुमचे Pixel आणखी चांगले बनवा</string>
+    <string name="software_update_up_to_date_header">तुमचा Pixel अप टू डेट आहे</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s रोजी अपडेट केले आहे</string>
+    <string name="software_update_pending_update_summary">अपडेट प्रलंबित आहे</string>
+    <string name="play_application_update_entry_title">ॲप अपडेट</string>
+    <string name="play_application_detail_indication_summary">अपडेट तपासा</string>
+    <string name="system_update_entry_title">सिस्टीम अपडेट</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">अ‍ॅनिमेशन थांबवा</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">बिल्ट-इन</string>
+    <string name="vpn_preference_group_title">इतर</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">रिपेअर मोड</string>
+    <string name="repair_mode_summary">डिव्हाइस दुरुस्तीसाठी सुरक्षित वातावरण</string>
+    <string name="repair_mode_active_summary">रिपेअर मोडमध्ये आहे</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">झटपट ॲक्सेस</string>
+    <string name="simple_mode_description">मजकूराचा आणि आयकनचा आकार वाढवा, लेआउट साधा करा आणि नेव्हिगेशन बटणे जोडा. LINK_BEGINसुलभ दृश्य याविषयी अधिक जाणून घ्या.LINK_END</string>
+    <string name="simple_mode_off_summary">बंद / स्क्रीन लेआउट साधा करा आणि मजकूर वाचण्यास सोपा करा</string>
+    <string name="simple_mode_on_summary">सुरू / स्क्रीन लेआउट साधा करा आणि मजकूर वाचण्यास सोपा करा</string>
+    <string name="simple_mode_summary">मजकुराच्या सुवाच्यतेमध्ये सुधारणा करा आणि स्क्रीन लेआउट व नेव्हिगेशन सोपे करा</string>
+    <string name="simple_mode_suw_description">सुटसुटीत डिझाइन आणि सहजसोप्या ऑनबोर्डिंगसाठी, Pixel हे आवश्यक ॲप्स व विजेट आपोआप डाउनलोड करू शकते, स्क्रीन लेआउट ऑप्टिमाइझ करू शकते, फॉंट अ‍ॅडजस्ट करू शकते आणि आणखी बरेच काही करू शकते</string>
+    <string name="simple_mode_suw_done_button">पूर्ण झाले</string>
+    <string name="simple_mode_switch_title">सुलभ दृश्य वापरा</string>
+    <string name="simple_mode_title">सुलभ दृश्य</string>
+    <string name="simple_view_dialog_negative_button">रद्द करा</string>
+    <string name="simple_view_dialog_positive_button">पुढे सुरू ठेवा</string>
+    <string name="simple_view_feature_disabled_dialog_message">सुलभ दृश्य बंद केल्यामुळे, तुमचे डिव्हाइस त्याच्या मूळ फाँट, डिस्प्ले आणि लेआउट सेटिंग्जवर परत येईल. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">ही स्वतंत्र फाँट सेटिंग्ज कशी बदलावी हे जाणून घ्या</a>.</string>
+    <string name="simple_view_feature_disabled_dialog_title">तुमचे डिव्हाइस मागील सेटिंग्जवर परत येईल</string>
+    <string name="simple_view_feature_enabled_dialog_message">तुमचा सद्य फाँट हा सिंपल व्ह्यू च्या सेटिंग्जहून मोठा आहे. सिंपल व्ह्यू वापरल्याने तुमच्या फाँटचा आकार कमी होईल.</string>
+    <string name="simple_view_feature_enabled_dialog_title">फाँटचा आकार कमी होईल</string>
+</resources>

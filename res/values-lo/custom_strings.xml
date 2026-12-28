@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">ລຶບລ້າງຄຳຊອກຫາ</string>
+    <string name="language_picker_page">ໜ້າຕົວເລືອກພາສາ</string>
+    <string name="search_region">ຊອກຫາພາກພື້ນ</string>
+    <string name="search_region_page">ໜ້າຊອກຫາພາກພື້ນ</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">ຕົວປະຢັດແບັດເຕີຣີມາດຕະຖານ</string>
+    <string name="basic_battery_saver_summary">ຈຳກັດເອັບເຟັກພາບ ແລະ ການເຄື່ອນໄຫວໃນພື້ນຫຼັງ. ເປີດໃຊ້ຮູບແບບສີສັນມືດ, ຫາກຍັງບໍ່ໄດ້ເປີດ.</string>
+    <string name="extreme_battery_saver_title">ຕົວປະຢັດແບັດເຕີຣີຂັ້ນສຸດຂີດ</string>
+    <string name="extreme_battery_saver_summary">ຮວມທັງການປ່ຽນແປງທັງໝົດຕາມລາຍຊື່ດ້ານເທິງ. ນອກຈາກນັ້ນຍັງຢຸດແອັບທີ່ບໍ່ສຳຄັນ ແລະ ການແຈ້ງເຕືອນຂອງພວກມັນໄວ້ຊົ່ວຄາວນຳອີກ.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">ກຳນົດເວລາ ແລະ ການແຈ້ງເຕືອນ</string>
+    <string name="battery_schedule_summary">ຈັດການເມື່ອເປີດຕົວປະຢັດແບັດເຕີຣີ</string>
+    <string name="battery_saver_schedule_category">ກຳນົດເວລາ</string>
+    <string name="battery_saver_schedule_switch_title">ເປີດໂດຍອີງໃສ່ລະດັບແບັດເຕີຣີ</string>
+    <string name="battery_saver_schedule_switch_summary">ຕົວປະຢັດແບັດເຕີຣີຈະເປີດເມື່ອແບັດເຕີຣີຕົກຮອດລະດັບທີ່ທ່ານຕັ້ງໄວ້</string>
+    <string name="battery_saver_reminder_category">ການແຈ້ງເຕືອນ</string>
+    <string name="battery_saver_reminder_switch_title">ການແຈ້ງເຕືອນຕົວປະຢັດແບັດເຕີຣີ</string>
+    <string name="battery_saver_reminder_switch_summary">ຮັບການແຈ້ງເຕືອນເມື່ອແບັດເຕີຣີຕ່ຳ</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">ໃຊ້ແບັດເຕີຣີແບບປັບຕົວໄດ້</string>
+    <string name="smart_battery_summary_on">ເປີດ</string>
+    <string name="smart_battery_summary_off">ປິດ</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">ການອັບເດດຊອບແວ</string>
+    <string name="software_update_banner_checking">ກຳລັງກວດຫາການອັບເດດ…</string>
+    <string name="software_update_banner_up_to_date">ອຸປະກອນຂອງທ່ານອັບເດດຫຼ້າສຸດແລ້ວ</string>
+    <string name="software_update_banner_update_available">ມີອັບເດດມາໃໝ່</string>
+    <string name="software_update_can_be_updated_header">ເຮັດໃຫ້ Pixel ຂອງທ່ານມີປະສິດທິພາບດີຍິ່ງຂຶ້ນ</string>
+    <string name="software_update_up_to_date_header">Pixel ຂອງທ່ານອັບເດດແລ້ວ</string>
+    <string name="software_update_up_to_specific_date_summary">ອັບເດດເມື່ອ %1$s</string>
+    <string name="software_update_pending_update_summary">ກຳລັງລໍຖ້າການອັບເດດ</string>
+    <string name="play_application_update_entry_title">ອັບເດດແອັບ</string>
+    <string name="play_application_detail_indication_summary">ກວດເບິ່ງການອັບເດດ</string>
+    <string name="system_update_entry_title">ການອັບເດດລະບົບ</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">ຢຸດອະນິເມຊັນຊົ່ວຄາວ</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">ມີໃນຕົວ</string>
+    <string name="vpn_preference_group_title">ອື່ນໆ</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">ໂໝດສ້ອມແປງ</string>
+    <string name="repair_mode_summary">ສະພາບແວດລ້ອມທີ່ປອດໄພສຳລັບການສ້ອມແປງອຸປະກອນ</string>
+    <string name="repair_mode_active_summary">ຢູ່ໃນໂໝດການສ້ອມແປງ</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">ການເຂົ້າເຖິງດ່ວນ</string>
+    <string name="simple_mode_description">ເພີ່ມຂະໜາດຂໍ້ຄວາມ ແລະ ໄອຄອນ, ປັບໂຄງຮ່າງໃຫ້ອ່ານງ່າຍ ແລະ ເພີ່ມປຸ່ມການນຳທາງໄປຫາສ່ວນຕ່າງໆ. LINK_BEGINສຶກສາເພີ່ມເຕີມກ່ຽວກັບມຸມມອງແບບງ່າຍ.LINK_END</string>
+    <string name="simple_mode_off_summary">ປິດ / ຫຼຸດຄວາມຊັບຊ້ອນຂອງໂຄງຮ່າງໜ້າຈໍ ແລະ ເຮັດໃຫ້ຂໍ້ຄວາມອ່ານໄດ້ງ່າຍຂຶ້ນ</string>
+    <string name="simple_mode_on_summary">ເປີດ / ຫຼຸດຄວາມຊັບຊ້ອນຂອງໂຄງຮ່າງໜ້າຈໍ ແລະ ເຮັດໃຫ້ຂໍ້ຄວາມອ່ານໄດ້ງ່າຍຂຶ້ນ</string>
+    <string name="simple_mode_summary">ປັບປຸງຂໍ້ຄວາມໃຫ້ອ່ານງ່າຍຂຶ້ນ, ພ້ອມທັງຫຼຸດຄວາມຊັບຊ້ອນຂອງໂຄງຮ່າງໜ້າຈໍ ແລະ ການນຳທາງ</string>
+    <string name="simple_mode_suw_description">ສຳລັບການອອກແບບທີ່ເບິ່ງສະອາດຕາ ແລະ ການເລີ່ມຕົ້ນນຳໃຊ້ທີ່ຮຽບງ່າຍ, Pixel ສາມາດດາວໂຫຼດແອັບ ແລະ ວິດເຈັດສຳຄັນໂດຍອັດຕະໂນມັດ, ເພີ່ມປະສິດທິພາບໂຄງຮ່າງໜ້າຈໍ, ປັບຟອນ ແລະ ອື່ນໆ</string>
+    <string name="simple_mode_suw_done_button">ແລ້ວໆ</string>
+    <string name="simple_mode_switch_title">ໃຊ້ມຸມມອງແບບງ່າຍ</string>
+    <string name="simple_mode_title">ມຸມມອງແບບງ່າຍ</string>
+    <string name="simple_view_dialog_negative_button">ຍົກເລີກ</string>
+    <string name="simple_view_dialog_positive_button">ດຳເນີນການຕໍ່</string>
+    <string name="simple_view_feature_disabled_dialog_message">ໂດຍການປິດມຸມມອງແບບງ່າຍ, ອຸປະກອນຂອງທ່ານຈະກັບໄປໃຊ້ການຕັ້ງຄ່າຟອນ, ການສະແດງຜົນ ແລະ ໂຄງຮ່າງແບບເກົ່າ. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">ສຶກສາວິທີປ່ຽນການຕັ້ງຄ່າຟອນແຕ່ລະແບບເຫຼົ່ານີ້.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">ອຸປະກອນຂອງທ່ານຈະກັບໄປໃຊ້ການຕັ້ງຄ່າກ່ອນໜ້າ</string>
+    <string name="simple_view_feature_enabled_dialog_message">ຟອນປັດຈຸບັນຂອງທ່ານໃຫຍ່ກວ່າການຕັ້ງຄ່າຂອງມຸມມອງແບບງ່າຍ. ການໃຊ້ມຸມມອງແບບງ່າຍຈະຫຼຸດຂະໜາດຟອນຂອງທ່ານ.</string>
+    <string name="simple_view_feature_enabled_dialog_title">ຂະໜາດຟອນຈະຫຼຸດລົງ</string>
+</resources>

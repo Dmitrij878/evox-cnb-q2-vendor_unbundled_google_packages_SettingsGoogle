@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Асуулгыг цэвэрлэх</string>
+    <string name="language_picker_page">Хэл сонгох хуудас</string>
+    <string name="search_region">Бүс нутгуудаас хайх</string>
+    <string name="search_region_page">Хайх бүсийн хуудас</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Стандарт батарей хэмнэгч</string>
+    <string name="basic_battery_saver_summary">Визуал эффект, дэвсгэрийн үйл ажиллагааг хязгаарладаг. Бараан загварыг асаалттай биш бол асаана.</string>
+    <string name="extreme_battery_saver_title">Дээд зэргээр батарей хэмнэгч</string>
+    <string name="extreme_battery_saver_summary">Дээр жагсаасан бүх өөрчлөлт багтсан. Мөн чухал бус аппууд болон тэдгээрийн мэдэгдлүүдийг түр зогсооно.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Хуваарь болон сануулагчид</string>
+    <string name="battery_schedule_summary">Батарей хэмнэгч асах үед удирдах</string>
+    <string name="battery_saver_schedule_category">Хуваарь</string>
+    <string name="battery_saver_schedule_switch_title">Цэнэгийн түвшинд тулгуурлан асаах</string>
+    <string name="battery_saver_schedule_switch_summary">Цэнэг таны тохируулсан түвшнээс доош унах үед Батарей хэмнэгч асна</string>
+    <string name="battery_saver_reminder_category">Сануулагчид</string>
+    <string name="battery_saver_reminder_switch_title">Батарей хэмнэгчийн сануулагч</string>
+    <string name="battery_saver_reminder_switch_summary">Цэнэг бага байх үед сануулагч аваарай</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Дасан зохицох батарейг ашиглах</string>
+    <string name="smart_battery_summary_on">Асаалттай</string>
+    <string name="smart_battery_summary_off">Унтраалттай</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Программ хангамжийн шинэчлэлт</string>
+    <string name="software_update_banner_checking">Шинэчлэлт байгаа эсэхийг шалгаж байна…</string>
+    <string name="software_update_banner_up_to_date">Таны төхөөрөмж хамгийн шинэ байна</string>
+    <string name="software_update_banner_update_available">Шинэчлэлт хийх боломжтой байна</string>
+    <string name="software_update_can_be_updated_header">Pixel-ээ илүү сайжруулаарай</string>
+    <string name="software_update_up_to_date_header">Таны Pixel хамгийн шинэ байна</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s болгож шинэчилсэн</string>
+    <string name="software_update_pending_update_summary">Шинэчлэлт хүлээгдэж байна</string>
+    <string name="play_application_update_entry_title">Аппын шинэчлэлтүүд</string>
+    <string name="play_application_detail_indication_summary">Шинэчлэлт шалгах</string>
+    <string name="system_update_entry_title">Систем шинэчлэлт</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">хөдөлгөөнт зургийг түр зогсоох</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Бүрэлдэхүүн</string>
+    <string name="vpn_preference_group_title">Бусад</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Засварын горим</string>
+    <string name="repair_mode_summary">Төхөөрөмж засах аюулгүй орчин</string>
+    <string name="repair_mode_active_summary">Засварын горимд байна</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Шуурхай хандалт</string>
+    <string name="simple_mode_description">Текст, дүрс тэмдгийн хэмжээг нэмэгдүүлж, бүдүүвчийг хялбаршуулж, навигацын товчнууд нэмнэ үү. LINK_BEGINЭнгийн харагдах байдлын талаар нэмэлт мэдээлэл авна уу.LINK_END</string>
+    <string name="simple_mode_off_summary">Унтраалттай / Дэлгэцийн бүдүүвчийг хялбаршуулж, текстийг уншихад хялбар болгоно</string>
+    <string name="simple_mode_on_summary">Асаалттай / Дэлгэцийн бүдүүвчийг хялбарчилж, текстийг уншихад хялбар болгоно</string>
+    <string name="simple_mode_summary">Текстийн гаргацыг сайжруулж, дэлгэцийн бүдүүвч, навигацыг хялбарчилна уу</string>
+    <string name="simple_mode_suw_description">Дизайныг илүү цэвэрхэн байлгаж, дасан зохицох явцыг хялбаршуулахын тулд Pixel нь үндсэн апп, виджетийг автоматаар татах, дэлгэцийн бүдүүвчийг оновчлох, фонт тохируулах болон илүү олон зүйл хийх боломжтой</string>
+    <string name="simple_mode_suw_done_button">Болсон</string>
+    <string name="simple_mode_switch_title">Энгийн харагдах байдлыг ашиглах</string>
+    <string name="simple_mode_title">Энгийн харагдах байдал</string>
+    <string name="simple_view_dialog_negative_button">Цуцлах</string>
+    <string name="simple_view_dialog_positive_button">Үргэлжлүүлэх</string>
+    <string name="simple_view_feature_disabled_dialog_message">Энгийн харагдах байдлыг унтрааснаар таны төхөөрөмж фонт, дэлгэц, бүдүүвчийн үндсэн тохиргоо руугаа буцна. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Эдгээр тусдаа фонтын тохиргоог хэрхэн өөрчлөхийг мэдэж авна уу.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Таны төхөөрөмж өмнөх тохиргоо руугаа буцна</string>
+    <string name="simple_view_feature_enabled_dialog_message">Таны одоогийн фонт Энгийн харагдах байдлын тохиргооноос том байна. Энгийн харагдах байдлыг ашиглавал таны фонтын хэмжээг багасгана.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Фонтын хэмжээг багасгана</string>
+</resources>

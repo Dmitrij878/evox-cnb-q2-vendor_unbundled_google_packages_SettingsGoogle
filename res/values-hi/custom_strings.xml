@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">क्वेरी मिटाएं</string>
+    <string name="language_picker_page">\'भाषा चुनने की सुविधा\' पेज</string>
+    <string name="search_region">इलाके खोजें</string>
+    <string name="search_region_page">\'खोज का क्षेत्र\' पेज</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">स्टैंडर्ड बैटरी सेवर</string>
+    <string name="basic_battery_saver_summary">यह मोड, विज़ुअल इफ़ेक्ट के इस्तेमाल और बैकग्राउंड में होने वाली गतिविधि को कम करता है. अगर गहरे रंग वाली थीम पहले से चालू नहीं है, तो उसे भी चालू करता है.</string>
+    <string name="extreme_battery_saver_title">एक्स्ट्रीम बैटरी सेवर</string>
+    <string name="extreme_battery_saver_summary">ऊपर बताए गए सभी बदलाव लागू होंगे. इसके साथ ही, यह ग़ैर-ज़रूरी ऐप्लिकेशन की गतिविधियों और उनसे मिलने वाली सूचनाओं को रोक देगा.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">शेड्यूल करें और रिमाइंडर सेट करें</string>
+    <string name="battery_schedule_summary">बैटरी सेवर की सुविधा चालू होने पर मैनेज करें</string>
+    <string name="battery_saver_schedule_category">शेड्यूल करें</string>
+    <string name="battery_saver_schedule_switch_title">बैटरी लेवल के हिसाब से चालू हो</string>
+    <string name="battery_saver_schedule_switch_summary">सेट किए गए लेवल से कम बैटरी होने पर, बैटरी सेवर की सुविधा चालू हो जाएगी</string>
+    <string name="battery_saver_reminder_category">रिमाइंडर</string>
+    <string name="battery_saver_reminder_switch_title">बैटरी सेवर रिमाइंडर</string>
+    <string name="battery_saver_reminder_switch_summary">फ़ोन की बैटरी कम होने पर रिमाइंडर पाएं</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">ज़रूरत के हिसाब से बैटरी का इस्तेमाल करने की सुविधा आज़माएं</string>
+    <string name="smart_battery_summary_on">चालू है</string>
+    <string name="smart_battery_summary_off">बंद है</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">सॉफ़्टवेयर के अपडेट</string>
+    <string name="software_update_banner_checking">अपडेट खोजे जा रहे हैं…</string>
+    <string name="software_update_banner_up_to_date">आपका डिवाइस अप-टू-डेट है</string>
+    <string name="software_update_banner_update_available">अपडेट उपलब्ध हैं</string>
+    <string name="software_update_can_be_updated_header">अपने Pixel को पहले से बेहतर बनाएं</string>
+    <string name="software_update_up_to_date_header">आपका Pixel अप-टू-डेट है</string>
+    <string name="software_update_up_to_specific_date_summary">आखिरी अपडेट %1$s को किया गया था</string>
+    <string name="software_update_pending_update_summary">अपडेट पूरा नहीं हुआ</string>
+    <string name="play_application_update_entry_title">ऐप्लिकेशन के अपडेट</string>
+    <string name="play_application_detail_indication_summary">देखें कि क्या कोई अपडेट उपलब्ध है</string>
+    <string name="system_update_entry_title">सिस्टम अपडेट</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">ऐनिमेशन को रोकें</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">डिवाइस में पहले से मौजूद है</string>
+    <string name="vpn_preference_group_title">अन्य</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">रिपेयर मोड</string>
+    <string name="repair_mode_summary">डिवाइस रिपेयर करने के लिए सुरक्षित मोड</string>
+    <string name="repair_mode_active_summary">रिपेयर मोड में</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">क्विक ऐक्सेस</string>
+    <string name="simple_mode_description">टेक्स्ट और आइकॉन का साइज़ बढ़ाएं, लेआउट बेहतर करें, और नेविगेशन बटन जोड़ें. LINK_BEGINसिंपल व्यू की सुविधा के बारे में ज़्यादा जानें.LINK_END</string>
+    <string name="simple_mode_off_summary">बंद है / स्क्रीन के लेआउट को सरल बनाएं और टेक्स्ट को आसानी से पढ़ने लायक बनाएं</string>
+    <string name="simple_mode_on_summary">चालू करें / स्क्रीन के लेआउट को आसान बनाएं और टेक्स्ट को आसानी से पढ़ने लायक बनाएं</string>
+    <string name="simple_mode_summary">टेक्स्ट को आसानी से पढ़ने लायक बनाएं और स्क्रीन के लेआउट और नेविगेशन को आसान बनाएं</string>
+    <string name="simple_mode_suw_description">आपके लिए बेहतर डिज़ाइन उपलब्ध कराने और डिवाइस का इस्तेमाल शुरू करने की प्रोसेस आसान बनाने के लिए, Pixel ज़रूरी ऐप्लिकेशन और विजेट अपने-आप डाउनलोड कर सकता है. साथ ही, यह स्क्रीन का लेआउट ऑप्टिमाइज़ करने, फ़ॉन्ट का साइज़ बदलने वगैरह जैसे काम कर सकता है</string>
+    <string name="simple_mode_suw_done_button">हो गया</string>
+    <string name="simple_mode_switch_title">\'सिंपल व्यू\' सुविधा का इस्तेमाल करें</string>
+    <string name="simple_mode_title">सिंपल व्यू</string>
+    <string name="simple_view_dialog_negative_button">रद्द करें</string>
+    <string name="simple_view_dialog_positive_button">आगे बढ़ें</string>
+    <string name="simple_view_feature_disabled_dialog_message">सिंपल व्यू की सुविधा बंद करने पर आपके डिवाइस का फ़ॉन्ट, डिसप्ले, और लेआउट पहले जैसा हो जाएगा. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">फ़ॉन्ट की इन सेटिंग में बदलाव करने का तरीका जानें.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">आपके डिवाइस की सेटिंग पहले जैसी हो जाएंगी</string>
+    <string name="simple_view_feature_enabled_dialog_message">फ़िलहाल, आपके फ़ॉन्ट का साइज़ सिंपल व्यू की सेटिंग के फ़ॉन्ट साइज़ से बड़ा है. सिंपल व्यू का इस्तेमाल करने पर, फ़ॉन्ट साइज़ छोटा हो जाएगा.</string>
+    <string name="simple_view_feature_enabled_dialog_title">फ़ॉन्ट साइज़ छोटा हो जाएगा</string>
+</resources>

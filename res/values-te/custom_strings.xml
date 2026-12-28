@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">ప్రశ్నను క్లియర్ చేయండి</string>
+    <string name="language_picker_page">భాష సెలెక్టర్ పేజీ</string>
+    <string name="search_region">ప్రాంతాలను సెర్చ్ చేయండి</string>
+    <string name="search_region_page">ప్రాంతం కోసం సెర్చ్ చేసే పేజీ</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">స్టాండర్డ్ బ్యాటరీ సేవర్</string>
+    <string name="basic_battery_saver_summary">విజువల్ ఎఫెక్ట్‌లను, బ్యాక్‌గ్రౌండ్ యాక్టివిటీని పరిమితం చేస్తుంది. డార్క్ థీమ్ ఆన్‌లో లేకపోతే, దాన్ని ఆన్ చేస్తుంది.</string>
+    <string name="extreme_battery_saver_title">అధునాతన బ్యాటరీ సేవర్</string>
+    <string name="extreme_battery_saver_summary">పైన లిస్ట్ చేసిన అన్ని మార్పులు ఇందులో ఉంటాయి. అనవసరమైన యాప్‌లను, వాటి నోటిఫికేషన్‌లను కూడా పాజ్ చేస్తుంది.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">షెడ్యూల్, రిమైండర్‌లు</string>
+    <string name="battery_schedule_summary">బ్యాటరీ సేవర్ ఎప్పుడు ఆన్ అవ్వాలో మేనేజ్ చేయండి</string>
+    <string name="battery_saver_schedule_category">షెడ్యూల్</string>
+    <string name="battery_saver_schedule_switch_title">బ్యాటరీ స్థాయి ఆధారంగా ఆన్ చేయండి</string>
+    <string name="battery_saver_schedule_switch_summary">మీరు సెట్ చేసిన స్థాయికి బ్యాటరీ పడిపోయినప్పుడు బ్యాటరీ సేవర్ ఆన్ అవుతుంది</string>
+    <string name="battery_saver_reminder_category">రిమైండర్‌లు</string>
+    <string name="battery_saver_reminder_switch_title">బ్యాటరీ సేవర్ రిమైండర్‌లు</string>
+    <string name="battery_saver_reminder_switch_summary">బ్యాటరీ తక్కువగా ఉన్నప్పుడు రిమైండర్‌లను పొందండి</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">అనుకూల బ్యాటరీని ఉపయోగించండి</string>
+    <string name="smart_battery_summary_on">ఆన్‌లో ఉంది</string>
+    <string name="smart_battery_summary_off">ఆఫ్‌లో ఉంది</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">సాఫ్ట్‌వేర్ అప్‌డేట్‌లు</string>
+    <string name="software_update_banner_checking">అప్‌డేట్‌ల కోసం చెక్ చేస్తోంది…</string>
+    <string name="software_update_banner_up_to_date">మీ డివైజ్ అప్‌డేట్ అయ్యి ఉంది</string>
+    <string name="software_update_banner_update_available">అప్‌డేట్‌లు అందుబాటులో ఉన్నాయి</string>
+    <string name="software_update_can_be_updated_header">మీ Pixelను మరింత మెరుగుపరచండి</string>
+    <string name="software_update_up_to_date_header">మీ Pixel అప్‌డేట్ అయ్యి ఉంది</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s తేదీన అప్‌డేట్ చేయబడింది</string>
+    <string name="software_update_pending_update_summary">పెండింగ్‌లో ఉన్న అప్‌డేట్</string>
+    <string name="play_application_update_entry_title">యాప్ అప్‌డేట్‌లు</string>
+    <string name="play_application_detail_indication_summary">అప్‌డేట్‌ల కోసం చెక్ చేయండి</string>
+    <string name="system_update_entry_title">సిస్టమ్ అప్‌డేట్</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">యానిమేషన్‌ను పాజ్ చేయండి</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">బిల్ట్-ఇన్</string>
+    <string name="vpn_preference_group_title">ఇతరం</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">రిపేర్ మోడ్</string>
+    <string name="repair_mode_summary">డివైజ్ రిపేర్ కోసం సురక్షితమైన ఎన్విరాన్‌మెంట్‌</string>
+    <string name="repair_mode_active_summary">రిపేర్ మోడ్‌లో</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">క్విక్ యాక్సెస్</string>
+    <string name="simple_mode_description">టెక్స్ట్, చిహ్నం సైజ్‌ను పెంచండి, లేఅవుట్‌ను సింప్లిఫై చేసి, నావిగేషన్ బటన్‌లను జోడించండి. LINK_BEGINసింపుల్ వీక్షణ గురించి మరింత తెలుసుకోండిLINK_END.</string>
+    <string name="simple_mode_off_summary">స్క్రీన్ లేఅవుట్‌ను ఆఫ్ చేసి / సులభతరం చేసి, టెక్స్ట్‌ను సులభంగా చదవగలిగేలా చేయండి</string>
+    <string name="simple_mode_on_summary">స్క్రీన్ లేఅవుట్‌ను ఆన్ చేసి / సులభతరం చేసి, టెక్స్ట్‌ను సులభంగా చదవగలిగేలా చేయండి</string>
+    <string name="simple_mode_summary">టెక్స్ట్ స్పష్టతను మెరుగుపరుస్తుంది, స్క్రీన్ లేఅవుట్‌ను, నావిగేషన్‌ను సులభతరం చేస్తుంది</string>
+    <string name="simple_mode_suw_description">మీకు సులువైన ఆన్‌బోర్డింగ్‌ను, సరళమైన డిజైన్‌ను, అందించడానికి Pixel ఆటోమేటిక్‌గా ముఖ్యమైన యాప్‌లను, విడ్జెట్‌లను డౌన్‌లోడ్ చేయవచ్చు, స్క్రీన్ లేఅవుట్‌ను ఆప్టిమైజ్ చేయవచ్చు, ఫాంట్‌ను సర్దుబాటు చేయవచ్చు, అలాగే మరికొన్ని చర్యలు చేయవచ్చు</string>
+    <string name="simple_mode_suw_done_button">పూర్తయింది</string>
+    <string name="simple_mode_switch_title">సింపుల్ వీక్షణను ఉపయోగించండి</string>
+    <string name="simple_mode_title">సింపుల్ వీక్షణ</string>
+    <string name="simple_view_dialog_negative_button">రద్దు చేయండి</string>
+    <string name="simple_view_dialog_positive_button">కొనసాగించండి</string>
+    <string name="simple_view_feature_disabled_dialog_message">సింపుల్ వీక్షణను ఆఫ్ చేయడం ద్వారా, మీ డివైజ్ తిరిగి దాని ఒరిజినల్ ఫాంట్, డిస్‌ప్లే, లేఅవుట్ సెట్టింగ్‌లకు మారుతుంది. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">ఒక్కొక్క ఫాంట్ సెట్టింగ్‌ను మార్చడం ఎలాగో తెలుసుకోండి.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">మీ డివైజ్ మునుపటి సెట్టింగ్‌లకు తిరిగి మారుతుంది</string>
+    <string name="simple_view_feature_enabled_dialog_message">మీ ప్రస్తుత ఫాంట్, సులభమైన వీక్షణ సెట్టింగ్‌ల కంటే పెద్దది. సులభమైన వీక్షణను ఉపయోగిస్తే మీ ఫాంట్ సైజ్ తగ్గుతుంది.</string>
+    <string name="simple_view_feature_enabled_dialog_title">ఫాంట్ సైజ్ తగ్గుతుంది</string>
+</resources>

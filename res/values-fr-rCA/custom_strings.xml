@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Effacer la requête</string>
+    <string name="language_picker_page">Page du sélecteur de langue</string>
+    <string name="search_region">Recherchez des régions</string>
+    <string name="search_region_page">Page de recherche régionale</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Économiseur de pile standard</string>
+    <string name="basic_battery_saver_summary">Limite les effets visuels et l\'activité en arrière-plan. Active le thème Sombre, s\'il n\'est pas déjà activé.</string>
+    <string name="extreme_battery_saver_title">Économiseur de pile extrême</string>
+    <string name="extreme_battery_saver_summary">Comprend toutes les modifications énumérées ci-dessus. Met également en pause les applis non essentielles et leurs notifications.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Programme et rappels</string>
+    <string name="battery_schedule_summary">Gérez quand l\'Économiseur de pile s\'active</string>
+    <string name="battery_saver_schedule_category">Programme</string>
+    <string name="battery_saver_schedule_switch_title">Activer selon le niveau de la pile</string>
+    <string name="battery_saver_schedule_switch_summary">L\'Économiseur de pile s\'active lorsque le niveau de la pile atteint celui que vous avez défini</string>
+    <string name="battery_saver_reminder_category">Rappels</string>
+    <string name="battery_saver_reminder_switch_title">Rappels de l\'Économiseur de pile</string>
+    <string name="battery_saver_reminder_switch_summary">Recevez des rappels lorsque la pile est faible</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Utiliser la Pile adaptative</string>
+    <string name="smart_battery_summary_on">Activée</string>
+    <string name="smart_battery_summary_off">Désactivée</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Mises à jour logicielles</string>
+    <string name="software_update_banner_checking">Recherche de mises à jour en cours…</string>
+    <string name="software_update_banner_up_to_date">Votre appareil est à jour</string>
+    <string name="software_update_banner_update_available">Mises à jour proposées</string>
+    <string name="software_update_can_be_updated_header">Rendez votre Pixel encore meilleur</string>
+    <string name="software_update_up_to_date_header">Votre Pixel est à jour</string>
+    <string name="software_update_up_to_specific_date_summary">Mis à jour le %1$s</string>
+    <string name="software_update_pending_update_summary">Mise à jour en attente</string>
+    <string name="play_application_update_entry_title">Mises à jour d\'applis</string>
+    <string name="play_application_detail_indication_summary">Recherchez des mises à jour</string>
+    <string name="system_update_entry_title">Mise à jour du système</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">interrompre l\'animation</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Intégré</string>
+    <string name="vpn_preference_group_title">Autres</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Mode Réparation</string>
+    <string name="repair_mode_summary">Environnement sécurisé pour la réparation d\'appareil</string>
+    <string name="repair_mode_active_summary">En mode Réparation</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Accès rapide</string>
+    <string name="simple_mode_description">Augmentez la taille du texte et des icônes, simplifiez la mise en page et ajoutez des boutons de navigation. LINK_BEGINApprenez-en plus sur l\'Affichage simplifié.LINK_END</string>
+    <string name="simple_mode_off_summary">Désactivé – Simplifiez la mise en page de l\'écran et rendez le texte plus facile à lire</string>
+    <string name="simple_mode_on_summary">Activé – Simplifiez la mise en page de l\'écran et rendez le texte plus facile à lire</string>
+    <string name="simple_mode_summary">Améliorez la lisibilité du texte et simplifiez la mise en page de l\'écran ainsi que la navigation</string>
+    <string name="simple_mode_suw_description">Pour une conception plus épurée et une intégration simplifiée, Pixel peut télécharger automatiquement les applis et les widgets essentiels, optimiser la mise en page de l\'écran, ajuster la police et plus</string>
+    <string name="simple_mode_suw_done_button">Terminé</string>
+    <string name="simple_mode_switch_title">Utiliser l\'Affichage simplifié</string>
+    <string name="simple_mode_title">Affichage simplifié</string>
+    <string name="simple_view_dialog_negative_button">Annuler</string>
+    <string name="simple_view_dialog_positive_button">Continuer</string>
+    <string name="simple_view_feature_disabled_dialog_message">"En désactivant l'Affichage simplifié, votre appareil retrouvera ses paramètres de police, d'affichage et de mise en page d'origine. "<a href="https://support.google.com/pixelphone?p=pixel_simple_view">Découvrez comment modifier ces paramètres de police individuels.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Votre appareil reviendra aux paramètres précédents</string>
+    <string name="simple_view_feature_enabled_dialog_message">Votre police actuelle est plus grande que celle des paramètres de l\'Affichage simplifié. L\'utilisation de l\'Affichage simplifié réduira la taille de police.</string>
+    <string name="simple_view_feature_enabled_dialog_title">La taille de police sera réduite</string>
+</resources>

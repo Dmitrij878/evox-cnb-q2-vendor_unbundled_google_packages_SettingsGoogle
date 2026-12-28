@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">ਪੁੱਛਗਿੱਛ ਕਲੀਅਰ ਕਰੋ</string>
+    <string name="language_picker_page">ਭਾਸ਼ਾ ਚੋਣਕਾਰ ਪੰਨਾ</string>
+    <string name="search_region">ਖੇਤਰ ਖੋਜੋ</string>
+    <string name="search_region_page">ਖੇਤਰ ਪੰਨਾ ਖੋਜੋ</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">ਸਟੈਂਡਰਡ ਬੈਟਰੀ ਸੇਵਰ</string>
+    <string name="basic_battery_saver_summary">ਦ੍ਰਿਸ਼ਟੀਗਤ ਪ੍ਰਭਾਵਾਂ ਅਤੇ ਬੈਕਗ੍ਰਾਊਂਡ ਸਰਗਰਮੀ ਨੂੰ ਸੀਮਤ ਕਰਦਾ ਹੈ। ਜੇ ਗੂੜ੍ਹਾ ਥੀਮ ਪਹਿਲਾਂ ਤੋਂ ਚਾਲੂ ਨਹੀਂ ਹੈ, ਤਾਂ ਉਸਨੂੰ ਚਾਲੂ ਕਰਦਾ ਹੈ।</string>
+    <string name="extreme_battery_saver_title">ਐਕਸਟ੍ਰੀਮ ਬੈਟਰੀ ਸੇਵਰ</string>
+    <string name="extreme_battery_saver_summary">ਇਸ ਵਿਸ਼ੇਸ਼ਤਾ ਵਿੱਚ ਉੱਪਰ ਸੂਚੀਬੱਧ ਕੀਤੀਆਂ ਸਾਰੀਆਂ ਤਬਦੀਲੀਆਂ ਸ਼ਾਮਲ ਹਨ। ਇਹ ਗੈਰ-ਜ਼ਰੂਰੀ ਐਪਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੂਚਨਾਵਾਂ ਨੂੰ ਵੀ ਰੋਕਦੀ ਹੈ।</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">ਸਮਾਂ-ਸੂਚੀ ਅਤੇ ਰਿਮਾਈਂਡਰ</string>
+    <string name="battery_schedule_summary">ਬੈਟਰੀ ਸੇਵਰ ਦੇ ਚਾਲੂ ਹੋਣ ਦੇ ਸਮੇਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ</string>
+    <string name="battery_saver_schedule_category">ਸਮਾਂ-ਸੂਚੀ</string>
+    <string name="battery_saver_schedule_switch_title">ਬੈਟਰੀ ਪੱਧਰ ਦੇ ਆਧਾਰ \'ਤੇ ਚਾਲੂ ਕਰੋ</string>
+    <string name="battery_saver_schedule_switch_summary">ਜਦੋਂ ਬੈਟਰੀ ਤੁਹਾਡੇ ਵੱਲੋਂ ਸੈੱਟ ਕੀਤੇ ਗਏ ਪੱਧਰ \'ਤੇ ਆ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਬੈਟਰੀ ਸੇਵਰ ਵਿਸ਼ੇਸ਼ਤਾ ਚਾਲੂ ਹੋ ਜਾਂਦੀ ਹੈ</string>
+    <string name="battery_saver_reminder_category">ਰਿਮਾਈਂਡਰ</string>
+    <string name="battery_saver_reminder_switch_title">ਬੈਟਰੀ ਸੇਵਰ ਦੇ ਰਿਮਾਈਂਡਰ</string>
+    <string name="battery_saver_reminder_switch_summary">ਬੈਟਰੀ ਘੱਟ ਹੋਣ \'ਤੇ ਰਿਮਾਈਂਡਰ ਪ੍ਰਾਪਤ ਕਰੋ</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">ਅਡੈਪਟਿਵ ਬੈਟਰੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੀ ਵਰਤੋਂ ਕਰੋ</string>
+    <string name="smart_battery_summary_on">ਚਾਲੂ ਹੈ</string>
+    <string name="smart_battery_summary_off">ਬੰਦ ਹੈ</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">ਸਾਫ਼ਟਵੇਅਰ ਅੱਪਡੇਟ</string>
+    <string name="software_update_banner_checking">ਅੱਪਡੇਟਾਂ ਲਈ ਜਾਂਚ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ…</string>
+    <string name="software_update_banner_up_to_date">ਤੁਹਾਡਾ ਡੀਵਾਈਸ ਅੱਪ-ਟੂ-ਡੇਟ ਹੈ</string>
+    <string name="software_update_banner_update_available">ਅੱਪਡੇਟ ਉਪਲਬਧ ਹਨ</string>
+    <string name="software_update_can_be_updated_header">ਆਪਣੇ Pixel ਨੂੰ ਹੋਰ ਬਿਹਤਰ ਬਣਾਓ</string>
+    <string name="software_update_up_to_date_header">ਤੁਹਾਡਾ Pixel ਅੱਪ-ਟੂ-ਡੇਟ ਹੈ</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ</string>
+    <string name="software_update_pending_update_summary">ਅੱਪਡੇਟ ਵਿਚਾਰ-ਅਧੀਨ ਹੈ</string>
+    <string name="play_application_update_entry_title">ਐਪ ਅੱਪਡੇਟ</string>
+    <string name="play_application_detail_indication_summary">ਅੱਪਡੇਟਾਂ ਲਈ ਜਾਂਚ ਕਰੋ</string>
+    <string name="system_update_entry_title">ਸਿਸਟਮ ਅੱਪਡੇਟ</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">ਐਨੀਮੇਸ਼ਨ ਨੂੰ ਰੋਕੋ</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">ਬਿਲਟ-ਇਨ</string>
+    <string name="vpn_preference_group_title">ਹੋਰ</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">ਮੁਰੰਮਤ ਮੋਡ</string>
+    <string name="repair_mode_summary">ਡੀਵਾਈਸ ਦੀ ਮੁਰੰਮਤ ਲਈ ਸੁਰੱਖਿਅਤ ਵਾਤਾਵਰਨ</string>
+    <string name="repair_mode_active_summary">ਮੁਰੰਮਤ ਮੋਡ ਵਿੱਚ</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">ਤਤਕਾਲ ਪਹੁੰਚ</string>
+    <string name="simple_mode_description">ਲਿਖਤ ਅਤੇ ਪ੍ਰਤੀਕ ਦਾ ਆਕਾਰ ਵਧਾਓ, ਖਾਕਾ ਅਸਾਨ ਬਣਾਓ ਅਤੇ ਨੈਵੀਗੇਸ਼ਨ ਬਟਨਾਂ ਨੂੰ ਸ਼ਾਮਲ ਕਰੋ। LINK_BEGINਸਿੰਪਲ ਵਿਊ ਬਾਰੇ ਹੋਰ ਜਾਣੋ।LINK_END</string>
+    <string name="simple_mode_off_summary">ਬੰਦ ਕਰੋ / ਸਕ੍ਰੀਨ ਦੇ ਖਾਕੇ ਨੂੰ ਸਰਲ ਬਣਾਓ ਅਤੇ ਲਿਖਤ ਨੂੰ ਪੜ੍ਹਨਾ ਆਸਾਨ ਬਣਾਓ</string>
+    <string name="simple_mode_on_summary">ਚਾਲੂ ਕਰੋ / ਸਕ੍ਰੀਨ ਦੇ ਖਾਕੇ ਨੂੰ ਸਰਲ ਬਣਾਓ ਅਤੇ ਲਿਖਤ ਨੂੰ ਪੜ੍ਹਨਾ ਆਸਾਨ ਬਣਾਓ</string>
+    <string name="simple_mode_summary">ਲਿਖਤ ਸਪਸ਼ਟਤਾ ਨੂੰ ਬਿਹਤਰ ਬਣਾਓ ਅਤੇ ਸਕ੍ਰੀਨ ਖਾਕੇ ਅਤੇ ਨੈਵੀਗੇਸ਼ਨ ਨੂੰ ਸਰਲ ਬਣਾਓ</string>
+    <string name="simple_mode_suw_description">ਬਿਹਤਰ ਡਿਜ਼ਾਈਨ ਅਤੇ ਸਰਲ ਆਨਬੋਰਡਿੰਗ ਲਈ, Pixel ਸਵੈਚਲਿਤ ਤੌਰ \'ਤੇ ਜ਼ਰੂਰੀ ਐਪਾਂ ਅਤੇ ਵਿਜੇਟਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦਾ ਹੈ, ਸਕ੍ਰੀਨ ਖਾਕੇ ਨੂੰ ਸੁਯੋਗ ਬਣਾ ਸਕਦਾ ਹੈ, ਫ਼ੌਂਟ ਨੂੰ ਵਿਵਸਥਿਤ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਹੋਰ ਬਹੁਤ ਕੁਝ ਕਰ ਸਕਦਾ ਹੈ</string>
+    <string name="simple_mode_suw_done_button">ਹੋ ਗਿਆ</string>
+    <string name="simple_mode_switch_title">ਸਿੰਪਲ ਵਿਊ ਵਰਤੋ</string>
+    <string name="simple_mode_title">ਸਿੰਪਲ ਵਿਊ</string>
+    <string name="simple_view_dialog_negative_button">ਰੱਦ ਕਰੋ</string>
+    <string name="simple_view_dialog_positive_button">ਅੱਗੇ ਵਧੋ</string>
+    <string name="simple_view_feature_disabled_dialog_message">"ਸਿੰਪਲ ਵਿਊ ਨੂੰ ਬੰਦ ਕਰਨ 'ਤੇ, ਤੁਹਾਡਾ ਡੀਵਾਈਸ ਆਪਣੇ ਮੂਲ ਫ਼ੌਂਟ, ਡਿਸਪਲੇ ਅਤੇ ਖਾਕਾ ਸੈਟਿੰਗਾਂ 'ਤੇ ਵਾਪਸ ਚਲਾ ਜਾਵੇਗਾ। "<a href="https://support.google.com/pixelphone?p=pixel_simple_view">ਇਨ੍ਹਾਂ ਵਿਅਕਤੀਗਤ ਫ਼ੌਂਟ ਸੈਟਿੰਗਾਂ ਨੂੰ ਬਦਲਣ ਦੇ ਤਰੀਕੇ ਬਾਰੇ ਜਾਣੋ।</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">ਤੁਹਾਡਾ ਡੀਵਾਈਸ ਪਿਛਲੀਆਂ ਸੈਟਿੰਗਾਂ \'ਤੇ ਵਾਪਸ ਚਲਾ ਜਾਵੇਗਾ</string>
+    <string name="simple_view_feature_enabled_dialog_message">ਤੁਹਾਡਾ ਮੌਜੂਦਾ ਫ਼ੌਂਟ ਸਿੰਪਲ ਵਿਊ ਸੰਬੰਧੀ ਸੈਟਿੰਗਾਂ ਤੋਂ ਵੱਡਾ ਹੈ। ਸਿੰਪਲ ਵਿਊ ਦੀ ਵਰਤੋਂ ਕਰਨ ਨਾਲ ਤੁਹਾਡਾ ਫੌਂਟ ਆਕਾਰ ਛੋਟਾ ਹੋ ਜਾਵੇਗਾ।</string>
+    <string name="simple_view_feature_enabled_dialog_title">ਫੌਂਟ ਆਕਾਰ ਛੋਟਾ ਹੋ ਜਾਵੇਗਾ</string>
+</resources>

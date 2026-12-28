@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">ചോദ്യം മായ്‌ക്കുക</string>
+    <string name="language_picker_page">ഭാഷ പിക്കർ പേജ്</string>
+    <string name="search_region">പ്രദേശങ്ങൾ തിരയുക</string>
+    <string name="search_region_page">പ്രദേശം തിരയൽ പേജ്</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">സ്റ്റാൻഡേർഡ് ബാറ്ററി സേവർ</string>
+    <string name="basic_battery_saver_summary">വിഷ്വൽ ഇഫക്റ്റുകളും പശ്ചാത്തല ആക്റ്റിവിറ്റിയും പരിമിതപ്പെടുത്തുന്നു. ഡാർക്ക് തീം നിലവിൽ ഓണല്ലെങ്കിൽ, അത് ഓണാക്കുന്നു.</string>
+    <string name="extreme_battery_saver_title">പരമാവധി ബാറ്ററി സേവർ</string>
+    <string name="extreme_battery_saver_summary">മുകളിൽ ലിസ്റ്റ് ചെയ്ത എല്ലാ മാറ്റങ്ങളും ഉൾപ്പെടുന്നു. അത്യാവശ്യമല്ലാത്ത ആപ്പുകളും അവയുടെ അറിയിപ്പുകളും താൽക്കാലികമായി നിർത്തുകയും ചെയ്യുന്നു.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">ഷെഡ്യൂളും റിമൈൻഡറുകളും</string>
+    <string name="battery_schedule_summary">ബാറ്ററി സേവർ എപ്പോൾ ഓണാകണമെന്നത് മാനേജ് ചെയ്യുക</string>
+    <string name="battery_saver_schedule_category">ഷെഡ്യൂൾ</string>
+    <string name="battery_saver_schedule_switch_title">ബാറ്ററി നില അടിസ്ഥാനമാക്കി ഓണാക്കുക</string>
+    <string name="battery_saver_schedule_switch_summary">നിങ്ങൾ സജ്ജീകരിച്ച നിലയിലേക്ക് ബാറ്ററി താഴുമ്പോൾ ബാറ്ററി സേവർ മോഡ് ഓണാകുന്നു</string>
+    <string name="battery_saver_reminder_category">റിമൈൻഡറുകൾ</string>
+    <string name="battery_saver_reminder_switch_title">ബാറ്ററി സേവർ റിമൈൻഡറുകൾ</string>
+    <string name="battery_saver_reminder_switch_summary">ബാറ്ററി ചാർജ് കുറയുമ്പോൾ റിമൈൻഡറുകൾ നേടുക</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">അഡാപ്റ്റീവ് ബാറ്ററി ഉപയോഗിക്കുക</string>
+    <string name="smart_battery_summary_on">ഓണാണ്</string>
+    <string name="smart_battery_summary_off">ഓഫാണ്</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">സോഫ്റ്റ്‌വെയർ അപ്‌ഡേറ്റുകൾ</string>
+    <string name="software_update_banner_checking">അപ്ഡേറ്റുകൾക്കായി പരിശോധിക്കുന്നു…</string>
+    <string name="software_update_banner_up_to_date">നിങ്ങളുടെ ഉപകരണം അപ് ടു ഡേറ്റ് ആണ്</string>
+    <string name="software_update_banner_update_available">അപ്‌ഡേറ്റുകൾ ലഭ്യമാണ്</string>
+    <string name="software_update_can_be_updated_header">നിങ്ങളുടെ Pixel കൂടുതൽ മികച്ചതാക്കൂ</string>
+    <string name="software_update_up_to_date_header">നിങ്ങളുടെ Pixel അപ് ടു ഡേറ്റാണ്</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s-ന് അപ്‌ഡേറ്റ് ചെയ്‌തു</string>
+    <string name="software_update_pending_update_summary">അപ്ഡേറ്റ് തീർപ്പാക്കിയിട്ടില്ല</string>
+    <string name="play_application_update_entry_title">ആപ്പ് അപ്ഡേറ്റുകൾ</string>
+    <string name="play_application_detail_indication_summary">അപ്‌ഡേറ്റുകൾ പരിശോധിക്കുക</string>
+    <string name="system_update_entry_title">സിസ്റ്റം അപ്‌ഡേറ്റ്</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">ആനിമേഷൻ താൽക്കാലികമായി നിർത്തുക</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">ബിൽറ്റ് ഇൻ</string>
+    <string name="vpn_preference_group_title">മറ്റുള്ളവ</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">റിപ്പയർ മോഡ്</string>
+    <string name="repair_mode_summary">ഉപകരണത്തിന്റെ റിപ്പയറിനുള്ള സുരക്ഷിത അന്തരീക്ഷം</string>
+    <string name="repair_mode_active_summary">റിപ്പയർ മോഡിൽ</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">അതിവേഗ ആക്‌സസ്</string>
+    <string name="simple_mode_description">ടെക്‌സ്‌റ്റിന്റെയും ഐക്കണിന്റെയും വലുപ്പം വർദ്ധിപ്പിക്കുക, ലേഔട്ട് ലളിതമാക്കുക, നാവിഗേഷൻ ബട്ടണുകൾ ചേർക്കുക. LINK_BEGINലളിതമായ കാഴ്ച്ചയെ കുറിച്ച് കൂടുതലറിയുക.LINK_END</string>
+    <string name="simple_mode_off_summary">ഓഫാണ് / സ്‌ക്രീൻ ലേഔട്ട് ലളിതമാക്കി ടെക്‌സ്‌റ്റ് വായിക്കാൻ എളുപ്പമാക്കുക</string>
+    <string name="simple_mode_on_summary">ഓണാണ് / സ്‌ക്രീൻ ലേഔട്ട് ലളിതമാക്കി ടെക്‌സ്‌റ്റ് വായിക്കാൻ എളുപ്പമാക്കുക</string>
+    <string name="simple_mode_summary">ടെക്സ്റ്റിന്റെ വ്യക്തത മെച്ചപ്പെടുത്തുക, സ്ക്രീൻ ലേഔട്ടും നാവിഗേഷനും ലളിതമാക്കുക</string>
+    <string name="simple_mode_suw_description">കൂടുതൽ വൃത്തിയുള്ള ഡിസൈനിനും ലളിതമായ ഓൺബോർഡിംഗിനുമായി, Pixel-ന് ആവശ്യമുള്ള ആപ്പുകളും വിജറ്റുകളും സ്വയമേവ ഡൗൺലോഡ് ചെയ്യാനും സ്ക്രീൻ ലേഔട്ട് ഒപ്റ്റിമൈസ് ചെയ്യാനും ഫോണ്ട് ക്രമീകരിക്കാനും മറ്റും കഴിയും</string>
+    <string name="simple_mode_suw_done_button">പൂർത്തിയായി</string>
+    <string name="simple_mode_switch_title">ലളിതമായ കാഴ്‌ച ഉപയോഗിക്കുക</string>
+    <string name="simple_mode_title">ലളിതമായ കാഴ്ച</string>
+    <string name="simple_view_dialog_negative_button">റദ്ദാക്കുക</string>
+    <string name="simple_view_dialog_positive_button">തുടരുക</string>
+    <string name="simple_view_feature_disabled_dialog_message">ലളിതമായ കാഴ്‌ച ഓഫാക്കുന്നതിലൂടെ, നിങ്ങളുടെ ഉപകരണം അതിന്റെ ഒറിജിനൽ ഫോണ്ട്, ഡിസ്‌പ്ലേ, ലേഔട്ട് ക്രമീകരണത്തിലേക്ക് മടങ്ങും. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">ഈ വ്യക്തിഗത ഫോണ്ട് ക്രമീകരണം എങ്ങനെ മാറ്റാമെന്ന് അറിയുക.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">നിങ്ങളുടെ ഉപകരണം മുമ്പത്തെ ക്രമീകരണത്തിലേക്ക് മടങ്ങും</string>
+    <string name="simple_view_feature_enabled_dialog_message">നിങ്ങളുടെ നിലവിലെ ഫോണ്ട് ലളിതമായ കാഴ്‌ച ക്രമീകരണത്തേക്കാൾ വലുതാണ്. ലളിതമായ കാഴ്‌ച ഉപയോഗിക്കുന്നത് നിങ്ങളുടെ ഫോണ്ട് വലുപ്പം കുറയ്ക്കും.</string>
+    <string name="simple_view_feature_enabled_dialog_title">ഫോണ്ട് വലുപ്പം കുറയ്ക്കും</string>
+</resources>

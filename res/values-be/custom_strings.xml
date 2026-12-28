@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Ачысціць запыт</string>
+    <string name="language_picker_page">Старонка з інструментам выбару мовы</string>
+    <string name="search_region">Шукаць рэгіёны</string>
+    <string name="search_region_page">Старонка пошуку рэгіёна</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Стандартны рэжым энергазберажэння</string>
+    <string name="basic_battery_saver_summary">Абмяжоўвае візуальныя эфекты і фонавыя працэсы, а таксама ўключае цёмную тэму.</string>
+    <string name="extreme_battery_saver_title">Рэжым экстрэмальнага энергазберажэння</string>
+    <string name="extreme_battery_saver_summary">Уключае ўсе змяненні, пералічаныя вышэй, і прыпыняе другарадныя праграмы і іх апавяшчэнні.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Расклад і напаміны</string>
+    <string name="battery_schedule_summary">Кіраваць уключэннем рэжыму энергазберажэння</string>
+    <string name="battery_saver_schedule_category">Расклад</string>
+    <string name="battery_saver_schedule_switch_title">Уключаць у залежнасці ад узроўню зараду</string>
+    <string name="battery_saver_schedule_switch_summary">Рэжым энергазберажэння ўключаецца, калі ўзровень зараду падае да зададзенага вамі значэння</string>
+    <string name="battery_saver_reminder_category">Напаміны</string>
+    <string name="battery_saver_reminder_switch_title">Напаміны рэжыму энергазберажэння</string>
+    <string name="battery_saver_reminder_switch_summary">Атрымлівайце напаміны пра нізкі зарад акумулятара</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Выкарыстоўваць Адаптацыю акумулятара</string>
+    <string name="smart_battery_summary_on">Уключана</string>
+    <string name="smart_battery_summary_off">Выключана</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Абнаўленні ПЗ</string>
+    <string name="software_update_banner_checking">Правяраецца наяўнасць абнаўленняў…</string>
+    <string name="software_update_banner_up_to_date">Ваша прылада абноўлена</string>
+    <string name="software_update_banner_update_available">З’явіліся абнаўленні</string>
+    <string name="software_update_can_be_updated_header">Зрабіце прыладу Pixel яшчэ лепшай</string>
+    <string name="software_update_up_to_date_header">На вашым тэлефоне Pixel усталявана актуальная версія ПЗ</string>
+    <string name="software_update_up_to_specific_date_summary">Абноўлена да стану на %1$s</string>
+    <string name="software_update_pending_update_summary">Чакаецца абнаўленне</string>
+    <string name="play_application_update_entry_title">Абнаўленні праграм</string>
+    <string name="play_application_detail_indication_summary">Праверце наяўнасць абнаўленняў</string>
+    <string name="system_update_entry_title">Абнаўленне сістэмы</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">прыпыніць анімацыю</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Убудаваны</string>
+    <string name="vpn_preference_group_title">Іншае</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Рэжым рамонту</string>
+    <string name="repair_mode_summary">Бяспечнае асяроддзе для рамонту прылады</string>
+    <string name="repair_mode_active_summary">У рэжыме рамонту</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Хуткі доступ</string>
+    <string name="simple_mode_description">Гэты набор налад дазваляе павялічыць памер тэксту і значкоў, спрасціць дызайн і дадаць кнопкі навігацыі. LINK_BEGINДаведацца больш пра просты рэжым.LINK_END</string>
+    <string name="simple_mode_off_summary">Выключана – спрасціць макет экрана і зрабіць тэкст больш зручным для чытання</string>
+    <string name="simple_mode_on_summary">Уключана – спрасціць макет экрана і зрабіць тэкст больш зручным для чытання</string>
+    <string name="simple_mode_summary">Павышаная разборлівасць тэксту, спрошчаная кампаноўка экрана і навігацыя</string>
+    <string name="simple_mode_suw_description">Для больш зручнага дызайну і простай інтэграцыі Pixel можа аўтаматычна спампоўваць важныя праграмы і віджэты, аптымізаваць макет экрана, рэгуляваць шрыфт і многае іншае</string>
+    <string name="simple_mode_suw_done_button">Гатова</string>
+    <string name="simple_mode_switch_title">Выкарыстоўваць просты рэжым</string>
+    <string name="simple_mode_title">Просты рэжым</string>
+    <string name="simple_view_dialog_negative_button">Скасаваць</string>
+    <string name="simple_view_dialog_positive_button">Працягнуць</string>
+    <string name="simple_view_feature_disabled_dialog_message">Калі адключыць просты рэжым, прылада вернецца да зыходных налад шрыфту, дысплэя і дызайну інтэрфейсу. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Даведацца, як змяніць параметры шрыфту.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Прылада вернецца да папярэдніх налад</string>
+    <string name="simple_view_feature_enabled_dialog_message">Бягучы шрыфт большы, чым той, які зададзены ў простым рэжыме. Калі ўключыць гэты рэжым, памер шрыфту будзе паменшаны.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Памер шрыфту паменшыцца</string>
+</resources>

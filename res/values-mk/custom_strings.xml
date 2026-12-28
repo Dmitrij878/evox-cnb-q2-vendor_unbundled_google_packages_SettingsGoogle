@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Избриши го барањето</string>
+    <string name="language_picker_page">Страница за избирач за јазик</string>
+    <string name="search_region">Пребарувајте региони</string>
+    <string name="search_region_page">Страница за пребарување регион</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Стандарден штедач на батерија</string>
+    <string name="basic_battery_saver_summary">Ги ограничува визуелните ефекти и активноста во заднина. Ја вклучува „Темната тема“ ако веќе не е вклучена.</string>
+    <string name="extreme_battery_saver_title">Екстремен штедач на батерија</string>
+    <string name="extreme_battery_saver_summary">Ги вклучува сите промени наведени погоре. Ги паузира и апликациите што не се неопходни и нивните известувања.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Распоред и потсетници</string>
+    <string name="battery_schedule_summary">Одредете кога да се вклучува „Штедачот на батерија“</string>
+    <string name="battery_saver_schedule_category">Распоред</string>
+    <string name="battery_saver_schedule_switch_title">Вклучи според ниво на батерија</string>
+    <string name="battery_saver_schedule_switch_summary">„Штедачот на батерија“ ќе се вклучи кога батеријата ќе падне на нивото што сте го поставиле</string>
+    <string name="battery_saver_reminder_category">Потсетници</string>
+    <string name="battery_saver_reminder_switch_title">Потсетници за „Штедач на батерија“</string>
+    <string name="battery_saver_reminder_switch_summary">Добивајте потсетници кога батеријата е речиси празна</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Користи „Адаптивна батерија“</string>
+    <string name="smart_battery_summary_on">Вклучено</string>
+    <string name="smart_battery_summary_off">Исклучено</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Софтверски ажурирања</string>
+    <string name="software_update_banner_checking">Се проверува дали има ажурирања…</string>
+    <string name="software_update_banner_up_to_date">Вашиот уред е ажуриран</string>
+    <string name="software_update_banner_update_available">Достапни се ажурирања</string>
+    <string name="software_update_can_be_updated_header">Направете го Pixel уште подобар</string>
+    <string name="software_update_up_to_date_header">Вашиот Pixel е ажуриран</string>
+    <string name="software_update_up_to_specific_date_summary">Ажурирано на %1$s</string>
+    <string name="software_update_pending_update_summary">Ажурирање во фаза на чекање</string>
+    <string name="play_application_update_entry_title">Ажурирања за апликации</string>
+    <string name="play_application_detail_indication_summary">Проверете дали има ажурирања</string>
+    <string name="system_update_entry_title">Системско ажурирање</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">паузирај ја анимацијата</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Вградена</string>
+    <string name="vpn_preference_group_title">Други</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Режим на поправка</string>
+    <string name="repair_mode_summary">Безбедна средина за поправка на уредот</string>
+    <string name="repair_mode_active_summary">Во „Режим на поправка“</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Брз пристап</string>
+    <string name="simple_mode_description">Зголемете ги текстот и иконите, поедноставете го распоредот и додајте копчиња за навигација. LINK_BEGINДознајте повеќе за „Едноставен приказ“.LINK_END</string>
+    <string name="simple_mode_off_summary">Исклучено / Го поедноставува распоредот на екранот и го прави текстот полесен за читање</string>
+    <string name="simple_mode_on_summary">Вклучено / Го поедноставува распоредот на екранот и го прави текстот полесен за читање</string>
+    <string name="simple_mode_summary">Подобрете ја читливоста на текстот и поедноставете ги распоредот и движењето на екранот</string>
+    <string name="simple_mode_suw_description">За почист дизајн и едноставно воведување, Pixel може да ги презема неопходните апликации и виџети автоматски, да го оптимизира распоредот на екранот, да го приспособува фонтот и друго</string>
+    <string name="simple_mode_suw_done_button">Готово</string>
+    <string name="simple_mode_switch_title">Користи „Едноставен приказ“</string>
+    <string name="simple_mode_title">Едноставен приказ</string>
+    <string name="simple_view_dialog_negative_button">Откажи</string>
+    <string name="simple_view_dialog_positive_button">Продолжи</string>
+    <string name="simple_view_feature_disabled_dialog_message">Со исклучување на „Едноставен приказ“, вашиот уред ќе се врати на првичните поставки за фонтот, приказот и распоредот. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Дознајте како да ги менувате овие поединечни поставки за фонтот.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Вашиот уред ќе се врати на претходните поставки</string>
+    <string name="simple_view_feature_enabled_dialog_message">Вашиот фонт во моментов е поголем од поставките за „Едноставен приказ“. Вашиот фонт ќе се намали ако користите „Едноставен приказ“.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Фонтот ќе се намали</string>
+</resources>

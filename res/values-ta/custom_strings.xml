@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">வினவலை அழிக்கும்</string>
+    <string name="language_picker_page">மொழித் தேர்வுப் பக்கம்</string>
+    <string name="search_region">பிராந்தியங்களைத் தேடுங்கள்</string>
+    <string name="search_region_page">பிராந்தியத்தைத் தேடுவதற்கான பக்கம்</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">இயல்புநிலை பேட்டரி சேமிப்பு</string>
+    <string name="basic_battery_saver_summary">விஷுவல் எஃபெக்ட்டுகளையும் பின்னணிச் செயல்பாடுகளையும் குறைக்கும். டார்க் தீம் ஏற்கெனவே ஆன் செய்யப்படவில்லை எனில் அதை ஆன் செய்யும்.</string>
+    <string name="extreme_battery_saver_title">மேம்பட்ட பேட்டரி சேமிப்பு</string>
+    <string name="extreme_battery_saver_summary">மேலே பட்டியலிடப்பட்டுள்ள அனைத்து மாற்றங்களும் அடங்கும். அத்துடன், அத்தியாவசியமற்ற ஆப்ஸையும் அவற்றின் அறிவிப்புகளையும் இடைநிறுத்தும்.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">திட்ட அட்டவணை மற்றும் நினைவூட்டல்கள்</string>
+    <string name="battery_schedule_summary">பேட்டரி சேமிப்பை எப்போது இயக்குவது என நிர்வகிக்கலாம்</string>
+    <string name="battery_saver_schedule_category">திட்ட அட்டவணை</string>
+    <string name="battery_saver_schedule_switch_title">பேட்டரி நிலையைப் பொறுத்து ஆன் ஆகுதல்</string>
+    <string name="battery_saver_schedule_switch_summary">பேட்டரி சார்ஜ் நீங்கள் அமைத்திருக்கும் சதவீதத்தை அடையும்போது பேட்டரி சேமிப்பு ஆன் ஆகும்</string>
+    <string name="battery_saver_reminder_category">நினைவூட்டல்கள்</string>
+    <string name="battery_saver_reminder_switch_title">பேட்டரி சேமிப்பு பற்றிய நினைவூட்டல்கள்</string>
+    <string name="battery_saver_reminder_switch_summary">பேட்டரி குறைவாக இருக்கும்போது நினைவூட்டல்களைப் பெறலாம்</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">அடாப்டிவ் பேட்டரியைப் பயன்படுத்துதல்</string>
+    <string name="smart_battery_summary_on">ஆன்</string>
+    <string name="smart_battery_summary_off">ஆஃப்</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">மென்பொருள் புதுப்பிப்புகள்</string>
+    <string name="software_update_banner_checking">புதுப்பிப்புகளைத் தேடுகிறது…</string>
+    <string name="software_update_banner_up_to_date">உங்கள் சாதனம் சமீபத்தியதாக உள்ளது</string>
+    <string name="software_update_banner_update_available">புதுப்பிப்புகள் உள்ளன</string>
+    <string name="software_update_can_be_updated_header">உங்கள் Pixelலை மேலும் சிறப்பாக்குங்கள்</string>
+    <string name="software_update_up_to_date_header">உங்கள் Pixel புதுப்பிக்கப்பட்டுள்ளது</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s அன்று புதுப்பிக்கப்பட்டது</string>
+    <string name="software_update_pending_update_summary">மீதமுள்ள புதுப்பிப்பு</string>
+    <string name="play_application_update_entry_title">ஆப்ஸ் புதுப்பிப்புகள்</string>
+    <string name="play_application_detail_indication_summary">புதுப்பிப்புகள் உள்ளனவா என்று பாருங்கள்</string>
+    <string name="system_update_entry_title">சிஸ்டம் புதுப்பிப்பு</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">அனிமேஷனை இடைநிறுத்து</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">உள்ளமைக்கப்பட்டவை</string>
+    <string name="vpn_preference_group_title">மற்றவை</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">ரிப்பேர் மோட்</string>
+    <string name="repair_mode_summary">சாதனத்தைப் பழுதுபார்ப்பதற்கான பாதுகாப்பான சூழல்</string>
+    <string name="repair_mode_active_summary">பழுதுபார்ப்புப் பயன்முறையில் உள்ளது</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">விரைவு அணுகல்</string>
+    <string name="simple_mode_description">வார்த்தை மற்றும் ஐகான் அளவை அதிகரிக்கலாம், தளவமைப்பை எளிமையாக்கலாம், வழிசெலுத்தலுக்கான பட்டன்களைச் சேர்க்கலாம். LINK_BEGINஎளிய காட்சி அம்சம் குறித்து மேலும் அறிக.LINK_END</string>
+    <string name="simple_mode_off_summary">ஆஃப் / திரைத் தளவமைப்பை எளிமையாக்கி வார்த்தைகளைப் படிப்பதற்கு எளிதாக்கும்</string>
+    <string name="simple_mode_on_summary">ஆன் / திரைத் தளவமைப்பை எளிமையாக்கி வார்த்தைகளைப் படிப்பதற்கு எளிதாக்கும்</string>
+    <string name="simple_mode_summary">வார்த்தைகளின் தெளிவுத்தன்மையை மேம்படுத்தலாம், திரையின் தளவமைப்பையும் வழிசெலுத்தலையும் எளிமையாக்கலாம்</string>
+    <string name="simple_mode_suw_description">தெளிவான வடிமைப்பு மற்றும் எளிமையான தாெடக்கச் செயல்முறைக்கு, அத்தியாவசிய ஆப்ஸையும் விட்ஜெட்களையும் தானாகவே பதிவிறக்கம் செய்தல், திரைத் தளவமைப்பை மேம்படுத்துதல், எழுத்து வடிவத்தைச் சரிசெய்தல் மற்றும் பலவற்றை Pixel மேற்கொள்ளலாம்</string>
+    <string name="simple_mode_suw_done_button">முடிந்தது</string>
+    <string name="simple_mode_switch_title">எளிய காட்சியைப் பயன்படுத்துதல்</string>
+    <string name="simple_mode_title">எளிய காட்சி</string>
+    <string name="simple_view_dialog_negative_button">ரத்துசெய்</string>
+    <string name="simple_view_dialog_positive_button">தொடர்க</string>
+    <string name="simple_view_feature_disabled_dialog_message">எளிய காட்சி அம்சத்தை ஆஃப் செய்தால், உங்கள் சாதனம் அதன் அசல் எழுத்து வடிவம், காட்சி மற்றும் தளவமைப்பு அமைப்புகளுக்கு மாறிவிடும். <a href="https://support.google.com/pixelphone?p=pixel_simple_view">இந்தத் தனிப்பட்ட எழுத்து வடிவ அமைப்புகளை மாற்றுவதற்கான வழிமுறையைத் தெரிந்துகொள்ளுங்கள்</a>.</string>
+    <string name="simple_view_feature_disabled_dialog_title">உங்கள் சாதனம் முந்தைய அமைப்புகளுக்கு மாறிவிடும்</string>
+    <string name="simple_view_feature_enabled_dialog_message">உங்கள் தற்போதைய எழுத்து வடிவம் எளிய காட்சி அமைப்புகளில் இருப்பதைவிடப் பெரிதாக உள்ளது. எளிய காட்சியைப் பயன்படுத்தினால் உங்கள் எழுத்து வடிவத்தின் அளவு குறைந்துவிடும்.</string>
+    <string name="simple_view_feature_enabled_dialog_title">எழுத்து வடிவத்தின் அளவு குறைந்துவிடும்</string>
+</resources>

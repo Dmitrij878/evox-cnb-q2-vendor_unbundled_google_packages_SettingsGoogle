@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Smazat dotaz</string>
+    <string name="language_picker_page">Stránka pro výběr jazyka</string>
+    <string name="search_region">Vyhledejte oblasti</string>
+    <string name="search_region_page">Stránka vyhledávání oblastí</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Standardní spořič baterie</string>
+    <string name="basic_battery_saver_summary">Omezuje vizuální efekty a aktivitu na pozadí. Zapne tmavý motiv, pokud už není zapnutý.</string>
+    <string name="extreme_battery_saver_title">Super spořič baterie</string>
+    <string name="extreme_battery_saver_summary">Zahrnuje všechny výše uvedené změny. Pozastaví také méně důležité aplikace a jejich oznámení.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Plán a připomenutí</string>
+    <string name="battery_schedule_summary">Spravovat po zapnutí spořiče baterie</string>
+    <string name="battery_saver_schedule_category">Plán</string>
+    <string name="battery_saver_schedule_switch_title">Zapínat podle stavu baterie</string>
+    <string name="battery_saver_schedule_switch_summary">Spořič baterie se zapne, když nabití baterie klesne na stanovenou úroveň</string>
+    <string name="battery_saver_reminder_category">Připomenutí</string>
+    <string name="battery_saver_reminder_switch_title">Připomenutí spořiče baterie</string>
+    <string name="battery_saver_reminder_switch_summary">Dostávat připomenutí, když je baterie téměř vybitá</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Používat adaptivní baterii</string>
+    <string name="smart_battery_summary_on">Zapnuto</string>
+    <string name="smart_battery_summary_off">Vypnuto</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Aktualizace softwaru</string>
+    <string name="software_update_banner_checking">Kontrola dostupnosti aktualizací…</string>
+    <string name="software_update_banner_up_to_date">Zařízení je aktualizováno</string>
+    <string name="software_update_banner_update_available">Jsou k dispozici aktualizace</string>
+    <string name="software_update_can_be_updated_header">Váš Pixel bude ještě lepší</string>
+    <string name="software_update_up_to_date_header">Telefon Pixel je aktuální</string>
+    <string name="software_update_up_to_specific_date_summary">Aktualizováno %1$s</string>
+    <string name="software_update_pending_update_summary">Čeká na aktualizaci</string>
+    <string name="play_application_update_entry_title">Aktualizace aplikací</string>
+    <string name="play_application_detail_indication_summary">Kontrola dostupnosti aktualizací</string>
+    <string name="system_update_entry_title">Aktualizace systému</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">pozastavit animaci</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Integrováno</string>
+    <string name="vpn_preference_group_title">Jiné</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Režim opravy</string>
+    <string name="repair_mode_summary">Bezpečné prostředí pro opravu zařízení</string>
+    <string name="repair_mode_active_summary">V režimu opravy</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Rychlý přístup</string>
+    <string name="simple_mode_description">Funkce Jednoduchý režim zvětší text a ikony, zjednoduší rozvržení a přidá navigační tlačítka. LINK_BEGINDalší informace o Jednoduchém režimuLINK_END</string>
+    <string name="simple_mode_off_summary">Vypnuto / Jednodušší rozvržení obrazovky a snadnější čtení textu</string>
+    <string name="simple_mode_on_summary">Zapnuto / Jednodušší rozvržení obrazovky a snadnější čtení textu</string>
+    <string name="simple_mode_summary">Lepší čitelnost textu, jednodušší rozvržení obrazovky a snazší navigace</string>
+    <string name="simple_mode_suw_description">Za účelem jednoduššího designu a registrace může Pixel automaticky stáhnout důležité aplikace a widgety, optimalizovat rozvržení obrazovky, upravit písmo atd.</string>
+    <string name="simple_mode_suw_done_button">Hotovo</string>
+    <string name="simple_mode_switch_title">Používat Jednoduchý režim</string>
+    <string name="simple_mode_title">Jednoduchý režim</string>
+    <string name="simple_view_dialog_negative_button">Zrušit</string>
+    <string name="simple_view_dialog_positive_button">Pokračovat</string>
+    <string name="simple_view_feature_disabled_dialog_message">Když Jednoduchý režim vypnete, zařízení se vrátí k původnímu nastavení písma, zobrazení a rozvržení. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Jak změnit tato jednotlivá nastavení písma</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Zařízení se vrátí k předchozímu nastavení</string>
+    <string name="simple_view_feature_enabled_dialog_message">Aktuální písmo je větší než nastavení zjednodušeného zobrazení. Když použijete zjednodušené zobrazení, písmo se zmenší.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Písmo se zmenší</string>
+</resources>

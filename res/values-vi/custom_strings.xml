@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Xoá cụm từ tìm kiếm</string>
+    <string name="language_picker_page">Trang bộ chọn ngôn ngữ</string>
+    <string name="search_region">Tìm khu vực</string>
+    <string name="search_region_page">Trang tìm kiếm theo khu vực</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Trình tiết kiệm pin tiêu chuẩn</string>
+    <string name="basic_battery_saver_summary">Giới hạn hiệu ứng hình ảnh và hoạt động trong nền. Bật giao diện tối nếu chưa bật.</string>
+    <string name="extreme_battery_saver_title">Trình siêu tiết kiệm pin</string>
+    <string name="extreme_battery_saver_summary">Chế độ này sẽ thực hiện mọi thay đổi nêu trên. Đồng thời tạm dừng các ứng dụng không thiết yếu và thông báo của những ứng dụng đó.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Lịch biểu và lời nhắc</string>
+    <string name="battery_schedule_summary">Quản lý thời điểm bật Trình tiết kiệm pin</string>
+    <string name="battery_saver_schedule_category">Lịch biểu</string>
+    <string name="battery_saver_schedule_switch_title">Bật dựa trên mức pin</string>
+    <string name="battery_saver_schedule_switch_summary">Tính năng Tiết kiệm pin sẽ bật khi pin giảm xuống mức bạn đã thiết lập</string>
+    <string name="battery_saver_reminder_category">Lời nhắc</string>
+    <string name="battery_saver_reminder_switch_title">Lời nhắc tiết kiệm pin</string>
+    <string name="battery_saver_reminder_switch_summary">Nhận lời nhắc khi pin ở mức thấp</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Sử dụng Pin thích ứng</string>
+    <string name="smart_battery_summary_on">Đang bật</string>
+    <string name="smart_battery_summary_off">Đang tắt</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Bản cập nhật phần mềm</string>
+    <string name="software_update_banner_checking">Đang kiểm tra để tìm bản cập nhật…</string>
+    <string name="software_update_banner_up_to_date">Thiết bị của bạn đã cập nhật xong</string>
+    <string name="software_update_banner_update_available">Đã có các bản cập nhật</string>
+    <string name="software_update_can_be_updated_header">Nâng cao hiệu suất của Pixel bằng các bản cập nhật</string>
+    <string name="software_update_up_to_date_header">Chiếc Pixel của bạn đang chạy phiên bản mới nhất</string>
+    <string name="software_update_up_to_specific_date_summary">Đã cập nhật ngày %1$s</string>
+    <string name="software_update_pending_update_summary">Bản cập nhật đang chờ xử lý</string>
+    <string name="play_application_update_entry_title">Bản cập nhật ứng dụng</string>
+    <string name="play_application_detail_indication_summary">Kiểm tra để tìm bản cập nhật</string>
+    <string name="system_update_entry_title">Bản cập nhật hệ thống</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">tạm dừng ảnh động</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Có sẵn</string>
+    <string name="vpn_preference_group_title">Khác</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Chế độ sửa chữa</string>
+    <string name="repair_mode_summary">Môi trường bảo mật để sửa chữa thiết bị</string>
+    <string name="repair_mode_active_summary">Ở chế độ sửa chữa</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Truy cập nhanh</string>
+    <string name="simple_mode_description">Tăng kích thước văn bản và biểu tượng, đơn giản hoá bố cục và thêm các nút điều hướng. LINK_BEGINTìm hiểu thêm về Chế độ xem đơn giản.LINK_END</string>
+    <string name="simple_mode_off_summary">Tắt/Đơn giản hoá bố cục màn hình và giúp văn bản dễ đọc hơn</string>
+    <string name="simple_mode_on_summary">Bật/Đơn giản hoá bố cục màn hình và giúp văn bản dễ đọc hơn</string>
+    <string name="simple_mode_summary">Cải thiện văn bản để dễ đọc hơn, đồng thời đơn giản hoá bố cục và cách điều hướng trên màn hình</string>
+    <string name="simple_mode_suw_description">Để mang đến một thiết kế gọn gàng hơn và giúp người dùng dễ làm quen, Pixel có thể tự động tải các ứng dụng và tiện ích thiết yếu xuống, tối ưu hoá bố cục màn hình, điều chỉnh phông chữ, v.v.</string>
+    <string name="simple_mode_suw_done_button">Xong</string>
+    <string name="simple_mode_switch_title">Sử dụng Chế độ xem đơn giản</string>
+    <string name="simple_mode_title">Chế độ xem đơn giản</string>
+    <string name="simple_view_dialog_negative_button">Huỷ</string>
+    <string name="simple_view_dialog_positive_button">Tiếp tục</string>
+    <string name="simple_view_feature_disabled_dialog_message">Khi bạn tắt Chế độ xem đơn giản, các chế độ cài đặt phông chữ, hiển thị và bố cục trên thiết bị sẽ trở về như ban đầu. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Tìm hiểu cách thay đổi từng chế độ cài đặt phông chữ này.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Thiết bị của bạn sẽ quay về các chế độ cài đặt trước</string>
+    <string name="simple_view_feature_enabled_dialog_message">Phông chữ hiện tại lớn hơn phông chữ được đặt trong Chế độ xem đơn giản. Cỡ chữ sẽ giảm xuống khi bạn dùng Chế độ xem đơn giản.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Cỡ chữ sẽ giảm</string>
+</resources>

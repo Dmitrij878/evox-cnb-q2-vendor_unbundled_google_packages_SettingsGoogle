@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">විමසුම හිස් කරන්න</string>
+    <string name="language_picker_page">භාෂා තෝරක පිටුව</string>
+    <string name="search_region">කලාප සොයන්න</string>
+    <string name="search_region_page">කලාප පිටුව සොයන්න</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">සම්මත බැටරි සුරැකුම</string>
+    <string name="basic_battery_saver_summary">දෘශ්‍ය ප්‍රයෝග සහ පසුබිම් ක්‍රියාකාරකම් සීමා කරයි. දැනටමත් ක්‍රියාත්මක නොවේ නම්, අඳුරු තේමාව ක්‍රියාත්මක කරයි.</string>
+    <string name="extreme_battery_saver_title">උපරිම බැටරි සුරැකුම</string>
+    <string name="extreme_battery_saver_summary">ඉහත ලැයිස්තුගත කර ඇති සියලුම වෙනස්කම් ඇතුළත් වේ. අත්‍යවශ්‍ය නොවන යෙදුම් සහ ඒවායේ දැනුම්දීම් ද විරාම කරයි.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">කාල සටහන සහ සිහිකැඳවීම්</string>
+    <string name="battery_schedule_summary">බැටරි සුරැකුම ක්‍රියාත්මක වන විට කළමනාකරණය කරන්න</string>
+    <string name="battery_saver_schedule_category">කාල සටහන</string>
+    <string name="battery_saver_schedule_switch_title">බැටරි මට්ටම මත පදනම්ව සක්‍රීය කරන්න</string>
+    <string name="battery_saver_schedule_switch_summary">ඔබ සකසන මට්ටමට බැටරිය වැටෙන විට බැටරි සුරැකුම සක්‍රීය වේ</string>
+    <string name="battery_saver_reminder_category">සිහිකැඳවීම්</string>
+    <string name="battery_saver_reminder_switch_title">බැටරි සුරැකුම් සිහිකැඳවීම්</string>
+    <string name="battery_saver_reminder_switch_summary">බැටරිය අඩු වූ විට සිහිකැඳවීම් ලබා ගන්න</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">අනුවර්තනීය බැටරිය භාවිතා කරන්න</string>
+    <string name="smart_battery_summary_on">ක්‍රියාත්මකයි</string>
+    <string name="smart_battery_summary_off">ක්‍රියාවිරහිතයි</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">මෘදුකාංග යාවත්කාලීන</string>
+    <string name="software_update_banner_checking">යාවත්කාලීන සඳහා පරීක්ෂා කරමින්…</string>
+    <string name="software_update_banner_up_to_date">ඔබේ උපාංගය යාවත්කාලීනයි</string>
+    <string name="software_update_banner_update_available">යාවත්කාලීන තිබේ</string>
+    <string name="software_update_can_be_updated_header">ඔබේ Pixel වඩාත් හොඳ කරන්න</string>
+    <string name="software_update_up_to_date_header">ඔබේ Pixel යාවත්කාලීනයි</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s වෙත යාවත්කාලීන කර ඇත</string>
+    <string name="software_update_pending_update_summary">යාවත්කාලීන කිරීම පොරොත්තු වේ</string>
+    <string name="play_application_update_entry_title">යෙදුම් යාවත්කාලීන</string>
+    <string name="play_application_detail_indication_summary">යාවත්කාලීන සඳහා පරීක්ෂා කරන්න</string>
+    <string name="system_update_entry_title">පද්ධති යාවත්කාලීනය</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">සජීවිකරණය විරාම කරන්න</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">ආවේණික</string>
+    <string name="vpn_preference_group_title">වෙනත්</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">අලුත්වැඩියා කිරීමේ ප්‍රකාරය</string>
+    <string name="repair_mode_summary">උපාංගය අලුත්වැඩියා කිරීම සඳහා සුරක්ෂිත පරිසරයක්</string>
+    <string name="repair_mode_active_summary">අලුත්වැඩියා ප්‍රකාරයේ ඇත</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">ඉක්මන් ප්‍රවේශය</string>
+    <string name="simple_mode_description">පාඨ සහ නිරූපකවල ප්‍රමාණය වැඩි කරන්න, පිරිසැලසුම සරල කරන්න, සහ සංචලන බොත්තම් එක් කරන්න LINK_BEGINසරල දසුන ගැන තව දැන ගන්න.LINK_END</string>
+    <string name="simple_mode_off_summary">ක්‍රියාවිරහිත කරන්න / තිර පිරිසැලසුම සරල කර පෙළ කියවීමට පහසු කරයි</string>
+    <string name="simple_mode_on_summary">ක්‍රියාත්මක කරන්න / තිර පිරිසැලසුම සරල කර පෙළ කියවීමට පහසු කරයි</string>
+    <string name="simple_mode_summary">පාඨ පැහැදිලි බව දියුණු කරන්න, සහ තිර පිරිසැලසුම සහ සංචලනය සරල කරන්න</string>
+    <string name="simple_mode_suw_description">පිරිසිදු නිර්මාණයක් සහ සරල ඇතුල් වීමක් සඳහා, Pixel හට අත්‍යාවශ්‍ය යෙදුම් සහ විජට් ස්වයංක්‍රීයව බාගැනීමට, තිර පිරිසැලසුම ප්‍රශස්ත කිරීමට, අකුරු සීරුමාරු කිරීමට සහ තවත් බොහෝ දේ කළ හැක.</string>
+    <string name="simple_mode_suw_done_button">නිමයි</string>
+    <string name="simple_mode_switch_title">සරල දසුන භාවිත කරන්න</string>
+    <string name="simple_mode_title">සරල දසුන</string>
+    <string name="simple_view_dialog_negative_button">අවලංගු කරන්න</string>
+    <string name="simple_view_dialog_positive_button">ඉදිරියට යන්න</string>
+    <string name="simple_view_feature_disabled_dialog_message">සරල දසුන ක්‍රියාවිරහිත කිරීමෙන්, ඔබේ උපාංගය එහි මුල් අකුරු වර්ග, සංදර්ශන, සහ පිරිසැලසුම් සැකසීම් වෙත ආපසු යයි. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">මෙම තනි අකුරු වර්ග සැකසීම් වෙනස් කරන ආකාරය දැන ගන්න.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">ඔබේ උපාංගය පෙර සැකසීම්වලට ආපසු යයි</string>
+    <string name="simple_view_feature_enabled_dialog_message">ඔබේ වත්මන් අකුරු වර්ගය සරල දසුන් සැකසීම්වලට වඩා විශාලයි. සරල දසුන භාවිත කිරීම ඔබේ අකුරු ප්‍රමාණය අඩු කරයි.</string>
+    <string name="simple_view_feature_enabled_dialog_title">අකුරු ප්‍රමාණය අඩු වෙයි</string>
+</resources>

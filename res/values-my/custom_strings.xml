@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">မေးမြန်းချက် ဖယ်ရှားရန်</string>
+    <string name="language_picker_page">ဘာသာစကား ရွေးချယ်စနစ် စာမျက်နှာ</string>
+    <string name="search_region">ဒေသများ ရှာရန်</string>
+    <string name="search_region_page">ဒေသရှာဖွေသည့် စာမျက်နှာ</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">ပုံမှန် ဘက်ထရီအားထိန်း</string>
+    <string name="basic_battery_saver_summary">ပြသမှုဆိုင်ရာ အထူးပြုလုပ်ချက်၊ နောက်ခံလုပ်ဆောင်ချက်တို့ကို ကန့်သတ်သည်။ အမှောင်အပြင်အဆင် မဖွင့်ရသေးပါက ဖွင့်ပေးသည်။</string>
+    <string name="extreme_battery_saver_title">လွန်ကဲ ဘက်ထရီအားထိန်း</string>
+    <string name="extreme_battery_saver_summary">အထက်ဖော်ပြပါ အပြောင်းအလဲအားလုံး ပါဝင်သည်။ မရှိမဖြစ်မဟုတ်သည့် အက်ပ်များနှင့် ၎င်းတို့၏ အကြောင်းကြားချက်များကိုလည်း ခဏရပ်ပေးသည်။</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">အချိန်ဇယားနှင့် သတိပေးချက်များ</string>
+    <string name="battery_schedule_summary">‘ဘက်ထရီအားထိန်း’ ဖွင့်ချိန်ကို စီမံပါ</string>
+    <string name="battery_saver_schedule_category">အချိန်ဇယား</string>
+    <string name="battery_saver_schedule_switch_title">ဘက်ထရီပမာဏပေါ် အခြေခံ၍ ဖွင့်ရန်</string>
+    <string name="battery_saver_schedule_switch_summary">ဘက်ထရီသည် သင်သတ်မှတ်ထားသည့် ပမာဏသို့ ကျရောက်သွားသောအခါ ‘ဘက်ထရီ အားထိန်း’ ကို ဖွင့်သည်</string>
+    <string name="battery_saver_reminder_category">သတိပေးချက်များ</string>
+    <string name="battery_saver_reminder_switch_title">ဘက်ထရီအားထိန်း သတိပေးချက်</string>
+    <string name="battery_saver_reminder_switch_summary">ဘက်ထရီအားနည်းသောအခါ သတိပေးချက်ရယူရန်</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">‘အလိုက်အထိုက် ဘက်ထရီအားထိန်း’ သုံးရန်</string>
+    <string name="smart_battery_summary_on">ဖွင့်</string>
+    <string name="smart_battery_summary_off">ပိတ်</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">ဆော့ဖ်ဝဲအပ်ဒိတ်များ</string>
+    <string name="software_update_banner_checking">အပ်ဒိတ်များကို စစ်ဆေးနေသည်…</string>
+    <string name="software_update_banner_up_to_date">သင့်စက် အပ်ဒိတ်ဖြစ်ပါသည်</string>
+    <string name="software_update_banner_update_available">အပ်ဒိတ်များ ရနိုင်ပါပြီ</string>
+    <string name="software_update_can_be_updated_header">သင့် Pixel ပိုကောင်းအောင်လုပ်ခြင်း</string>
+    <string name="software_update_up_to_date_header">သင့် Pixel အပ်ဒိတ်ဖြစ်ပါသည်</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s တွင် အပ်ဒိတ်လုပ်လိုက်သည်</string>
+    <string name="software_update_pending_update_summary">အပ်ဒိတ်လုပ်နေဆဲ</string>
+    <string name="play_application_update_entry_title">အက်ပ်အပ်ဒိတ်များ</string>
+    <string name="play_application_detail_indication_summary">အပ်ဒိတ်ရှာရန်</string>
+    <string name="system_update_entry_title">စနစ်အပ်ဒိတ်</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">လှုပ်ရှားသက်ဝင်ပုံကို ခဏရပ်ပါ</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">အသင့်ပါပြီး</string>
+    <string name="vpn_preference_group_title">အခြား</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">ပြုပြင်မုဒ်</string>
+    <string name="repair_mode_summary">စက်ပြုပြင်ရေးအတွက် လုံခြုံသော ပတ်ဝန်းကျင်</string>
+    <string name="repair_mode_active_summary">ပြုပြင်မုဒ်တွင်</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">အမြန်သုံးခွင့်</string>
+    <string name="simple_mode_description">စာသားနှင့် သင်္ကေတအရွယ်အစားကို ကြီးအောင်လုပ်၍ အပြင်အဆင်ကို ရိုးရှင်းအောင်လုပ်ကာ လမ်းညွှန်ခလုတ်များ ထည့်ပေးသည်။ LINK_BEGINရိုးရှင်းမြင်ကွင်းအကြောင်း ပိုလေ့လာရန်။LINK_END</string>
+    <string name="simple_mode_off_summary">ပိတ်ထားသည် / စခရင်အပြင်အဆင်ကို ရိုးရှင်းအောင်လုပ်ပြီး စာသားများကို ဖတ်ရပိုလွယ်အောင်လုပ်သည်</string>
+    <string name="simple_mode_on_summary">ဖွင့်ထားသည် / စခရင်အပြင်အဆင်ကို ရိုးရှင်းအောင်လုပ်ပြီး စာသားများကို ဖတ်ရပိုလွယ်အောင်လုပ်သည်</string>
+    <string name="simple_mode_summary">စာသားရှင်းလင်းပီသပြီး စခရင်အပြင်အဆင်နှင့် လမ်းညွှန်တို့ ရိုးရှင်းသည်</string>
+    <string name="simple_mode_suw_description">သပ်ရပ်သော ဒီဇိုင်းနှင့် ရိုးရှင်းသော မိတ်ဆက်သင်ကြားခြင်းအတွက် Pixel က မရှိမဖြစ် အက်ပ်နှင့် ဝိဂျက်များ ဒေါင်းလုဒ် လုပ်ခြင်း၊ စခရင်အပြင်အဆင် အကောင်းဆုံးဖြစ်အောင်လုပ်ခြင်း၊ ဖောင့် ချိန်ညှိခြင်း စသည်တို့ကို အလိုအလျောက် ပြုလုပ်နိုင်သည်</string>
+    <string name="simple_mode_suw_done_button">ပြီးပြီ</string>
+    <string name="simple_mode_switch_title">ရိုးရှင်းမြင်ကွင်း သုံးရန်</string>
+    <string name="simple_mode_title">ရိုးရှင်းမြင်ကွင်း</string>
+    <string name="simple_view_dialog_negative_button">မလုပ်တော့</string>
+    <string name="simple_view_dialog_positive_button">ဆက်လုပ်ရန်</string>
+    <string name="simple_view_feature_disabled_dialog_message">‘ရိုးရှင်းမြင်ကွင်း’ ကို ပိတ်ခြင်းဖြင့် သင့်စက်သည် ၎င်း၏ မူရင်းဖောင့်၊ ပြသမှုနှင့် အပြင်အဆင် ဆက်တင်များသို့ ပြန်ပြောင်းပါမည်။ <a href="https://support.google.com/pixelphone?p=pixel_simple_view">ဤဖောင့်တစ်ခုချင်းဆက်တင်များ ပြောင်းသည့် နည်းလမ်းကို လေ့လာရန်။</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">သင့်စက်သည် ယခင်ဆက်တင်များသို့ ပြန်ပြောင်းပါမည်</string>
+    <string name="simple_view_feature_enabled_dialog_message">သင့်လက်ရှိဖောင့်သည် ‘ရိုးရှင်းမြင်ကွင်း’ ဆက်တင်များထက် ပိုကြီးသည်။ ‘ရိုးရှင်းမြင်ကွင်း’ သုံးခြင်းဖြင့် ဖောင့်အရွယ်အစား သေးသွားပါမည်။</string>
+    <string name="simple_view_feature_enabled_dialog_title">ဖောင့်အရွယ်အစား သေးသွားပါမည်</string>
+</resources>

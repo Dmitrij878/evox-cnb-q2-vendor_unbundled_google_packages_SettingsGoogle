@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Wyczyść zapytanie</string>
+    <string name="language_picker_page">Strona selektora języka</string>
+    <string name="search_region">Wyszukaj regiony</string>
+    <string name="search_region_page">Strona wyszukiwania regionu</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Standardowe oszczędzanie baterii</string>
+    <string name="basic_battery_saver_summary">Ogranicza efekty wizualne i aktywność w tle. Włącza ciemny motyw, jeśli jeszcze z niego nie korzystasz.</string>
+    <string name="extreme_battery_saver_title">Maksymalne oszczędzanie baterii</string>
+    <string name="extreme_battery_saver_summary">Obejmuje wszystkie zmiany wymienione wyżej. Ponadto wstrzymuje aplikacje, które nie są niezbędne, oraz ich powiadomienia.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Harmonogram i przypomnienia</string>
+    <string name="battery_schedule_summary">Zarządzaj włączaniem oszczędzania baterii</string>
+    <string name="battery_saver_schedule_category">Harmonogram</string>
+    <string name="battery_saver_schedule_switch_title">Włączaj na podstawie poziomu baterii</string>
+    <string name="battery_saver_schedule_switch_summary">Oszczędzanie baterii włącza się, gdy poziom naładowania baterii spada do ustawionego poziomu</string>
+    <string name="battery_saver_reminder_category">Przypomnienia</string>
+    <string name="battery_saver_reminder_switch_title">Przypomnienia dotyczące oszczędzania baterii</string>
+    <string name="battery_saver_reminder_switch_summary">Otrzymuj przypomnienia o niskim poziomie naładowania baterii</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Włącz baterię adaptacyjną</string>
+    <string name="smart_battery_summary_on">Wł.</string>
+    <string name="smart_battery_summary_off">Wył.</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Aktualizacje oprogramowania</string>
+    <string name="software_update_banner_checking">Sprawdzam dostępność aktualizacji…</string>
+    <string name="software_update_banner_up_to_date">Urządzenie ma aktualną wersję oprogramowania</string>
+    <string name="software_update_banner_update_available">Dostępne są aktualizacje</string>
+    <string name="software_update_can_be_updated_header">Ulepsz Pixela</string>
+    <string name="software_update_up_to_date_header">Pixel jest aktualny</string>
+    <string name="software_update_up_to_specific_date_summary">Zaktualizowano %1$s</string>
+    <string name="software_update_pending_update_summary">Czeka na aktualizację</string>
+    <string name="play_application_update_entry_title">Aktualizacje aplikacji</string>
+    <string name="play_application_detail_indication_summary">Sprawdź dostępność aktualizacji</string>
+    <string name="system_update_entry_title">Aktualizacja systemu</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">wstrzymuje odtwarzanie animacji</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Wbudowane</string>
+    <string name="vpn_preference_group_title">Inne</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Tryb naprawy</string>
+    <string name="repair_mode_summary">Bezpieczne środowisko naprawy urządzenia</string>
+    <string name="repair_mode_active_summary">W trybie naprawy</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Szybki dostęp</string>
+    <string name="simple_mode_description">Powiększ tekst i ikony, uprość układ i dodaj przyciski nawigacyjne. LINK_BEGINDowiedz się więcej o widoku uproszczonymLINK_END</string>
+    <string name="simple_mode_off_summary">Wyłączono / Uprość układ ekranu i zwiększ czytelność tekstu</string>
+    <string name="simple_mode_on_summary">Włączono / Uprość układ ekranu i zwiększ czytelność tekstu</string>
+    <string name="simple_mode_summary">Popraw czytelność tekstu i uprość nawigację oraz układ ekranu</string>
+    <string name="simple_mode_suw_description">Aby było Ci łatwiej i wygodniej zacząć korzystać z urządzenia, Pixel może automatycznie pobrać niezbędne aplikacje i widżety, zoptymalizować układ ekranu, zmienić czcionki i zastosować inne optymalizacje</string>
+    <string name="simple_mode_suw_done_button">Gotowe</string>
+    <string name="simple_mode_switch_title">Używaj widoku uproszczonego</string>
+    <string name="simple_mode_title">Widok uproszczony</string>
+    <string name="simple_view_dialog_negative_button">Anuluj</string>
+    <string name="simple_view_dialog_positive_button">Dalej</string>
+    <string name="simple_view_feature_disabled_dialog_message">Po wyłączeniu widoku uproszczonego na urządzeniu zostaną przywrócone oryginalne ustawienia czcionki, wyświetlania i układu. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Dowiedz się, jak zmienić indywidualne ustawienia czcionki.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Na urządzeniu zostaną przywrócone poprzednie ustawienia</string>
+    <string name="simple_view_feature_enabled_dialog_message">Obecna czcionka jest większa niż w ustawieniach widoku uproszczonego. Użycie widoku uproszczonego spowoduje zmniejszenie czcionki.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Czcionka zostanie zmniejszona</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Сурамды өчүрүү</string>
+    <string name="language_picker_page">Тил тандоо барагы</string>
+    <string name="search_region">Аймактарды издөө</string>
+    <string name="search_region_page">Аймакты издөө барагы</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Батареяны үнөмдөөчү стандарттуу режим</string>
+    <string name="basic_battery_saver_summary">Визуалдык эффекттерди жана фондогу процесстерди чектейт. Эгер күйгүзүлө элек болсо, караңгы теманы күйгүзүңүз.</string>
+    <string name="extreme_battery_saver_title">Батареяны кескин үнөмдөө режими</string>
+    <string name="extreme_battery_saver_summary">Жогорудагы өзгөрүүлөрдөн тышкары, кереги жок колдонмолорду токтотуп, алардын билдирмелерин тындырат.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">График жана эстеткичтер</string>
+    <string name="battery_schedule_summary">Батареяны үнөмдөгүч качан күйө турганын тандайсыз</string>
+    <string name="battery_saver_schedule_category">График</string>
+    <string name="battery_saver_schedule_switch_title">Батареянын деңгээлине жараша күйгүзүү</string>
+    <string name="battery_saver_schedule_switch_summary">Батарея сиз койгон деңгээлге түшкөндө, кубат үнөмдөө режими күйөт</string>
+    <string name="battery_saver_reminder_category">Эстеткичтер</string>
+    <string name="battery_saver_reminder_switch_title">Батареяны үнөмдөгүч режиминин эстеткичтери</string>
+    <string name="battery_saver_reminder_switch_summary">Батареянын отуруп баратканын билип турасыз</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Adaptive Battery функциясын иштетүү</string>
+    <string name="smart_battery_summary_on">Күйүк</string>
+    <string name="smart_battery_summary_off">Өчүк</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Программаны жаңыртуу</string>
+    <string name="software_update_banner_checking">Жаңыртуулар изделүүдө…</string>
+    <string name="software_update_banner_up_to_date">Түзмөгүңүз жаңырды</string>
+    <string name="software_update_banner_update_available">Жаңыртуулар бар</string>
+    <string name="software_update_can_be_updated_header">Pixel түзмөгүңүздү жакшыртыңыз</string>
+    <string name="software_update_up_to_date_header">Pixel түзмөгүңүз жаңырды</string>
+    <string name="software_update_up_to_specific_date_summary">%1$s жаңырды</string>
+    <string name="software_update_pending_update_summary">Жаңыртуу күтүлүүдө</string>
+    <string name="play_application_update_entry_title">Колдонмонун жаңыртуулары</string>
+    <string name="play_application_detail_indication_summary">Жаңыртууларды карап көрүү</string>
+    <string name="system_update_entry_title">Системаны жаңыртуу</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">анимацияны тындыруу</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Алдын ала орнотулган оюн</string>
+    <string name="vpn_preference_group_title">Башкалар</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Оңдоо режими</string>
+    <string name="repair_mode_summary">Түзмөктү оңдоо үчүн коопсуз чөйрө</string>
+    <string name="repair_mode_active_summary">Оңдоо режиминде</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Ыкчам ачуу мүмкүнчүлүгү</string>
+    <string name="simple_mode_description">Тексттин жана сүрөтчөлөрдүн өлчөмүн чоңойтуп, калыпты жөнөкөйлөтүп, чабыттоо баскычтарын кошо аласыз. LINK_BEGINЖөнөкөй көрүнүш жөнүндө кеңири маалымат.LINK_END</string>
+    <string name="simple_mode_off_summary">Өчүк/Экрандын калыбы жөнөкөйлөштүрүлүп, текст оңой окулат</string>
+    <string name="simple_mode_on_summary">Күйүк/Экрандын калыбы жөнөкөйлөштүрүлүп, текст оңой окулат</string>
+    <string name="simple_mode_summary">Текстти тагыраак көрсөтүп, жасалганы жана өтүү аракетин жөнөкөйлөтөсүз</string>
+    <string name="simple_mode_suw_description">Pixel түзмөгү жөнөкөй жана ыңгайлуу болушу үчүн керектүү колдонмолор менен вижеттер автоматтык түрдө жүктөлүп алынып, ариптер жана башка параметрлер туураланып, экрандагы нерселердин жайгашкан орду өзгөрүп турат.</string>
+    <string name="simple_mode_suw_done_button">Бүттү</string>
+    <string name="simple_mode_switch_title">Жөнөкөй көрүнүштү колдонуу</string>
+    <string name="simple_mode_title">Жөнөкөй көрүнүш</string>
+    <string name="simple_view_dialog_negative_button">Жокко чыгаруу</string>
+    <string name="simple_view_dialog_positive_button">Улантуу</string>
+    <string name="simple_view_feature_disabled_dialog_message">Жөнөкөй көрүнүштү өчүрсөңүз, түзмөгүңүз арип, экран жана калыптын баштапкы параметрлерине кайтат. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Бул жеке арип параметрлерин өзгөртүүнү билип алыңыз.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Түзмөгүңүз мурунку параметрлерге кайтат</string>
+    <string name="simple_view_feature_enabled_dialog_message">Учурдагы арибиңиз Жөнөкөй көрүнүштүн параметрлериндеги ариптен чоңураак. Жөнөкөй көрүнүштү колдонсоңуз, арибиңиздин өлчөмү азаят.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Ариптин өлчөмү азаят</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Մաքրել հարցումը</string>
+    <string name="language_picker_page">Լեզվի ընտրիչի էջ</string>
+    <string name="search_region">Որոնեք տարածաշրջաններ</string>
+    <string name="search_region_page">Տարածաշրջանի որոնման էջ</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Մարտկոցի տնտեսման ստանդարտ ռեժիմ</string>
+    <string name="basic_battery_saver_summary">Սահմանափակում է վիզուալ էֆեկտները և աշխատանքը ֆոնային ռեժիմում։ Միացնում է մուգ թեման, եթե այն դեռ միացված չէ։</string>
+    <string name="extreme_battery_saver_title">Մարտկոցի առավելագույն տնտեսում</string>
+    <string name="extreme_battery_saver_summary">Ներառում է վերը թվարկված բոլոր փոփոխությունները։ Ինչպես նաև դադարեցնում է երկրորդական հավելվածների աշխատանքը և անջատում դրանց ծանուցումները։</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Ժամանակացույց և հիշեցումներ</string>
+    <string name="battery_schedule_summary">Կարգավորել, թե երբ պետք է մարտկոցի տնտեսումը միանա</string>
+    <string name="battery_saver_schedule_category">Ժամանակացույց</string>
+    <string name="battery_saver_schedule_switch_title">Միացնել մարտկոցի լիցքի հիման վրա</string>
+    <string name="battery_saver_schedule_switch_summary">Մարտկոցի տնտեսումը միանում է, երբ մարտկոցի լիցքը իջնում է մինչև ձեր սահմանած մակարդակը</string>
+    <string name="battery_saver_reminder_category">Հիշեցումներ</string>
+    <string name="battery_saver_reminder_switch_title">Մարտկոցի տնտեսման հիշեցումներ</string>
+    <string name="battery_saver_reminder_switch_summary">Ստանալ հիշեցումներ, երբ մարտկոցի լիցքը քիչ է</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Միացնել «Հարմարվող մարտկոց» գործառույթը</string>
+    <string name="smart_battery_summary_on">Միացված է</string>
+    <string name="smart_battery_summary_off">Անջատված է</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Ծրագրային թարմացումներ</string>
+    <string name="software_update_banner_checking">Ստուգվում է թարմացումների առկայությունը…</string>
+    <string name="software_update_banner_up_to_date">Ձեր սարքը թարմացված է</string>
+    <string name="software_update_banner_update_available">Առկա են թարմացումներ</string>
+    <string name="software_update_can_be_updated_header">Ավելի լավը դարձրեք ձեր Pixel-ը</string>
+    <string name="software_update_up_to_date_header">Ձեր Pixel-ը թարմացված է</string>
+    <string name="software_update_up_to_specific_date_summary">Վերջին թարմացումը՝ %1$s</string>
+    <string name="software_update_pending_update_summary">Սպասում է թարմացման</string>
+    <string name="play_application_update_entry_title">Հավելվածների թարմացումներ</string>
+    <string name="play_application_detail_indication_summary">Թարմացումների առկայության ստուգում</string>
+    <string name="system_update_entry_title">Համակարգի թարմացում</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">դադարեցնել անիմացիան</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Ներկառուցված</string>
+    <string name="vpn_preference_group_title">Այլ</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Նորոգման ռեժիմ</string>
+    <string name="repair_mode_summary">Ապահով միջավայր սարքի վերանորոգման համար</string>
+    <string name="repair_mode_active_summary">Նորոգման ռեժիմում</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Արագ մուտք</string>
+    <string name="simple_mode_description">Մեծացրեք տեքստի և պատկերակների չափսը, պարզեցրեք դասավորությունը և ավելացրեք նավիգացիայի կոճակներ։ LINK_BEGINԻմանալ ավելին «Պարզ դիտակերպ» ռեժիմի մասինLINK_END։</string>
+    <string name="simple_mode_off_summary">Անջատված է / Պարզեցնել դասավորությունը և ավելի ընթեռնելի դարձնել տեքստը</string>
+    <string name="simple_mode_on_summary">Միացված է / Պարզեցնել դասավորությունը և ավելի ընթեռնելի դարձնել տեքստը</string>
+    <string name="simple_mode_summary">Բարելավեք տեքստի ընթեռնելիությունը և պարզեցրեք էկրանի տեսքն ու նավիգացիան</string>
+    <string name="simple_mode_suw_description">Որպեսզի ավելի հեշտ ծանոթանաք ձեր Pixel սարքին և ավելի հարմար ինտերֆեյս ունենաք, սարքը կարող է ավտոմատ ներբեռնել հիմնական հավելվածներն ու վիջեթները, օպտիմալացնել էկրանի դասավորությունը, կարգավորել տառատեսակը և այլ գործողություններ կատարել։</string>
+    <string name="simple_mode_suw_done_button">Պատրաստ է</string>
+    <string name="simple_mode_switch_title">Օգտագործել պարզ դիտակերպը</string>
+    <string name="simple_mode_title">Պարզ դիտակերպ</string>
+    <string name="simple_view_dialog_negative_button">Չեղարկել</string>
+    <string name="simple_view_dialog_positive_button">Շարունակել</string>
+    <string name="simple_view_feature_disabled_dialog_message">Եթե անջատեք «Պարզ դիտակերպ» ռեժիմը, ձեր սարքում կվերականգնվեն տառատեսակի, էկրանի և դասավորության սկզբնական կարգավորումները։ <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Իմացեք, թե ինչպես փոխել տառատեսակի առանձին կարգավորումները</a>։</string>
+    <string name="simple_view_feature_disabled_dialog_title">Ձեր սարքում կվերականգնվեն նախկին կարգավորումները</string>
+    <string name="simple_view_feature_enabled_dialog_message">Ձեր ընթացիկ տառատեսակն ավելի մեծ է, քան պարզ դիտակերպի կարգավորումներում սահմանվածը։ Եթե միացնեք պարզ դիտակերպը, տառատեսակի չափսը կփոքրանա։</string>
+    <string name="simple_view_feature_enabled_dialog_title">Տառատեսակի չափսը կփոքրանա</string>
+</resources>

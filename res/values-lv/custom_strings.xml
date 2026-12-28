@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Notīrīt vaicājumu</string>
+    <string name="language_picker_page">Valodas atlasītāja lapa</string>
+    <string name="search_region">Meklēt reģionus</string>
+    <string name="search_region_page">Meklēšanas reģiona lapa</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Akumulatora enerģijas standarta taupīšanas režīms</string>
+    <string name="basic_battery_saver_summary">Tiek ierobežoti vizuālie efekti un fonā izpildāmas darbības. Ja vēl nav ieslēgts tumšais motīvs, tas tiek ieslēgts.</string>
+    <string name="extreme_battery_saver_title">Akumulatora enerģijas maksimālas taupīšanas režīms</string>
+    <string name="extreme_battery_saver_summary">Ietver visas iepriekš norādītās izmaiņas. Tiek arī pārtraukta nesvarīgu lietotņu darbība un to paziņojumi.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Grafiks un atgādinājumi</string>
+    <string name="battery_schedule_summary">Varat pārvaldīt, kad jāieslēdz akumulatora enerģijas taupīšanas režīms</string>
+    <string name="battery_saver_schedule_category">Grafiks</string>
+    <string name="battery_saver_schedule_switch_title">Ieslēgt, pamatojoties uz akumulatora uzlādes līmeni</string>
+    <string name="battery_saver_schedule_switch_summary">Akumulatora enerģijas taupīšanas režīms tiek ieslēgts, kad akumulatora uzlādes līmenis sasniedz jūsu iestatīto līmeni.</string>
+    <string name="battery_saver_reminder_category">Atgādinājumi</string>
+    <string name="battery_saver_reminder_switch_title">Akumulatora enerģijas taupīšanas režīma atgādinājumi</string>
+    <string name="battery_saver_reminder_switch_summary">Saņemsiet atgādinājumus, ja akumulatora uzlādes līmenis būs zems.</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Izmantot funkciju Adaptīvais akumulators</string>
+    <string name="smart_battery_summary_on">Ieslēgts</string>
+    <string name="smart_battery_summary_off">Izslēgts</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Programmatūras atjauninājumi</string>
+    <string name="software_update_banner_checking">Notiek atjauninājumu pārbaude…</string>
+    <string name="software_update_banner_up_to_date">Jūsu ierīce ir atjaunināta</string>
+    <string name="software_update_banner_update_available">Ir pieejami atjauninājumi</string>
+    <string name="software_update_can_be_updated_header">Padariet savu Pixel ierīci vēl labāku</string>
+    <string name="software_update_up_to_date_header">Pixel ierīce ir atjaunināta</string>
+    <string name="software_update_up_to_specific_date_summary">Atjaunināta šādā datumā: %1$s.</string>
+    <string name="software_update_pending_update_summary">Neapstiprināts atjauninājums</string>
+    <string name="play_application_update_entry_title">Lietotņu atjauninājumi</string>
+    <string name="play_application_detail_indication_summary">Pārbaudiet, vai ir pieejami atjauninājumi.</string>
+    <string name="system_update_entry_title">Sistēmas atjauninājums</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">pārtraukt animāciju</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Iebūvēts</string>
+    <string name="vpn_preference_group_title">Citi</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Remonta režīms</string>
+    <string name="repair_mode_summary">Droša vide ierīces remontēšanai</string>
+    <string name="repair_mode_active_summary">Remonta režīmā</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Ātrā piekļuve</string>
+    <string name="simple_mode_description">Lielāki teksta un ikonu izmēri, vienkāršots izkārtojums un pievienotas navigācijas pogas. LINK_BEGINUzziniet vairāk par vienkāršo skatuLINK_END.</string>
+    <string name="simple_mode_off_summary">Izslēgts / Vienkāršot ekrāna izkārtojumu un padarīt tekstu salasāmāku</string>
+    <string name="simple_mode_on_summary">Ieslēgts / Vienkāršot ekrāna izkārtojumu un padarīt tekstu salasāmāku</string>
+    <string name="simple_mode_summary">Uzlabojiet teksta salasāmību un vienkāršojiet ekrāna izkārtojumu un navigāciju ekrānā.</string>
+    <string name="simple_mode_suw_description">Pārskatāmākam noformējumam un vienkāršai darba sākšanai Pixel var automātiski lejupielādēt svarīgas lietotnes un logrīkus, optimizēt ekrāna izkārtojumu, pielāgot fontu un paveikt daudz ko citu.</string>
+    <string name="simple_mode_suw_done_button">Gatavs</string>
+    <string name="simple_mode_switch_title">Izmantot vienkāršo skatu</string>
+    <string name="simple_mode_title">Vienkāršais skats</string>
+    <string name="simple_view_dialog_negative_button">Atcelt</string>
+    <string name="simple_view_dialog_positive_button">Turpināt</string>
+    <string name="simple_view_feature_disabled_dialog_message">Izslēdzot vienkāršo skatu, ierīcē tiks atjaunoti sākotnējie fonta, attēlojuma un izkārtojuma iestatījumi. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Uzziniet, kā mainīt šos atsevišķos fontu iestatījumus</a>.</string>
+    <string name="simple_view_feature_disabled_dialog_title">Ierīcē tiks atjaunoti iepriekšējie iestatījumi</string>
+    <string name="simple_view_feature_enabled_dialog_message">Jūsu pašreizējais fonta lielums ir lielāks par vienkāršā skata iestatījumos noteikto. Izmantojot vienkāršo skatu, fonta lielums samazināsies.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Fonta lielums samazināsies</string>
+</resources>

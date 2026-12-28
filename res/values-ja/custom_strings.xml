@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">検索キーワードを削除</string>
+    <string name="language_picker_page">言語選択ツールのページ</string>
+    <string name="search_region">地域を検索できます</string>
+    <string name="search_region_page">地域の検索のページ</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">標準バッテリー セーバー</string>
+    <string name="basic_battery_saver_summary">視覚効果を抑え、バックグラウンド アクティビティを制限します。ダークモードが ON になっていない場合は ON になります。</string>
+    <string name="extreme_battery_saver_title">スーパー バッテリー セーバー</string>
+    <string name="extreme_battery_saver_summary">上記の変更がすべて反映されるほか、必須ではないアプリやその通知が一時停止されます。</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">スケジュールとリマインダー</string>
+    <string name="battery_schedule_summary">バッテリー セーバーを有効にするタイミングを管理します</string>
+    <string name="battery_saver_schedule_category">スケジュール</string>
+    <string name="battery_saver_schedule_switch_title">バッテリー残量に応じて ON にする</string>
+    <string name="battery_saver_schedule_switch_summary">指定したバッテリー残量でバッテリー セーバーを ON にします</string>
+    <string name="battery_saver_reminder_category">リマインダー</string>
+    <string name="battery_saver_reminder_switch_title">バッテリー セーバーのリマインダー</string>
+    <string name="battery_saver_reminder_switch_summary">バッテリー残量が少なくなったらリマインダーを表示します</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">自動調整バッテリーを使用</string>
+    <string name="smart_battery_summary_on">ON</string>
+    <string name="smart_battery_summary_off">OFF</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">ソフトウェア アップデート</string>
+    <string name="software_update_banner_checking">アップデートを確認中…</string>
+    <string name="software_update_banner_up_to_date">お使いのデバイスは最新の状態です</string>
+    <string name="software_update_banner_update_available">アップデート利用可能</string>
+    <string name="software_update_can_be_updated_header">Google Pixel がさらに便利に</string>
+    <string name="software_update_up_to_date_header">お使いの Google Pixel は最新の状態です</string>
+    <string name="software_update_up_to_specific_date_summary">%1$sに更新しました</string>
+    <string name="software_update_pending_update_summary">保留中の更新があります</string>
+    <string name="play_application_update_entry_title">アプリ アップデート</string>
+    <string name="play_application_detail_indication_summary">更新を確認しましょう</string>
+    <string name="system_update_entry_title">システム アップデート</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">アニメーションを一時停止します</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">搭載</string>
+    <string name="vpn_preference_group_title">その他</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">修理モード</string>
+    <string name="repair_mode_summary">デバイス修理のための安全な環境</string>
+    <string name="repair_mode_active_summary">修理モード使用中</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">クイック アクセス</string>
+    <string name="simple_mode_description">テキストとアイコンを大きくし、レイアウトをシンプルにして、ナビゲーション ボタンを追加します。LINK_BEGINシンプル設定の詳細LINK_ENDをご確認ください。</string>
+    <string name="simple_mode_off_summary">OFF / 画面のレイアウトをシンプルにし、テキストを読みやすくします</string>
+    <string name="simple_mode_on_summary">ON / 画面のレイアウトをシンプルにし、テキストを読みやすくします</string>
+    <string name="simple_mode_summary">テキストの読みやすさを改善し、画面のレイアウトやナビゲーションをシンプルにします</string>
+    <string name="simple_mode_suw_description">画面をすっきりさせて、簡単に使い始められるように、必要なアプリやウィジェットのダウンロード、画面レイアウトの調整、フォントの設定などを自動的に行います。</string>
+    <string name="simple_mode_suw_done_button">完了</string>
+    <string name="simple_mode_switch_title">シンプル設定を使用する</string>
+    <string name="simple_mode_title">シンプル設定</string>
+    <string name="simple_view_dialog_negative_button">キャンセル</string>
+    <string name="simple_view_dialog_positive_button">続行</string>
+    <string name="simple_view_feature_disabled_dialog_message">シンプル設定を OFF にすると、デバイスのフォント、表示、レイアウトの設定が元に戻ります。<a href="https://support.google.com/pixelphone?p=pixel_simple_view">フォントの設定を個別に変更する方法</a>をご確認ください。</string>
+    <string name="simple_view_feature_disabled_dialog_title">デバイスの設定が前の状態に戻ります</string>
+    <string name="simple_view_feature_enabled_dialog_message">現在のフォントは、シンプル設定のサイズより大きくなっています。シンプル設定を使用すると、フォントのサイズが小さくなります。</string>
+    <string name="simple_view_feature_enabled_dialog_title">フォントのサイズが小さくなります</string>
+</resources>

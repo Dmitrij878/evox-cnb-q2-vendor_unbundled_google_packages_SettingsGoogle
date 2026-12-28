@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">କ୍ୱେରୀ ଖାଲି କରନ୍ତୁ</string>
+    <string name="language_picker_page">ଭାଷା ପିକର ପୃଷ୍ଠା</string>
+    <string name="search_region">ଅଞ୍ଚଳ ସର୍ଚ୍ଚ କରନ୍ତୁ</string>
+    <string name="search_region_page">ଅଞ୍ଚଳ ସର୍ଚ୍ଚ କରିବା ପୃଷ୍ଠା</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">ଷ୍ଟାଣ୍ଡାର୍ଡ ବେଟେରୀ ସେଭର</string>
+    <string name="basic_battery_saver_summary">ଭିଜୁଆଲ ଇଫେକ୍ଟ ଏବଂ ବେକଗ୍ରାଉଣ୍ଡର କାର୍ଯ୍ୟକଳାପକୁ ସୀମିତ କରେ। ଯଦି ଡାର୍କ ଥିମ ପୂର୍ବରୁ ଚାଲୁ ହୋଇନଥାଏ, ତେବେ ଏହାକୁ ଚାଲୁ କରେ।</string>
+    <string name="extreme_battery_saver_title">ଏକ୍ସଟ୍ରିମ ବେଟେରୀ ସେଭର</string>
+    <string name="extreme_battery_saver_summary">ଉପରେ ତାଲିକାଭୁକ୍ତ ସମସ୍ତ ପରିବର୍ତ୍ତନକୁ ଅନ୍ତର୍ଭୁକ୍ତ କରେ। ଏହା ସହିତ ଅତ୍ୟାବଶ୍ୟକ-ହୋଇନଥିବା ଆପ୍ସ ଏବଂ ସେଗୁଡ଼ିକର ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ବିରତ କରେ।</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">ସିଡୁଲ ଏବଂ ରିମାଇଣ୍ଡର</string>
+    <string name="battery_schedule_summary">ବେଟେରୀ ସେଭର ଚାଲୁ ହେଲେ ପରିଚାଳନା କରନ୍ତୁ</string>
+    <string name="battery_saver_schedule_category">ସିଡୁଲ</string>
+    <string name="battery_saver_schedule_switch_title">ବେଟେରୀ ଲେଭେଲ ଆଧାରରେ ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="battery_saver_schedule_switch_summary">ବେଟେରୀ ଆପଣ ସେଟ କରିଥିବା ଏକ ଲେଭେଲରୁ କମ ହେବା ସମୟରେ ବେଟେରୀ ସେଭର ଚାଲୁ ହୁଏ</string>
+    <string name="battery_saver_reminder_category">ରିମାଇଣ୍ଡରଗୁଡ଼ିକ</string>
+    <string name="battery_saver_reminder_switch_title">ବେଟେରୀ ସେଭର ରିମାଇଣ୍ଡରଗୁଡ଼ିକ</string>
+    <string name="battery_saver_reminder_switch_summary">ବେଟେରୀର ଚାର୍ଜ କମ ଥିବା ସମୟରେ ରିମାଇଣ୍ଡର ପାଆନ୍ତୁ</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">ଆଡେପ୍ଟିଭ ବେଟେରୀ ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="smart_battery_summary_on">ଚାଲୁ ଅଛି</string>
+    <string name="smart_battery_summary_off">ବନ୍ଦ ଅଛି</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">ସଫ୍ଟୱେର ଅପଡେଟ</string>
+    <string name="software_update_banner_checking">ଅପଡେଟଗୁଡ଼ିକ ପାଇଁ ଯାଞ୍ଚ କରାଯାଉଛି…</string>
+    <string name="software_update_banner_up_to_date">ଆପଣଙ୍କ ଡିଭାଇସ ଅପଟୁଡେଟ ଅଛି</string>
+    <string name="software_update_banner_update_available">ଅପଡେଟଗୁଡ଼ିକ ଉପଲବ୍ଧ ଅଛି</string>
+    <string name="software_update_can_be_updated_header">ଆପଣଙ୍କ Pixelକୁ ଆହୁରି ଉନ୍ନତ କରନ୍ତୁ</string>
+    <string name="software_update_up_to_date_header">ଆପଣଙ୍କ Pixel ଅପଟୁଡେଟ ଅଛି</string>
+    <string name="software_update_up_to_specific_date_summary">%1$sରେ ଅପଡେଟ କରାଯାଇଛି</string>
+    <string name="software_update_pending_update_summary">ବିଚାରାଧୀନ ଅପଡେଟ</string>
+    <string name="play_application_update_entry_title">ଆପ ଅପଡେଟଗୁଡ଼ିକ</string>
+    <string name="play_application_detail_indication_summary">ଅପଡେଟଗୁଡ଼ିକ ପାଇଁ ଯାଞ୍ଚ କରନ୍ତୁ</string>
+    <string name="system_update_entry_title">ସିଷ୍ଟମ ଅପଡେଟ</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">ଆନିମେସନକୁ ବିରତ କରନ୍ତୁ</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">ବିଲ୍ଟ-ଇନ</string>
+    <string name="vpn_preference_group_title">ଅନ୍ୟ</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">ରିପେୟାର ମୋଡ</string>
+    <string name="repair_mode_summary">ଡିଭାଇସ ମରାମତି ପାଇଁ ସୁରକ୍ଷିତ ପରିବେଶ</string>
+    <string name="repair_mode_active_summary">ମରାମତି ମୋଡରେ</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">କୁଇକ ଆକ୍ସେସ</string>
+    <string name="simple_mode_description">ଟେକ୍ସଟ ଏବଂ ଆଇକନର ସାଇଜ ବଢ଼ାନ୍ତୁ, ଲେଆଉଟକୁ ସରଳ କରନ୍ତୁ ଏବଂ ନାଭିଗେସନ ବଟନଗୁଡ଼ିକ ଯୋଗ କରନ୍ତୁ। LINK_BEGINସିମ୍ପଲ ଭ୍ୟୁ ବିଷୟରେ ଅଧିକ ଜାଣନ୍ତୁ।LINK_END</string>
+    <string name="simple_mode_off_summary">ବନ୍ଦ ଅଛି / ସ୍କ୍ରିନ ଲେଆଉଟକୁ ସରଳ କରନ୍ତୁ ଏବଂ ଟେକ୍ସଟ ପଢ଼ିବାକୁ ସହଜ କରନ୍ତୁ</string>
+    <string name="simple_mode_on_summary">ଚାଲୁ ଅଛି / ସ୍କ୍ରିନ ଲେଆଉଟକୁ ସରଳ କରନ୍ତୁ ଏବଂ ଟେକ୍ସଟ ପଢ଼ିବାକୁ ସହଜ କରନ୍ତୁ</string>
+    <string name="simple_mode_summary">ଟେକ୍ସଟ ସ୍ପଷ୍ଟତା ଉନ୍ନତ କରନ୍ତୁ ଏବଂ ସ୍କ୍ରିନ ଲେଆଉଟ ଓ ନାଭିଗେସନକୁ ସରଳ କରନ୍ତୁ</string>
+    <string name="simple_mode_suw_description">ଏକ ସରଳ ଡିଜାଇନ ଏବଂ ସହଜ ଅନବୋର୍ଡିଂ ପାଇଁ Pixel ସ୍ୱତଃ ଅତ୍ୟାବଶ୍ୟକ ଆପ୍ସ ଓ ୱିଜେଟକୁ ଡାଉନଲୋଡ କରିପାରିବ, ସ୍କ୍ରିନ ଲେଆଉଟକୁ ଅପ୍ଟିମାଇଜ କରିପାରିବ, ଫଣ୍ଟ ଆଡଜଷ୍ଟ କରିପାରିବ ଏବଂ ଆହୁରି ଅନେକ କିଛି କରିପାରିବ</string>
+    <string name="simple_mode_suw_done_button">ହୋଇଗଲା</string>
+    <string name="simple_mode_switch_title">ସିମ୍ପଲ ଭ୍ୟୁ ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="simple_mode_title">ସିମ୍ପଲ ଭ୍ୟୁ</string>
+    <string name="simple_view_dialog_negative_button">ବାତିଲ କରନ୍ତୁ</string>
+    <string name="simple_view_dialog_positive_button">ଆଗକୁ ବଢ଼ନ୍ତୁ</string>
+    <string name="simple_view_feature_disabled_dialog_message">ସିମ୍ପଲ ଭ୍ୟୁକୁ ବନ୍ଦ କରିବା ଫଳରେ ଆପଣଙ୍କ ଡିଭାଇସ ଏହାର ମୂଳ ଫଣ୍ଟ, ଡିସପ୍ଲେ ଏବଂ ଲେଆଉଟ ସେଟିଂସକୁ ଫେରିଯିବ। <a href="https://support.google.com/pixelphone?p=pixel_simple_view">ଏହି ଅଲଗା ଫଣ୍ଟ ସେଟିଂସକୁ କିପରି ପରିବର୍ତ୍ତନ କରିବେ ତାହା ଜାଣନ୍ତୁ।</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">ଆପଣଙ୍କ ଡିଭାଇସ ପୂର୍ବ ସେଟିଂସକୁ ଫେରିଯିବ</string>
+    <string name="simple_view_feature_enabled_dialog_message">ଆପଣଙ୍କ ବର୍ତ୍ତମାନର ଫଣ୍ଟ ସରଳ ଭ୍ୟୁ ସେଟିଂସଠାରୁ ବଡ଼ ଅଟେ। ସରଳ ଭ୍ୟୁ ବ୍ୟବହାର କରିବା ଫଳରେ ଏହା ଆପଣଙ୍କ ଫଣ୍ଟର ସାଇଜକୁ ହ୍ରାସ କରିଦେବ।</string>
+    <string name="simple_view_feature_enabled_dialog_title">ଫଣ୍ଟ ସାଇଜ ହ୍ରାସ ପାଇବ</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Izbris poizvedbe</string>
+    <string name="language_picker_page">Stran izbirnika jezika</string>
+    <string name="search_region">Iskanje regij</string>
+    <string name="search_region_page">Stran za iskanje regije</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Standardno varčevanje z energijo baterije</string>
+    <string name="basic_battery_saver_summary">Omeji vizualne učinke in dejavnost v ozadju. Vklopi temno temo, če še ni vklopljena.</string>
+    <string name="extreme_battery_saver_title">Strogo varčevanje z energijo baterije</string>
+    <string name="extreme_battery_saver_summary">Vključuje vse zgoraj navedene spremembe. Prav tako začasno zaustavi nenujne aplikacije in njihova obvestila.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Razpored in opomniki</string>
+    <string name="battery_schedule_summary">Upravljanje, kdaj naj se vklopi varčevanje z energijo baterije</string>
+    <string name="battery_saver_schedule_category">Razpored</string>
+    <string name="battery_saver_schedule_switch_title">Vklopi na podlagi ravni napolnjenosti baterije</string>
+    <string name="battery_saver_schedule_switch_summary">Varčevanje z energijo baterije se vklopi, ko napolnjenost baterije pade na nastavljeno raven.</string>
+    <string name="battery_saver_reminder_category">Opomniki</string>
+    <string name="battery_saver_reminder_switch_title">Opomniki o varčevanju z energijo baterije</string>
+    <string name="battery_saver_reminder_switch_summary">Prejmite opomnike, ko je baterija skoraj prazna.</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Uporabi prilagodljivo varčevanje z energijo baterije</string>
+    <string name="smart_battery_summary_on">Vklopljeno</string>
+    <string name="smart_battery_summary_off">Izklopljeno</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Posodobitve programske opreme</string>
+    <string name="software_update_banner_checking">Iskanje posodobitev …</string>
+    <string name="software_update_banner_up_to_date">Naprava je posodobljena</string>
+    <string name="software_update_banner_update_available">Na voljo so posodobitve</string>
+    <string name="software_update_can_be_updated_header">Pixel lahko še izboljšate</string>
+    <string name="software_update_up_to_date_header">Naprava Pixel je posodobljena</string>
+    <string name="software_update_up_to_specific_date_summary">Posodobljeno na %1$s</string>
+    <string name="software_update_pending_update_summary">Čakajoča posodobitev</string>
+    <string name="play_application_update_entry_title">Posodobitve aplikacij</string>
+    <string name="play_application_detail_indication_summary">Preverite, ali so na voljo posodobitve</string>
+    <string name="system_update_entry_title">Posodobitev sistema</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">začasna zaustavitev animacije</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Vgrajeno</string>
+    <string name="vpn_preference_group_title">Drugo</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Način za popravilo</string>
+    <string name="repair_mode_summary">Varno okolje za popravilo naprave</string>
+    <string name="repair_mode_active_summary">V načinu za popravilo</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Hitri dostop</string>
+    <string name="simple_mode_description">Povečanje velikosti besedila in ikon, poenostavitev postavitve in dodajanje gumbov za premikanje. LINK_BEGINPreberite več o preprostem pogledu.LINK_END</string>
+    <string name="simple_mode_off_summary">Izklopljeno / Poenostavitev postavitve zaslona in izboljšanje berljivosti besedila</string>
+    <string name="simple_mode_on_summary">Vklopljeno / Poenostavitev postavitve zaslona in izboljšanje berljivosti besedila</string>
+    <string name="simple_mode_summary">Izboljšajte berljivost besedila ter poenostavite postavitev zaslona in premikanje po njem</string>
+    <string name="simple_mode_suw_description">Za preglednejši videz in preprostejši začetek uporabe lahko Pixel samodejno prenese osnovne aplikacije in pripomočke, optimizira postavitev zaslona, prilagodi pisavo in drugo.</string>
+    <string name="simple_mode_suw_done_button">Končano</string>
+    <string name="simple_mode_switch_title">Uporabi Preprosti pogled</string>
+    <string name="simple_mode_title">Preprosti pogled</string>
+    <string name="simple_view_dialog_negative_button">Prekliči</string>
+    <string name="simple_view_dialog_positive_button">Nadaljuj</string>
+    <string name="simple_view_feature_disabled_dialog_message">Če izklopite preprost pogled, bo naprava preklopila nazaj na prvotne nastavitve pisave, prikaza in postavitve. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Preberite, kako spremenite te posamezne nastavitve pisave.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Naprava bo preklopila nazaj na prejšnje nastavitve</string>
+    <string name="simple_view_feature_enabled_dialog_message">Trenutna velikost pisave je večja od velikosti pri nastavitvah preprostega pogleda. Če uporabite preprosti pogled, se bo velikost pisave zmanjšala.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Velikost pisave se bo zmanjšala</string>
+</resources>

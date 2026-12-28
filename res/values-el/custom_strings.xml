@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Locale Picker -->
+    <string name="clear_search_query_description">Διαγραφή ερωτήματος</string>
+    <string name="language_picker_page">Σελίδα εργαλείου επιλογής γλώσσας</string>
+    <string name="search_region">Αναζήτηση περιοχών</string>
+    <string name="search_region_page">Αναζήτηση σελίδας περιοχής</string>
+
+    <!-- Battery Saver -->
+    <string name="basic_battery_saver_title">Βασική εξοικονόμηση μπαταρίας</string>
+    <string name="basic_battery_saver_summary">Περιορίζει τα οπτικά εφέ και τη δραστηριότητα στο παρασκήνιο. Ενεργοποιεί το Σκούρο θέμα, αν δεν είναι ήδη ενεργοποιημένο.</string>
+    <string name="extreme_battery_saver_title">Μέγιστη εξοικονόμηση μπαταρίας</string>
+    <string name="extreme_battery_saver_summary">Περιλαμβάνει όλες τις αλλαγές που αναφέρονται παραπάνω. Επίσης, θέτει σε παύση τις μη βασικές εφαρμογές και τις ειδοποιήσεις τους.</string>
+
+    <!-- Battery Saver Schedule and Reminders -->
+    <string name="battery_schedule_title">Πρόγραμμα και υπενθυμίσεις</string>
+    <string name="battery_schedule_summary">Διαχειριστείτε πότε θέλετε να ενεργοποιείται η Εξοικονόμηση μπαταρίας</string>
+    <string name="battery_saver_schedule_category">Πρόγραμμα</string>
+    <string name="battery_saver_schedule_switch_title">Ενεργοποίηση βάσει επιπέδου μπαταρίας</string>
+    <string name="battery_saver_schedule_switch_summary">Η Εξοικονόμηση μπαταρίας ενεργοποιείται όταν η στάθμη της μπαταρίας πέσει σε ένα επίπεδο που ορίζετε</string>
+    <string name="battery_saver_reminder_category">Υπενθυμίσεις</string>
+    <string name="battery_saver_reminder_switch_title">Υπενθυμίσεις Εξοικονόμησης μπαταρίας</string>
+    <string name="battery_saver_reminder_switch_summary">Λήψη υπενθυμίσεων όταν το επίπεδο της μπαταρίας είναι χαμηλό</string>
+
+    <!-- Adaptive Battery -->
+    <string name="adaptive_battery_switch_title">Χρήση της λειτουργίας Προσαρμοστική μπαταρία</string>
+    <string name="smart_battery_summary_on">Ενεργό</string>
+    <string name="smart_battery_summary_off">Ανενεργό</string>
+
+    <!-- Software Update -->
+    <string name="software_update_entry_title">Ενημερώσεις λογισμικού</string>
+    <string name="software_update_banner_checking">Έλεγχος για ενημερώσεις…</string>
+    <string name="software_update_banner_up_to_date">Η συσκευή σας είναι ενημερωμένη</string>
+    <string name="software_update_banner_update_available">Διαθέσιμες ενημερώσεις</string>
+    <string name="software_update_can_be_updated_header">Κάντε το Pixel ακόμα καλύτερο</string>
+    <string name="software_update_up_to_date_header">Το Pixel είναι ενημερωμένο</string>
+    <string name="software_update_up_to_specific_date_summary">Ενημερώθηκε %1$s</string>
+    <string name="software_update_pending_update_summary">Ενημέρωση σε εκκρεμότητα</string>
+    <string name="play_application_update_entry_title">Ενημερώσεις εφαρμογών</string>
+    <string name="play_application_detail_indication_summary">Έλεγχος για ενημερώσεις</string>
+    <string name="system_update_entry_title">Ενημέρωση συστήματος</string>
+
+    <!-- Expressive QR -->
+    <string name="wifi_qr_code_animation_control">παύση της κινούμενης εικόνας</string>
+
+    <!-- Advanced VPN -->
+    <string name="advanced_vpn_preference_group_title">Ενσωματωμένο</string>
+    <string name="vpn_preference_group_title">Άλλα</string>
+
+    <!-- Repair Mode -->
+    <string name="repair_mode_title">Λειτουργία επιδιόρθωσης</string>
+    <string name="repair_mode_summary">Ασφαλές περιβάλλον για επισκευή συσκευής</string>
+    <string name="repair_mode_active_summary">Σε λειτουργία επισκευής</string>
+
+    <!-- Simple Mode -->
+    <string name="simple_mode_category">Γρήγορη πρόσβαση</string>
+    <string name="simple_mode_description">Αύξηση του μεγέθους του κειμένου και των εικονιδίων, απλοποίηση της διάταξης και προσθήκη κουμπιών πλοήγησης. LINK_BEGINΜάθετε περισσότερα σχετικά με την Απλή προβολή.LINK_END</string>
+    <string name="simple_mode_off_summary">Ανενεργή/Απλοποίηση διάταξης οθόνης και ευκολότερη ανάγνωση κειμένου</string>
+    <string name="simple_mode_on_summary">Ενεργή/Απλοποίηση διάταξης οθόνης και ευκολότερη ανάγνωση κειμένου</string>
+    <string name="simple_mode_summary">Βελτιώστε την αναγνωσιμότητα του κειμένου και απλοποιήστε τη διάταξη της οθόνης και την πλοήγηση</string>
+    <string name="simple_mode_suw_description">Για πιο καθαρή σχεδίαση και πιο απλή ενσωμάτωση, το Pixel μπορεί να κατεβάσει αυτόματα βασικές εφαρμογές και γραφικά στοιχεία, να βελτιστοποιήσει τη διάταξη οθόνης, να προσαρμόσει τη γραμματοσειρά και πολλά άλλα</string>
+    <string name="simple_mode_suw_done_button">Τέλος</string>
+    <string name="simple_mode_switch_title">Χρήση Απλής προβολής</string>
+    <string name="simple_mode_title">Απλή προβολή</string>
+    <string name="simple_view_dialog_negative_button">Ακύρωση</string>
+    <string name="simple_view_dialog_positive_button">Συνέχεια</string>
+    <string name="simple_view_feature_disabled_dialog_message">Απενεργοποιώντας την Απλή προβολή, η συσκευή σας θα επιστρέψει στις αρχικές ρυθμίσεις γραμματοσειράς, οθόνης και διάταξης. <a href="https://support.google.com/pixelphone?p=pixel_simple_view">Μάθετε πώς μπορείτε να αλλάξετε αυτές τις μεμονωμένες ρυθμίσεις γραμματοσειράς.</a></string>
+    <string name="simple_view_feature_disabled_dialog_title">Η συσκευή σας θα επιστρέψει στις προηγούμενες ρυθμίσεις</string>
+    <string name="simple_view_feature_enabled_dialog_message">Η τρέχουσα γραμματοσειρά σας είναι μεγαλύτερη από τις ρυθμίσεις της Απλής προβολής. Η χρήση της Απλής προβολής θα μειώσει το μέγεθος της γραμματοσειράς σας.</string>
+    <string name="simple_view_feature_enabled_dialog_title">Το μέγεθος της γραμματοσειράς θα μειωθεί</string>
+</resources>
